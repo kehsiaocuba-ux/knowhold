@@ -38,8 +38,8 @@ const keyDir = join(root, "dist", "android-key");
 const KEEP_WHOLE = [".js", ".json", ".ttf", ".woff2", ".pdf"];
 
 /** The signing key. Your own key (for Google Play) can be put there with its password and name. */
-const password = process.env.ANDROID_KEYSTORE_PASSWORD ?? "knowhold";
-const alias = process.env.ANDROID_KEY_ALIAS ?? "knowhold";
+const password = process.env.ANDROID_KEYSTORE_PASSWORD || "knowhold";
+const alias = process.env.ANDROID_KEY_ALIAS || "knowhold";
 
 /** The path of a program, or null when it is not installed. */
 function tool(...names: string[]): string | null {
