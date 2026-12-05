@@ -27,8 +27,7 @@ No command line needed:
 - **Chromebook, tablet or any web browser**: play at <https://kehsiaocuba-ux.github.io/knowhold/>, then click
   "Install the app" on the Home screen to keep it like an app that starts without the internet.
 
-(The installers appear on the Releases page when a version is published with a tag, and the web version once
-GitHub Pages is turned on: see [docs/DESKTOP.md](docs/DESKTOP.md).)
+(Every version published with a tag puts its installers on the Releases page, and the web version is updated on GitHub Pages with every change to the main branch: see [docs/DESKTOP.md](docs/DESKTOP.md). The Android app is signed with a key made for each build, so install a new version after removing the old one.)
 
 ## What is done and what is planned
 

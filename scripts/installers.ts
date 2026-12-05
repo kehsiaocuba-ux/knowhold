@@ -291,7 +291,8 @@ async function main(): Promise<void> {
     for (const name of readdirSync(web)) if (name !== "README.md") rmSync(join(web, name), { recursive: true, force: true });
   }
 
-  copyFileSync(join(root, "desktop", "README.txt"), join(out, "README.txt"));
+  // GitHub hides <version> on the release page as if it were an HTML tag, so the real number goes into the text.
+  writeFileSync(join(out, "README.txt"), readFileSync(join(root, "desktop", "README.txt"), "utf8").split("<version>").join(version));
   const sums = readdirSync(out)
     .filter((name) => name !== "SHA256SUMS.txt" && name !== "README.txt")
     .sort()
