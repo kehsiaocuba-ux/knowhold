@@ -79,6 +79,9 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.9"
       - run: npm ci
       - name: Your own signing key
         if: env.ANDROID_KEYSTORE != ''
@@ -86,6 +89,8 @@ jobs:
           mkdir -p dist/android-key
           echo "$ANDROID_KEYSTORE" | base64 -d > dist/android-key/knowhold.jks
       - run: npm run android
+      # The script only warns when it cannot build the app, so stop here if no app file was made.
+      - run: ls -l dist/installers/Knowhold-*-android.apk
       # For iPhone and iPad: the home screen profile and the game as web files.
       - run: npm run ios
       - uses: actions/upload-artifact@v4
