@@ -80,7 +80,7 @@ Planned work, in order. Each item becomes one or more GitHub issues.
 - [x] The Mac app signed ad hoc on any computer (rcodesign), so Apple Silicon Macs open it
 - [ ] The iPhone app built and tried on a real phone (it needs a Mac with Xcode)
 - [ ] Code signing certificates for Windows and macOS (the workflow is ready for them), so no warning shows when installing
-- [ ] Publish the first release (tag v0.1.0) and turn on GitHub Pages
+- [x] Publish the first release (v2.0.1) and turn on GitHub Pages
 - [ ] Updates: tell the player when a new version is out
 
 ## Phase 5: Training, tests and Hall of Fame
