@@ -12,8 +12,8 @@ def code = Math.max(1, parts[0] * 10000 + parts[1] * 100 + parts[2])
 // For Google Play, use a key of your own and give its passwords in ANDROID_KEYSTORE_PASSWORD and
 // ANDROID_KEY_ALIAS (see mobile/android/README.md).
 def keyFile = file("$rootDir/../../dist/android-key/knowhold.jks")
-def keyPassword = System.getenv("ANDROID_KEYSTORE_PASSWORD") ?: "knowhold"
-def keyName = System.getenv("ANDROID_KEY_ALIAS") ?: "knowhold"
+def signPass = System.getenv("ANDROID_KEYSTORE_PASSWORD") ?: "knowhold"
+def signAlias = System.getenv("ANDROID_KEY_ALIAS") ?: "knowhold"
 
 android {
     namespace "io.github.kehsiaocuba_ux.knowhold"
@@ -36,9 +36,9 @@ android {
         knowhold {
             if (keyFile.exists()) {
                 storeFile keyFile
-                storePassword keyPassword
-                keyAlias keyName
-                keyPassword keyPassword
+                storePassword signPass
+                keyAlias signAlias
+                keyPassword signPass
             }
         }
     }
