@@ -17,7 +17,9 @@ describe("loading content", () => {
 
   it("every question text is different, so players never see two versions of one question", () => {
     const texts = content.questions.map((q) => `${q.language}|${q.grade}|${q.text.toLowerCase()}`);
-    expect(texts.filter((t, i) => texts.indexOf(t) !== i)).toEqual([]);
+    const seen = new Set<string>();
+    const repeated = texts.filter((t) => (seen.has(t) ? true : (seen.add(t), false)));
+    expect(repeated).toEqual([]);
   });
 
   it("rejects the same question id in two files and says where", () => {
