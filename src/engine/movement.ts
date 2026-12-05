@@ -8,7 +8,10 @@
  * can never earn the same bonus twice.
  */
 
-export const LAP_BONUS = 100;
+import { DEFAULT_RULES } from "./rules";
+
+/** Lap bonus of the default rules. A game takes the real value from its Rules object (rules.lapBonus). */
+export const LAP_BONUS = DEFAULT_RULES.lapBonus;
 
 export interface Piece {
   progress: number;
@@ -43,9 +46,15 @@ export function positionOf(piece: Piece, boardSize: number): number {
 
 /**
  * Move a piece by `steps` (positive for a dice roll, negative for a Back square).
+ * `lapBonus` is the points for each lap (the game passes rules.lapBonus).
  * Returns a new piece; the original is not changed.
  */
-export function movePiece(piece: Piece, steps: number, boardSize: number): MoveResult {
+export function movePiece(
+  piece: Piece,
+  steps: number,
+  boardSize: number,
+  lapBonus: number = LAP_BONUS,
+): MoveResult {
   assertBoardSize(boardSize);
   if (!Number.isInteger(steps)) {
     throw new RangeError(`steps must be an integer, got ${steps}`);
@@ -61,6 +70,6 @@ export function movePiece(piece: Piece, steps: number, boardSize: number): MoveR
     piece: moved,
     position: positionOf(moved, boardSize),
     lapsGained,
-    bonus: lapsGained * LAP_BONUS,
+    bonus: lapsGained * lapBonus,
   };
 }

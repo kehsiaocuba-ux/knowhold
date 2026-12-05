@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="open_with">Ouvrir avec</string>
+    <string name="choose_file">Choisis une partie enregistrée</string>
+    <string name="cannot_open">Aucune application de ce téléphone ne peut ouvrir ce fichier.</string>
+    <string name="cannot_save">Le fichier n\'a pas pu être enregistré.</string>
+    <string name="cannot_start">Le jeu n\'a pas pu démarrer. Réinstalle-le, s\'il te plaît.</string>
+    <string name="no_web_view">Knowhold a besoin du WebView du système Android. Installe-le ou active-le dans le Play Store.</string>
+</resources>

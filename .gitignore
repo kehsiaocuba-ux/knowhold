@@ -17,3 +17,20 @@ build/
 node_modules/
 *.log
 hof.local.json
+
+# browser test output
+test-results/
+playwright-report/
+
+# the desktop launcher: the game is copied in when the packages are built
+desktop/launcher/web/*
+!desktop/launcher/web/README.md
+desktop/launcher/*.syso
+
+# private: the Database Administrator and the question-writing scripts stay on the author's computer
+admin/
+scripts/admin.ts
+e2e/admin.spec.ts
+docs/DB_MANAGER.md
+docs/screenshots/db-manager*.png
+.qsrc-backup/

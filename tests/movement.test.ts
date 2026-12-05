@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import boardData from "../data/board.json";
 import { parseBoard, squareAt } from "../src/engine/board";
 import { rollDie, seededRng } from "../src/engine/dice";
+import { DEFAULT_RULES, ORIGINAL_RULES } from "../src/engine/rules";
 import { LAP_BONUS, movePiece, newPiece, positionOf, type Piece } from "../src/engine/movement";
 
 const board = parseBoard(boardData);
@@ -29,14 +30,14 @@ describe("movePiece", () => {
   it("gives the bonus when passing Start", () => {
     const r = movePiece({ progress: 39, lapsAwarded: 0 }, 5, SIZE);
     expect(r.position).toBe(4);
-    expect(r.bonus).toBe(100);
+    expect(r.bonus).toBe(LAP_BONUS);
   });
 
   it("counts several laps in one move", () => {
     const r = movePiece(newPiece(), 85, SIZE);
     expect(r.position).toBe(5);
     expect(r.lapsGained).toBe(2);
-    expect(r.bonus).toBe(200);
+    expect(r.bonus).toBe(2 * LAP_BONUS);
   });
 
   it("moving backward from Start wraps to the end of the board with no bonus", () => {
@@ -59,7 +60,7 @@ describe("movePiece", () => {
       piece = r.piece;
       total += r.bonus;
     }
-    expect(total).toBe(100);
+    expect(total).toBe(LAP_BONUS);
   });
 
   it("going back behind Start and returning is not a lap", () => {
@@ -67,7 +68,13 @@ describe("movePiece", () => {
     const forward = movePiece(back.piece, 3, SIZE);
     expect(forward.bonus).toBe(0);
     const lap = movePiece(forward.piece, 40, SIZE);
-    expect(lap.bonus).toBe(100);
+    expect(lap.bonus).toBe(LAP_BONUS);
+  });
+
+  it("uses the lap bonus it is given, and the default rules otherwise", () => {
+    expect(LAP_BONUS).toBe(DEFAULT_RULES.lapBonus);
+    expect(movePiece({ progress: 39, lapsAwarded: 0 }, 1, SIZE, ORIGINAL_RULES.lapBonus).bonus).toBe(100);
+    expect(movePiece({ progress: 39, lapsAwarded: 0 }, 1, SIZE).bonus).toBe(50);
   });
 
   it("lands on the squares of the board data", () => {

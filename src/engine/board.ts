@@ -12,6 +12,8 @@ export const SUBJECTS = [
   "biology",
   "physics",
   "chemistry",
+  "ethics",
+  "religions",
 ] as const;
 export type Subject = (typeof SUBJECTS)[number];
 
@@ -93,4 +95,28 @@ export function countSquares(board: Board): Partial<Record<Square, number>> {
     counts[square] = (counts[square] ?? 0) + 1;
   }
   return counts;
+}
+
+/** Board sizes offered when a game is set up (RULES.md section 3). Other sizes from MIN_BOARD_SIZE to MAX_BOARD_SIZE work too. */
+export const BOARD_SIZES = [40, 80, 120] as const;
+export const DEFAULT_BOARD_SIZE = 40;
+export const MIN_BOARD_SIZE = 20;
+export const MAX_BOARD_SIZE = 160;
+
+/**
+ * A board of `size` squares made from `base`: its squares are repeated in order until there are enough
+ * (or cut short for a smaller board). The repeated Start square becomes a subject square, so there is still
+ * one Start. The subjects are put in later by the game setup, like on the normal board.
+ */
+export function boardOfSize(base: Board, size: number): Board {
+  if (!Number.isInteger(size) || size < MIN_BOARD_SIZE || size > MAX_BOARD_SIZE) {
+    throw new Error(`the board must have from ${MIN_BOARD_SIZE} to ${MAX_BOARD_SIZE} squares`);
+  }
+  if (size === base.squares.length) return base;
+  const filler = base.squares.find(isSubject) ?? "art";
+  const squares = Array.from({ length: size }, (_, i): Square => {
+    const square = base.squares[i % base.squares.length] as Square;
+    return i > 0 && square === "start" ? filler : square;
+  });
+  return { name: `${base.name.replace(/-\d+$/, "")}-${size}`, squares };
 }

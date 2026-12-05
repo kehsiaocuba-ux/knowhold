@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import boardData from "../data/board.json";
-import { boardSize, countSquares, isSubject, parseBoard, squareAt } from "../src/engine/board";
+import { BOARD_SIZES, boardOfSize, boardSize, countSquares, isSubject, parseBoard, squareAt } from "../src/engine/board";
 
 const board = parseBoard(boardData);
 
@@ -81,5 +81,33 @@ describe("parseBoard", () => {
   it("requires exactly one start, and it must be first", () => {
     expect(() => parseBoard({ name: "x", squares: ["art", "start"] })).toThrow("first square");
     expect(() => parseBoard({ name: "x", squares: ["start", "art", "start"] })).toThrow("exactly one");
+  });
+});
+
+describe("boardOfSize (RULES.md section 3: boards of 40, 80, 120 or another size)", () => {
+  it("offers 40, 80 and 120 squares, and 40 is the normal board", () => {
+    expect([...BOARD_SIZES]).toEqual([40, 80, 120]);
+    expect(boardOfSize(board, 40)).toBe(board);
+  });
+
+  it("repeats the board's squares, with only one Start", () => {
+    for (const size of [80, 120, 60]) {
+      const big = boardOfSize(board, size);
+      expect(boardSize(big)).toBe(size);
+      expect(countSquares(big).start).toBe(1);
+      expect(big.squares[0]).toBe("start");
+      expect(big.squares[41]).toBe(board.squares[1]);
+      expect(isSubject(big.squares[40] as never)).toBe(true);
+      expect(() => parseBoard(big)).not.toThrow();
+    }
+    expect(countSquares(boardOfSize(board, 120)).quick).toBe(9);
+  });
+
+  it("can be smaller, down to 20 squares, and up to 160", () => {
+    expect(boardOfSize(board, 20).squares).toEqual(board.squares.slice(0, 20));
+    expect(boardSize(boardOfSize(board, 160))).toBe(160);
+    expect(() => boardOfSize(board, 19)).toThrow("20 to 160");
+    expect(() => boardOfSize(board, 161)).toThrow("20 to 160");
+    expect(() => boardOfSize(board, 50.5)).toThrow("20 to 160");
   });
 });

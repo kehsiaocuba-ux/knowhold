@@ -1,0 +1,7 @@
+# The game itself is copied in by npm run ios.
+Knowhold/web/
+# Xcode's own files for each person and each build
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+DerivedData/
+build/

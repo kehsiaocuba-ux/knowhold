@@ -1,0 +1,29 @@
+# Checks on every push and pull request: types, unit tests, the launcher Go tests, and the browser tests.
+name: Checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.24"
+          cache-dependency-path: |
+            desktop/launcher/go.mod
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - name: Launcher tests
+        working-directory: desktop/launcher
+        run: go vet ./... && go test ./...
+      - run: npx playwright install --with-deps chromium
+      - run: npm run e2e

@@ -1,0 +1,6652 @@
+[
+  {
+    "id": "en-g1-2-hard-art-001",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do you get if you mix all three primary colors of paint together?",
+    "choices": [
+      "Pink",
+      "Bright white",
+      "A dark brown",
+      "Sky blue"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Mixing red, yellow and blue paint gives a dark, muddy brown (almost black with some paints). Paint works by soaking up light, so each color you add soaks up more and the mix gets darker. Light is different: red, green and blue light together make white."
+  },
+  {
+    "id": "en-g1-2-hard-art-002",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which famous painter cut shapes out of colored paper when he was old?",
+    "choices": [
+      "Rembrandt",
+      "Michelangelo",
+      "Leonardo da Vinci",
+      "Henri Matisse"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Henri Matisse was a French artist. When he was old and sick and could not stand at an easel, he cut shapes out of painted paper and arranged them into big, bright pictures. He called it \"painting with scissors\"."
+  },
+  {
+    "id": "en-g1-2-hard-art-003",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is the name for an artist who makes statues?",
+    "choices": [
+      "A singer",
+      "A sculptor",
+      "A painter",
+      "A baker"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A sculptor makes statues and other three-dimensional art from stone, wood, clay or metal. Michelangelo was a famous sculptor who carved the huge statue of David more than 500 years ago."
+  },
+  {
+    "id": "en-g1-2-hard-art-004",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which colors are called warm colors?",
+    "choices": [
+      "Red, orange and yellow",
+      "Black and white",
+      "Gray and brown",
+      "Blue, green and purple"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Red, orange and yellow are warm colors because they remind us of fire and sunshine. Blue, green and purple are cool colors, like water, grass and ice. Artists use warm colors to make a picture feel happy and lively."
+  },
+  {
+    "id": "en-g1-2-hard-art-005",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do we call a drawing of a bowl of fruit on a table?",
+    "choices": [
+      "A still life",
+      "A portrait",
+      "A landscape",
+      "A cartoon"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A picture of things that do not move, like fruit, flowers and cups, is called a still life. Artists like painting still lifes because they can take their time while the objects stay still."
+  },
+  {
+    "id": "en-g1-2-hard-art-006",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a mosaic?",
+    "choices": [
+      "A big statue",
+      "A kind of paint brush",
+      "A picture made of many small tiles",
+      "A song"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A mosaic is a picture made from many small pieces of colored stone, glass or tile fitted together. The ancient Romans made beautiful mosaics on their floors, and some are still there after 2,000 years!"
+  },
+  {
+    "id": "en-g1-2-hard-art-007",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do you call the paper or cloth that a painter paints on, stretched on a wooden frame?",
+    "choices": [
+      "A sketchbook",
+      "A palette",
+      "An easel",
+      "A canvas"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A canvas is strong cloth stretched tight over a wooden frame. Painters put it on an easel and paint on it, often with oil or acrylic paint. Many famous paintings in museums are painted on canvas."
+  },
+  {
+    "id": "en-g1-2-hard-art-008",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Who painted 'The Starry Night', with a swirly blue sky and a bright moon?",
+    "choices": [
+      "Claude Monet",
+      "Vincent van Gogh",
+      "Pablo Picasso",
+      "Frida Kahlo"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Vincent van Gogh, a painter from the Netherlands, painted \"The Starry Night\" in 1889. He painted with thick, swirling brushstrokes. He also painted many pictures of bright yellow sunflowers."
+  },
+  {
+    "id": "en-g1-2-hard-art-009",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What shape are most windows of a house in a child's drawing?",
+    "choices": [
+      "Hearts",
+      "Stars",
+      "Squares or rectangles",
+      "Triangles"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Most windows are squares or rectangles, with four straight sides and four corners. Artists see the world as shapes: a house can be drawn as a square with a triangle roof on top."
+  },
+  {
+    "id": "en-g1-2-hard-art-010",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which tool do artists use to mix paint colors?",
+    "choices": [
+      "A palette",
+      "A stapler",
+      "A ruler",
+      "A pencil sharpener"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A palette is a flat board or tray where painters put little blobs of paint and mix them to make new colors. The word palette also means the set of colors an artist likes to use."
+  },
+  {
+    "id": "en-g1-2-hard-art-011",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do you call a picture that makes people laugh, often with speech bubbles?",
+    "choices": [
+      "A cartoon",
+      "A mosaic",
+      "A sculpture",
+      "A portrait"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A cartoon is a funny drawing, often with speech bubbles showing what characters say. A row of cartoon pictures telling a story is called a comic strip. Animated cartoons are drawings that move."
+  },
+  {
+    "id": "en-g1-2-hard-art-012",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which material is a pencil's writing part made of?",
+    "choices": [
+      "Chocolate",
+      "Graphite",
+      "Lead metal",
+      "Chalk only"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The gray part of a pencil is graphite, a soft form of carbon, mixed with clay. People call it \"lead\", but pencils have never had lead metal in them. Graphite leaves a dark mark when you rub it on paper."
+  },
+  {
+    "id": "en-g1-2-hard-art-013",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a self-portrait?",
+    "choices": [
+      "A picture of a dog",
+      "A picture of a house",
+      "A picture an artist makes of himself or herself",
+      "A picture of the sea"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A self-portrait is a picture an artist makes of their own face or body, often by looking in a mirror. The Mexican painter Frida Kahlo made many self-portraits with flowers in her hair."
+  },
+  {
+    "id": "en-g1-2-hard-art-014",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What happens when you add black paint to a color?",
+    "choices": [
+      "The color turns into white",
+      "The color gets lighter",
+      "The color gets darker",
+      "Nothing at all"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Adding black makes a color darker; artists call this a shade. Adding white makes a color lighter; that is called a tint. Light blue and dark blue are both blue, just lighter or darker."
+  },
+  {
+    "id": "en-g1-2-hard-art-015",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which famous museum in Paris keeps the Mona Lisa?",
+    "choices": [
+      "Big Ben",
+      "The Louvre",
+      "The White House",
+      "The Colosseum"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Mona Lisa hangs in the Louvre in Paris, France, one of the biggest art museums in the world. The museum was once a palace for kings. Today a big glass pyramid marks its entrance."
+  },
+  {
+    "id": "en-g1-2-hard-art-016",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What are the secondary colors of paint?",
+    "choices": [
+      "Orange, green and purple",
+      "Black, white and gray",
+      "Red, yellow and blue",
+      "Pink, brown and gold"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Secondary colors are made by mixing two primary colors: red and yellow make orange, yellow and blue make green, and blue and red make purple."
+  },
+  {
+    "id": "en-g1-2-hard-art-017",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In a rainbow, which color comes right after green?",
+    "choices": [
+      "Red",
+      "Pink",
+      "Orange",
+      "Blue"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The rainbow colors go red, orange, yellow, green, blue, indigo, violet. Some people remember them with the name ROY G. BIV."
+  },
+  {
+    "id": "en-g1-2-hard-art-018",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which color is at the top of a rainbow?",
+    "choices": [
+      "Violet",
+      "Red",
+      "Green",
+      "Yellow"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "In a rainbow, red is on the outside at the top and violet is on the inside at the bottom. A double rainbow has its colors the other way round in the second bow."
+  },
+  {
+    "id": "en-g1-2-hard-art-019",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a silhouette?",
+    "choices": [
+      "A dark shape of something seen against the light",
+      "A very bright painting",
+      "A kind of statue",
+      "A music lesson"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A silhouette shows only the outline of something, filled in with one dark color, like your shadow on a wall. Long ago people cut silhouette portraits out of black paper."
+  },
+  {
+    "id": "en-g1-2-hard-art-020",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is an art gallery?",
+    "choices": [
+      "A kitchen tool",
+      "A place where cars are fixed",
+      "A kind of paintbrush",
+      "A place where art is shown"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "An art gallery is a room or building where paintings, photos and sculptures are shown so people can look at them. Big galleries are often called museums."
+  },
+  {
+    "id": "en-g1-2-hard-art-021",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Very old paintings on cave walls, like in Lascaux in France, mostly show what?",
+    "choices": [
+      "Animals like horses and bison",
+      "Castles and kings",
+      "Cars and trucks",
+      "Rockets and planets"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The cave paintings of Lascaux in France are about 17,000 years old. The painters showed horses, deer and bison using colors made from earth and charcoal."
+  },
+  {
+    "id": "en-g1-2-hard-art-022",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What does the conductor of an orchestra do?",
+    "choices": [
+      "Builds the instruments",
+      "Leads the musicians",
+      "Cleans the stage",
+      "Sells the tickets"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A conductor stands in front of an orchestra and moves a small stick called a baton. This shows the musicians when to start, how fast to play and how loud."
+  },
+  {
+    "id": "en-g1-2-hard-art-023",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What does a composer do?",
+    "choices": [
+      "Writes music",
+      "Builds houses",
+      "Paints walls",
+      "Takes photos"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A composer writes music for others to play and sing. Mozart and Beethoven were famous composers who lived about 250 years ago."
+  },
+  {
+    "id": "en-g1-2-hard-art-024",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "How many strings does a violin usually have?",
+    "choices": [
+      "Four",
+      "Two",
+      "Ten",
+      "One"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A violin has four strings. The player presses the strings with the fingers of one hand and moves a bow across them with the other hand."
+  },
+  {
+    "id": "en-g1-2-hard-art-025",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is shading in a drawing?",
+    "choices": [
+      "Adding glitter",
+      "Erasing everything",
+      "Cutting the paper",
+      "Making parts darker to show shadow"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Shading means coloring some parts darker, where the light does not reach. It makes flat drawings look round and real."
+  },
+  {
+    "id": "en-g1-2-hard-art-026",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is an outline?",
+    "choices": [
+      "A frame for a mirror",
+      "A kind of brush",
+      "A line around the edge of a shape",
+      "A color in the middle"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "An outline is the line that shows the edge of a shape. Coloring books have outlines, and you fill in the colors inside them."
+  },
+  {
+    "id": "en-g1-2-hard-art-027",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "A picture of a butterfly has both halves the same. What do we call that?",
+    "choices": [
+      "Empty",
+      "Upside down",
+      "Broken",
+      "Symmetrical"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Something is symmetrical when one half is a mirror copy of the other half. Butterflies, faces and many leaves are almost symmetrical."
+  },
+  {
+    "id": "en-g1-2-hard-art-028",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is pottery?",
+    "choices": [
+      "Making pots and bowls out of clay",
+      "Painting cars",
+      "Cooking soup",
+      "Growing plants in pots"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Pottery is the art of shaping clay into pots, cups and bowls and then baking it until it is hard. People have made pottery for more than 10,000 years."
+  },
+  {
+    "id": "en-g1-2-hard-art-029",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is weaving?",
+    "choices": [
+      "Carving wood",
+      "Crossing threads over and under to make cloth",
+      "Folding paper",
+      "Painting with water"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Weaving crosses threads over and under each other on a frame called a loom. Blankets, rugs and baskets can all be woven."
+  },
+  {
+    "id": "en-g1-2-hard-art-030",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What are stained-glass windows made of?",
+    "choices": [
+      "Colored paper",
+      "Pieces of colored glass",
+      "Ice",
+      "Painted wood"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Stained-glass windows are made of small pieces of colored glass held together with strips of lead. When the sun shines through, the colors glow. Many old churches have them."
+  },
+  {
+    "id": "en-g1-2-hard-art-031",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is calligraphy?",
+    "choices": [
+      "The art of beautiful handwriting",
+      "Painting with your feet",
+      "A kind of dance",
+      "A way of taking photos"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Calligraphy means beautiful writing. Calligraphers use special pens or brushes to make letters with thick and thin lines. It is an old art in China, Japan and the Arab world."
+  },
+  {
+    "id": "en-g1-2-hard-art-032",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which tool helps you draw a perfect circle?",
+    "choices": [
+      "A compass",
+      "A stapler",
+      "A ruler",
+      "An eraser"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A drawing compass has two legs: one with a point that stays still and one with a pencil that turns around it, making a perfect circle."
+  },
+  {
+    "id": "en-g1-2-hard-art-033",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Who wrote and drew the pictures for 'The Cat in the Hat'?",
+    "choices": [
+      "Dr. Seuss",
+      "Pablo Picasso",
+      "Vincent van Gogh",
+      "Walt Disney"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Dr. Seuss was the pen name of Theodor Geisel, an American writer and artist. 'The Cat in the Hat' came out in 1957 and helped many children learn to read."
+  },
+  {
+    "id": "en-g1-2-hard-art-034",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Who created Mickey Mouse?",
+    "choices": [
+      "Leonardo da Vinci",
+      "Claude Monet",
+      "Walt Disney",
+      "Dr. Seuss"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Walt Disney and his friend Ub Iwerks created Mickey Mouse in 1928. Mickey's first famous cartoon was 'Steamboat Willie'."
+  },
+  {
+    "id": "en-g1-2-hard-art-035",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Who painted the famous picture 'Sunflowers'?",
+    "choices": [
+      "Walt Disney",
+      "Henri Matisse",
+      "Leonardo da Vinci",
+      "Vincent van Gogh"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Vincent van Gogh painted a whole series of sunflower pictures in 1888 in the south of France, to decorate a room for his friend, the painter Paul Gauguin."
+  },
+  {
+    "id": "en-g1-2-hard-art-036",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is papier-mache made from?",
+    "choices": [
+      "Metal and glass",
+      "Wool and cotton",
+      "Strips of paper and paste",
+      "Stone and sand"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "To make papier-mache you dip strips of paper in paste and lay them over a shape, like a balloon. When it dries it is hard, and you can paint it. Pinatas are often made this way."
+  },
+  {
+    "id": "en-g1-2-hard-art-037",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What does a potter's wheel do?",
+    "choices": [
+      "Spins clay so it can be shaped",
+      "Plays music",
+      "Cuts paper",
+      "Rolls paint on walls"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A potter's wheel is a flat round table that spins. The potter puts wet clay in the middle and shapes it with wet hands into a bowl or a vase."
+  },
+  {
+    "id": "en-g1-2-hard-art-038",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which tall poles, carved with animals and faces, were made by Native peoples of the Pacific Northwest?",
+    "choices": [
+      "Flag poles",
+      "Telephone poles",
+      "Totem poles",
+      "Fishing poles"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Totem poles are carved from big cedar trees by Native peoples of the Pacific Northwest, in Canada and Alaska. The carved animals tell family stories and history."
+  },
+  {
+    "id": "en-g1-2-hard-art-039",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What are puppets that hang from strings called?",
+    "choices": [
+      "Magnets",
+      "Marionettes",
+      "Mannequins",
+      "Mittens"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A marionette is a puppet moved from above by strings. The puppeteer moves a wooden bar and the strings pull the arms, legs and head."
+  },
+  {
+    "id": "en-g1-2-hard-art-040",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a duet?",
+    "choices": [
+      "A very long song",
+      "A group of ten singers",
+      "Music played or sung by two people",
+      "A song with no words"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A duet is music for two performers, like two singers or a singer and a piano player. Music for three is a trio."
+  },
+  {
+    "id": "en-g1-2-hard-art-041",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is the very famous iron tower in Paris called?",
+    "choices": [
+      "Big Ben",
+      "The Space Needle",
+      "The Eiffel Tower",
+      "The Leaning Tower"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Eiffel Tower was built in 1889 by Gustave Eiffel's company for a world's fair. It is about 330 meters tall, and millions of people climb it every year."
+  },
+  {
+    "id": "en-g1-2-hard-art-042",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do we call a tiny copy of something, like a little house for dolls?",
+    "choices": [
+      "A miniature",
+      "A mural",
+      "A monster",
+      "A museum"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A miniature is a very small copy of something. Dollhouses, model trains and tiny paintings are all miniatures."
+  },
+  {
+    "id": "en-g1-2-hard-art-043",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What kind of animal is the cartoon character Snoopy?",
+    "choices": [
+      "A cat",
+      "A bird",
+      "A mouse",
+      "A dog"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Snoopy is a beagle, a kind of dog. He was drawn by Charles Schulz in the comic strip 'Peanuts', which started in 1950. His little yellow bird friend is Woodstock."
+  },
+  {
+    "id": "en-g1-2-hard-art-044",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a mask?",
+    "choices": [
+      "A cover for the face",
+      "A kind of shoe",
+      "A paint color",
+      "A musical note"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A mask covers the face. People around the world make masks for festivals, plays and celebrations, from wood, paper, feathers or cloth."
+  },
+  {
+    "id": "en-g1-2-hard-art-045",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which material do artists use to draw with soft, black, smudgy lines?",
+    "choices": [
+      "Chalk",
+      "Charcoal",
+      "Glue",
+      "Ink"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Charcoal is burnt wood. It makes soft black lines that you can smudge with your finger. People have drawn with charcoal since the time of the cave painters."
+  },
+  {
+    "id": "en-g1-2-hard-art-046",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a play?",
+    "choices": [
+      "A kind of painting",
+      "A song for one person",
+      "A sculpture of a child",
+      "A story acted out on a stage"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A play is a story that actors perform on a stage for an audience. The people who write plays are called playwrights. Shakespeare wrote many famous plays."
+  },
+  {
+    "id": "en-g1-2-hard-art-047",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do we call the words of a song?",
+    "choices": [
+      "The lyrics",
+      "The notes",
+      "The frame",
+      "The drums"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The lyrics are the words of a song. The tune is the melody. Some people write the lyrics and others write the music."
+  },
+  {
+    "id": "en-g1-2-hard-art-048",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which part of the body does a tap dancer use to make sounds?",
+    "choices": [
+      "The feet, with metal taps on the shoes",
+      "The knees",
+      "The nose",
+      "The hands"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Tap dancers wear shoes with small metal plates on the toes and heels. Each step makes a clicking sound, so the dancer is also a drummer."
+  },
+  {
+    "id": "en-g1-2-hard-art-049",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do we call black, white and gray, which go with almost every color?",
+    "choices": [
+      "Warm colors",
+      "Primary colors",
+      "Neutral colors",
+      "Rainbow colors"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Black, white and gray (and often brown and beige) are called neutral colors. They are calm and go well with bright colors, so they are often used for backgrounds."
+  },
+  {
+    "id": "en-g1-2-hard-art-050",
+    "subject": "art",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a landmark sculpture in Rio de Janeiro, Brazil, that shows a man with open arms on a mountain?",
+    "choices": [
+      "The Sphinx",
+      "The Statue of Liberty",
+      "The Thinker",
+      "Christ the Redeemer"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Christ the Redeemer stands on Corcovado mountain above Rio de Janeiro. It is about 30 meters tall with arms stretched wide, and it was finished in 1931."
+  },
+  {
+    "id": "en-g1-2-hard-sports-001",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "How many players from one team play on a soccer field at the same time?",
+    "choices": [
+      "5",
+      "20",
+      "11",
+      "2"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A soccer team has 11 players on the field: one goalkeeper and ten others. Soccer is the most popular sport in the world, and in most countries it is called football."
+  },
+  {
+    "id": "en-g1-2-hard-sports-002",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "How many points is a basket usually worth in basketball, when shot from close to the hoop?",
+    "choices": [
+      "100",
+      "1",
+      "10",
+      "2"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A regular basket is worth 2 points. A shot from far away, behind the three-point line, is worth 3, and a free throw after a foul is worth 1."
+  },
+  {
+    "id": "en-g1-2-hard-sports-003",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In which sport do players use a bat and try to hit a home run?",
+    "choices": [
+      "Baseball",
+      "Swimming",
+      "Tennis",
+      "Skiing"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "In baseball a batter tries to hit the ball far. A home run means hitting it so far, often over the fence, that the batter can run around all four bases and score. Baseball is very popular in the United States, Japan and the Caribbean."
+  },
+  {
+    "id": "en-g1-2-hard-sports-004",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is the name of the line where a running race finishes?",
+    "choices": [
+      "The finish line",
+      "The start line",
+      "The side line",
+      "The goal post"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Runners start at the start line and race to the finish line. The first runner to cross it wins. In close races, cameras take pictures to see who crossed first."
+  },
+  {
+    "id": "en-g1-2-hard-sports-005",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In which sport do people ride horses and jump over fences?",
+    "choices": [
+      "Show jumping",
+      "Golf",
+      "Ping-pong",
+      "Bowling"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "In show jumping, a rider and horse jump over fences and poles in a ring. They must not knock the poles down. It is one of the horse-riding sports at the Olympic Games."
+  },
+  {
+    "id": "en-g1-2-hard-sports-006",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which sport is played on ice with sticks and a puck?",
+    "choices": [
+      "Ice hockey",
+      "Baseball",
+      "Volleyball",
+      "Soccer"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Ice hockey is played on ice. Players wear skates and use sticks to hit a hard, flat rubber disc called a puck into the other team's net. It is very popular in Canada."
+  },
+  {
+    "id": "en-g1-2-hard-sports-007",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do we call the person who teaches and trains a sports team?",
+    "choices": [
+      "The fan",
+      "The coach",
+      "The referee",
+      "The mascot"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The coach teaches players skills, plans how the team will play and helps them get better. The referee is different: the referee makes sure everyone follows the rules during the game."
+  },
+  {
+    "id": "en-g1-2-hard-sports-008",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In tennis, what is the net for?",
+    "choices": [
+      "To catch fish",
+      "The ball must go over it",
+      "To hold the rackets",
+      "To sit on"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "In tennis the ball must be hit over the net into the other side of the court. If the ball hits the net and falls back, the player loses the point."
+  },
+  {
+    "id": "en-g1-2-hard-sports-009",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which of these is a water sport?",
+    "choices": [
+      "Swimming",
+      "Running",
+      "Cycling",
+      "Skating"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Swimming is done in water. Other water sports include diving, water polo, surfing and rowing. Learning to swim is also an important way to stay safe near water."
+  },
+  {
+    "id": "en-g1-2-hard-sports-010",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do you call a sport where you race on a bicycle?",
+    "choices": [
+      "Cycling",
+      "Rowing",
+      "Boxing",
+      "Fencing"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Racing on a bicycle is called cycling. The most famous bike race is the Tour de France, where riders race around France for three weeks every July."
+  },
+  {
+    "id": "en-g1-2-hard-sports-011",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which part of your body do you use most to kick a ball?",
+    "choices": [
+      "Your nose",
+      "Your foot",
+      "Your elbow",
+      "Your ear"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "You kick a ball with your foot. Soccer players use the inside of the foot for careful passes and the top of the foot, the instep, for strong shots."
+  },
+  {
+    "id": "en-g1-2-hard-sports-012",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "How many people play on each side in a game of doubles tennis?",
+    "choices": [
+      "11",
+      "2",
+      "1",
+      "4"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "In doubles tennis, two players play on each side of the net. When one person plays against one other person, it is called singles."
+  },
+  {
+    "id": "en-g1-2-hard-sports-013",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In which sport do two athletes fight in a ring, wearing padded gloves?",
+    "choices": [
+      "Tennis",
+      "Boxing",
+      "Swimming",
+      "Golf"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Boxers wear padded gloves to protect their hands and the other boxer. Boxing matches are divided into short parts called rounds, with a rest between them."
+  },
+  {
+    "id": "en-g1-2-hard-sports-014",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a marathon?",
+    "choices": [
+      "A swimming pool",
+      "A short jump",
+      "A kind of ball",
+      "A very long running race"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A marathon is a running race about 42 kilometers (26 miles) long. It is named after a town in Greece. Runners train for months to be able to finish one."
+  },
+  {
+    "id": "en-g1-2-hard-sports-015",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Why do athletes warm up before playing?",
+    "choices": [
+      "To make the game shorter",
+      "To get their muscles ready and avoid getting hurt",
+      "To make the ball bigger",
+      "To get sleepy"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Warming up with easy running and stretching makes the muscles warm and loose, and the heart beats a bit faster. This helps athletes play better and makes injuries less likely."
+  },
+  {
+    "id": "en-g1-2-hard-sports-016",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "How many holes does a full golf course usually have?",
+    "choices": [
+      "18",
+      "10",
+      "50",
+      "9"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A full round of golf has 18 holes. Players try to get the ball into each hole with as few hits, or strokes, as possible."
+  },
+  {
+    "id": "en-g1-2-hard-sports-017",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In a relay race, what do runners pass to each other?",
+    "choices": [
+      "A ball",
+      "A baton",
+      "A shoe",
+      "A flag"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A baton is a short tube. Each runner must pass it to the next runner inside a marked zone. Dropping it can lose the race."
+  },
+  {
+    "id": "en-g1-2-hard-sports-018",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In baseball, how many strikes does a batter get before being out?",
+    "choices": [
+      "Ten",
+      "Three",
+      "One",
+      "Five"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A batter gets three strikes. A strike is a good pitch the batter does not hit, or a swing and a miss. 'Three strikes, you're out!'"
+  },
+  {
+    "id": "en-g1-2-hard-sports-019",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In basketball, what is it called when you bounce the ball as you move?",
+    "choices": [
+      "Dribbling",
+      "Kicking",
+      "Passing",
+      "Serving"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "In basketball you must dribble, or bounce the ball, while you walk or run with it. Walking without dribbling is called traveling."
+  },
+  {
+    "id": "en-g1-2-hard-sports-020",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What does a lifeguard do?",
+    "choices": [
+      "Teaches math",
+      "Sells ice cream",
+      "Watches swimmers and keeps them safe",
+      "Cleans the pool"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Lifeguards watch people swimming at pools and beaches. They are trained to rescue swimmers and give first aid."
+  },
+  {
+    "id": "en-g1-2-hard-sports-021",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is the highest belt in karate usually?",
+    "choices": [
+      "White",
+      "Green",
+      "Black",
+      "Yellow"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A black belt shows a karate student has learned a lot. Even black belts keep training, and there are different levels, called dan, of black belt."
+  },
+  {
+    "id": "en-g1-2-hard-sports-022",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In which running race do athletes jump over barriers?",
+    "choices": [
+      "The sprint",
+      "The relay",
+      "The hurdles",
+      "The marathon"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Hurdles are barriers on the track. Hurdlers run and jump over them without slowing down. Races are often 100, 110 or 400 meters long."
+  },
+  {
+    "id": "en-g1-2-hard-sports-023",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which sport is Serena Williams famous for?",
+    "choices": [
+      "Golf",
+      "Swimming",
+      "Soccer",
+      "Tennis"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Serena Williams is an American tennis player who won 23 Grand Slam singles titles. She and her sister Venus also won many doubles titles together."
+  },
+  {
+    "id": "en-g1-2-hard-sports-024",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which sport did Michael Jordan play?",
+    "choices": [
+      "Basketball",
+      "Hockey",
+      "Tennis",
+      "Baseball"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Michael Jordan won six NBA championships with the Chicago Bulls in the 1990s. Many people think he was the best basketball player ever."
+  },
+  {
+    "id": "en-g1-2-hard-sports-025",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which sport made Pele from Brazil famous?",
+    "choices": [
+      "Soccer",
+      "Tennis",
+      "Basketball",
+      "Boxing"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Pele (1940 to 2022) was a Brazilian soccer player. He won the World Cup three times, in 1958, 1962 and 1970."
+  },
+  {
+    "id": "en-g1-2-hard-sports-026",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which sport is Simone Biles famous for?",
+    "choices": [
+      "Skating",
+      "Swimming",
+      "Gymnastics",
+      "Running"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Simone Biles is an American gymnast who has won many Olympic and world titles. Some moves are named after her because she was the first to do them."
+  },
+  {
+    "id": "en-g1-2-hard-sports-027",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a slam dunk in basketball?",
+    "choices": [
+      "Jumping up and pushing the ball down through the hoop",
+      "Bouncing the ball very low",
+      "Throwing the ball from far away",
+      "Passing to a teammate"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "In a slam dunk, a player jumps high and pushes the ball straight down through the hoop. Fans love dunks because they need big jumps."
+  },
+  {
+    "id": "en-g1-2-hard-sports-028",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In which sport do players use a bat and a wicket?",
+    "choices": [
+      "Hockey",
+      "Tennis",
+      "Golf",
+      "Cricket"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Cricket is played with a flat bat and a hard ball. The bowler tries to hit the wicket, three sticks called stumps, and the batter defends it. It is very popular in India, England and Australia."
+  },
+  {
+    "id": "en-g1-2-hard-sports-029",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "The most famous bicycle race, held every July since 1903, goes around which country?",
+    "choices": [
+      "France",
+      "Brazil",
+      "Kenya",
+      "China"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Tour de France is a bicycle race around France that lasts three weeks in July. It started in 1903. The leader wears a yellow jersey."
+  },
+  {
+    "id": "en-g1-2-hard-sports-030",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Sumo wrestling comes from which country?",
+    "choices": [
+      "Japan",
+      "Canada",
+      "Egypt",
+      "Mexico"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Sumo is Japan's national sport. Two big wrestlers try to push each other out of a round ring or make the other touch the ground with anything but the feet."
+  },
+  {
+    "id": "en-g1-2-hard-sports-031",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do we call swimming on your back?",
+    "choices": [
+      "Doggy paddle",
+      "Breaststroke",
+      "Butterfly",
+      "Backstroke"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "In backstroke you float on your back and move your arms over your head one at a time. It is the only Olympic stroke that starts in the water."
+  },
+  {
+    "id": "en-g1-2-hard-sports-032",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "For whom are the Paralympic Games?",
+    "choices": [
+      "Computer players",
+      "Only children",
+      "Athletes with disabilities",
+      "Animals"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Paralympic Games are for athletes with disabilities. They are held right after the Olympic Games, in the same city. Athletes race in wheelchairs, play blind soccer and much more."
+  },
+  {
+    "id": "en-g1-2-hard-sports-033",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a lap in a running track?",
+    "choices": [
+      "Once all the way around",
+      "A short rest",
+      "A kind of shoe",
+      "A jump"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "One lap is once around the track. A normal outdoor track is 400 meters around, so four laps is 1,600 meters."
+  },
+  {
+    "id": "en-g1-2-hard-sports-034",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which of these balls is the biggest?",
+    "choices": [
+      "A ping-pong ball",
+      "A golf ball",
+      "A tennis ball",
+      "A basketball"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A basketball is about 24 centimeters across, much bigger than a tennis ball (about 7), a golf ball (about 4) or a ping-pong ball (4)."
+  },
+  {
+    "id": "en-g1-2-hard-sports-035",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a team captain?",
+    "choices": [
+      "The driver of the team bus",
+      "The team's doctor",
+      "The leader of the players on a team",
+      "The person who sells tickets"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The captain is a player who leads the team on the field. In some sports the captain talks to the referee and chooses sides at the coin toss."
+  },
+  {
+    "id": "en-g1-2-hard-sports-036",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is the Super Bowl?",
+    "choices": [
+      "A bowling tournament",
+      "The championship game of American football",
+      "A big cereal bowl",
+      "A swimming race"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Super Bowl is the final game of the NFL season in the United States. It is played every year in February and is one of the most watched TV shows."
+  },
+  {
+    "id": "en-g1-2-hard-sports-037",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Where were the first Olympic Games held, long ago?",
+    "choices": [
+      "In Canada",
+      "In Brazil",
+      "In ancient Greece",
+      "In ancient China"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The first Olympic Games were held in Olympia, in ancient Greece, in 776 BC. The modern Olympic Games started in Athens in 1896."
+  },
+  {
+    "id": "en-g1-2-hard-sports-038",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is carried from Greece to light a big fire at the start of each Olympic Games?",
+    "choices": [
+      "The Olympic torch",
+      "A gold medal",
+      "A soccer ball",
+      "A flag"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Olympic flame is lit in Olympia, Greece, with the sun's rays and a mirror. Runners carry the torch to the host city, where it lights a big fire at the opening ceremony."
+  },
+  {
+    "id": "en-g1-2-hard-sports-039",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In tennis, what is the serve?",
+    "choices": [
+      "The last hit of the game",
+      "A drink for the players",
+      "A kind of racket",
+      "The hit that starts each point"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The serve starts every point in tennis. The server tosses the ball up and hits it over the net into a box on the other side."
+  },
+  {
+    "id": "en-g1-2-hard-sports-040",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What happens between the two halves of a soccer game?",
+    "choices": [
+      "The fans play",
+      "A break called half-time",
+      "The teams go home",
+      "The ball is painted"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A soccer game has two halves of 45 minutes. In the 15-minute break, called half-time, the players rest, drink water and listen to their coach."
+  },
+  {
+    "id": "en-g1-2-hard-sports-041",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a home game?",
+    "choices": [
+      "A game played at your team's own field",
+      "A game with no fans",
+      "A video game",
+      "A game played in your bedroom"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A home game is played at your team's own field or stadium, with your fans. A game at the other team's field is an away game."
+  },
+  {
+    "id": "en-g1-2-hard-sports-042",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do you call a player who stops the other team from scoring?",
+    "choices": [
+      "A defender",
+      "A coach",
+      "A fan",
+      "A striker"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Defenders play near their own goal and try to stop the other team from scoring. Attackers, or strikers, try to score goals."
+  },
+  {
+    "id": "en-g1-2-hard-sports-043",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is the goal of bowling?",
+    "choices": [
+      "To hit a ball over a net",
+      "To knock down as many pins as possible",
+      "To run around bases",
+      "To throw the ball into a basket"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "In bowling you roll a heavy ball down a long lane to knock down 10 pins. You get two tries in each frame, and a game has 10 frames."
+  },
+  {
+    "id": "en-g1-2-hard-sports-044",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which sport has players who are 'pitcher', 'catcher' and 'shortstop'?",
+    "choices": [
+      "Baseball",
+      "Tennis",
+      "Soccer",
+      "Swimming"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "In baseball the pitcher throws, the catcher catches behind home plate, and the shortstop plays between second and third base."
+  },
+  {
+    "id": "en-g1-2-hard-sports-045",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In a soccer game, who can use their hands only inside their own penalty area?",
+    "choices": [
+      "The striker",
+      "The referee",
+      "Every player",
+      "The goalkeeper"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The goalkeeper may catch and hold the ball with the hands, but only inside the big box in front of the goal, called the penalty area."
+  },
+  {
+    "id": "en-g1-2-hard-sports-046",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do you call a very short, very fast running race, like 100 meters?",
+    "choices": [
+      "A relay of cars",
+      "A marathon",
+      "A sprint",
+      "A walk"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A sprint is a short race run at top speed. The 100 meters is the most famous sprint; the fastest runners finish it in under 10 seconds."
+  },
+  {
+    "id": "en-g1-2-hard-sports-047",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What does it mean to 'forfeit' a game?",
+    "choices": [
+      "To give up and lose without playing",
+      "To win by a lot",
+      "To play two games",
+      "To change teams"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A team that forfeits gives up the game, so the other team wins. This can happen if not enough players come."
+  },
+  {
+    "id": "en-g1-2-hard-sports-048",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In which sport do you score a 'try' by putting the ball down over the line?",
+    "choices": [
+      "Bowling",
+      "Tennis",
+      "Baseball",
+      "Rugby"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "In rugby, players carry an oval ball and score a try by putting it down on the ground behind the other team's goal line. A try is worth 5 points."
+  },
+  {
+    "id": "en-g1-2-hard-sports-049",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a stadium?",
+    "choices": [
+      "A small boat",
+      "A sports shoe",
+      "A big place with seats around a field for watching sports",
+      "A kind of ball"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A stadium has rows of seats around a field or track. The biggest stadiums hold more than 100,000 fans."
+  },
+  {
+    "id": "en-g1-2-hard-sports-050",
+    "subject": "sports",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Why do athletes sleep well before a big game?",
+    "choices": [
+      "So they can skip the game",
+      "Sleep makes them taller at once",
+      "Because games start at night",
+      "Sleep helps the body rest and get strong"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "When you sleep, your muscles repair and your brain rests. Athletes who sleep well react faster and get hurt less."
+  },
+  {
+    "id": "en-g1-2-hard-math-001",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is 12 + 9?",
+    "choices": [
+      "19",
+      "21",
+      "22",
+      "20"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "12 + 9 = 21. A trick: 9 is one less than 10, so add 10 to get 22 and then take away 1 to get 21."
+  },
+  {
+    "id": "en-g1-2-hard-math-002",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is 15 − 7?",
+    "choices": [
+      "22",
+      "9",
+      "8",
+      "7"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "15 − 7 = 8. You can count up from 7 to 15: 8, 9, 10, 11, 12, 13, 14, 15 is 8 steps. Check: 8 + 7 = 15."
+  },
+  {
+    "id": "en-g1-2-hard-math-003",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is 3 + 4 + 5?",
+    "choices": [
+      "11",
+      "12",
+      "345",
+      "13"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "3 + 4 + 5 = 12. Add two numbers first: 3 + 4 = 7, then 7 + 5 = 12. You can add numbers in any order and get the same total."
+  },
+  {
+    "id": "en-g1-2-hard-math-004",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which number is 10 more than 47?",
+    "choices": [
+      "147",
+      "57",
+      "37",
+      "48"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "10 more than 47 is 57. Adding 10 makes the tens digit go up by 1 (from 4 to 5) and the ones digit stays the same."
+  },
+  {
+    "id": "en-g1-2-hard-math-005",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "How many tens are in 100?",
+    "choices": [
+      "5",
+      "1",
+      "100",
+      "10"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "There are 10 tens in 100: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100. That is why 100 is written with a 1 in the hundreds place."
+  },
+  {
+    "id": "en-g1-2-hard-math-006",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is 2 + 2 + 2 + 2?",
+    "choices": [
+      "6",
+      "8",
+      "2222",
+      "10"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "2 + 2 + 2 + 2 = 8. Adding the same number again and again is the same as multiplying: four 2s is 4 × 2 = 8."
+  },
+  {
+    "id": "en-g1-2-hard-math-007",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "How many corners does a rectangle have?",
+    "choices": [
+      "4",
+      "0",
+      "5",
+      "3"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A rectangle has 4 corners and 4 sides. Its corners are all square corners, called right angles. A door and a book are rectangles."
+  },
+  {
+    "id": "en-g1-2-hard-math-008",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What time is it when the short hand points to 3 and the long hand points to 12?",
+    "choices": [
+      "3 o'clock",
+      "6 o'clock",
+      "12 o'clock",
+      "12:15"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "On a clock the short hand shows the hour and the long hand shows the minutes. When the long hand points straight up at 12, it is exactly \"o'clock\", so this is 3 o'clock."
+  },
+  {
+    "id": "en-g1-2-hard-math-009",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which number is odd?",
+    "choices": [
+      "12",
+      "7",
+      "4",
+      "10"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "7 is odd: it cannot be split into two equal groups of whole things. Odd numbers end in 1, 3, 5, 7 or 9. Even numbers end in 0, 2, 4, 6 or 8."
+  },
+  {
+    "id": "en-g1-2-hard-math-010",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is half of 20?",
+    "choices": [
+      "10",
+      "40",
+      "2",
+      "5"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Half of 20 is 10, because 10 + 10 = 20. Halving means sharing equally between two."
+  },
+  {
+    "id": "en-g1-2-hard-math-011",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Count back by 5s: 30, 25, 20, ... What comes next?",
+    "choices": [
+      "15",
+      "5",
+      "10",
+      "19"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Counting back by 5s takes away 5 each time: 30, 25, 20, 15. Counting by 5s is like counting the fingers on many hands."
+  },
+  {
+    "id": "en-g1-2-hard-math-012",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "How many months are in a year?",
+    "choices": [
+      "10",
+      "52",
+      "12",
+      "7"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A year has 12 months, from January to December. A year also has 52 weeks and 365 days (366 in a leap year)."
+  },
+  {
+    "id": "en-g1-2-hard-math-013",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "A pizza is cut into 4 equal pieces. You eat 1 piece. What part did you eat?",
+    "choices": [
+      "Two thirds",
+      "One half",
+      "All of it",
+      "One quarter"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Cutting something into 4 equal pieces makes quarters. Eating 1 piece means you ate one quarter, written 1/4. Two pieces would be half."
+  },
+  {
+    "id": "en-g1-2-hard-math-014",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which is heavier: 1 kilogram of feathers or 1 kilogram of rocks?",
+    "choices": [
+      "The feathers",
+      "The rocks",
+      "They weigh the same",
+      "You cannot know"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Both weigh exactly 1 kilogram, so they weigh the same! The feathers take up much more space, but weight does not depend on size. It is a famous trick question."
+  },
+  {
+    "id": "en-g1-2-hard-math-015",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is 5 + 5 + 5?",
+    "choices": [
+      "10",
+      "15",
+      "20",
+      "555"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "5 + 5 + 5 = 15. Three groups of 5 is 3 × 5 = 15, like the fingers on three hands."
+  },
+  {
+    "id": "en-g1-2-hard-math-016",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is 14 + 8?",
+    "choices": [
+      "21",
+      "24",
+      "20",
+      "22"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Make a ten first: 14 + 6 = 20, then add the 2 that are left: 20 + 2 = 22."
+  },
+  {
+    "id": "en-g1-2-hard-math-017",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is 23 + 10?",
+    "choices": [
+      "43",
+      "33",
+      "32",
+      "24"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Adding 10 adds one to the tens digit: 2 tens become 3 tens, and the 3 ones stay. So 23 + 10 = 33."
+  },
+  {
+    "id": "en-g1-2-hard-math-018",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is 30 − 12?",
+    "choices": [
+      "12",
+      "22",
+      "28",
+      "18"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Take away 10 first: 30 − 10 = 20. Then take away 2 more: 20 − 2 = 18."
+  },
+  {
+    "id": "en-g1-2-hard-math-019",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is 17 − 9?",
+    "choices": [
+      "26",
+      "9",
+      "7",
+      "8"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Think: 9 + what = 17? 9 + 1 = 10 and 10 + 7 = 17, so 1 + 7 = 8. So 17 − 9 = 8."
+  },
+  {
+    "id": "en-g1-2-hard-math-020",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is 9 plus 9?",
+    "choices": [
+      "16",
+      "19",
+      "99",
+      "18"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "9 + 9 is a double. 9 is one less than 10, and 10 + 10 = 20, so 9 + 9 = 20 − 2 = 18."
+  },
+  {
+    "id": "en-g1-2-hard-math-021",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is double 7?",
+    "choices": [
+      "14",
+      "15",
+      "77",
+      "12"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Double 7 is 7 + 7 = 14. A trick: double 5 is 10, and double 2 is 4, so double 7 is 10 + 4 = 14."
+  },
+  {
+    "id": "en-g1-2-hard-math-022",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is half of 16?",
+    "choices": [
+      "6",
+      "7",
+      "8",
+      "32"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Half of 16 is 8, because 8 + 8 = 16. If 16 children make two equal teams, each team has 8 children."
+  },
+  {
+    "id": "en-g1-2-hard-math-023",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "A honeycomb cell is a hexagon. How many sides does it have?",
+    "choices": [
+      "5",
+      "7",
+      "6",
+      "8"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A hexagon has 6 sides and 6 corners. The cells in a honeycomb are hexagons."
+  },
+  {
+    "id": "en-g1-2-hard-math-024",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "How many sides does a pentagon have?",
+    "choices": [
+      "8",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A pentagon has 5 sides. 'Penta' means five. The Pentagon in Washington, D.C., is a big building shaped like one."
+  },
+  {
+    "id": "en-g1-2-hard-math-025",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "The long hand of a clock points to 6, and the short hand is between 2 and 3. What time is it?",
+    "choices": [
+      "2 o'clock",
+      "Half past 6",
+      "Half past 2 (2:30)",
+      "6 o'clock"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "When the long hand points to 6, it is half past the hour, 30 minutes. The short hand has passed 2 but not reached 3, so it is 2:30."
+  },
+  {
+    "id": "en-g1-2-hard-math-026",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "How many minutes are in half an hour?",
+    "choices": [
+      "60",
+      "50",
+      "30",
+      "15"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "An hour has 60 minutes. Half of 60 is 30, so half an hour is 30 minutes."
+  },
+  {
+    "id": "en-g1-2-hard-math-027",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which number is 100 more than 250?",
+    "choices": [
+      "350",
+      "150",
+      "260",
+      "251"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Adding 100 adds one to the hundreds digit: 2 hundreds become 3 hundreds. So 250 + 100 = 350."
+  },
+  {
+    "id": "en-g1-2-hard-math-028",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In the number 52, what is the 5 worth?",
+    "choices": [
+      "52",
+      "5",
+      "2",
+      "50"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The 5 is in the tens place, so it means 5 tens, which is 50. The 2 is in the ones place and means 2."
+  },
+  {
+    "id": "en-g1-2-hard-math-029",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which is the biggest number: 89, 98, 79 or 97?",
+    "choices": [
+      "98",
+      "89",
+      "79",
+      "97"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Look at the tens first: 98 and 97 both have 9 tens. Then look at the ones: 8 is more than 7, so 98 is the biggest."
+  },
+  {
+    "id": "en-g1-2-hard-math-030",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "How many nickels make 25 cents?",
+    "choices": [
+      "5",
+      "4",
+      "25",
+      "2"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A nickel is 5 cents. Count by fives: 5, 10, 15, 20, 25. That is 5 nickels."
+  },
+  {
+    "id": "en-g1-2-hard-math-031",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which US coin is worth 25 cents?",
+    "choices": [
+      "A penny",
+      "A quarter",
+      "A nickel",
+      "A dime"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A quarter is worth 25 cents, a quarter of a dollar. Four quarters make one dollar."
+  },
+  {
+    "id": "en-g1-2-hard-math-032",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Count by 3s: 3, 6, 9, ... What comes next?",
+    "choices": [
+      "10",
+      "15",
+      "11",
+      "12"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Counting by 3s adds 3 each time: 3, 6, 9, 12, 15."
+  },
+  {
+    "id": "en-g1-2-hard-math-033",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is 38 rounded to the nearest ten?",
+    "choices": [
+      "38",
+      "35",
+      "40",
+      "30"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "38 is between 30 and 40. It is closer to 40 (only 2 away) than to 30 (8 away), so it rounds to 40."
+  },
+  {
+    "id": "en-g1-2-hard-math-034",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is 40 + 40?",
+    "choices": [
+      "44",
+      "70",
+      "800",
+      "80"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "4 tens plus 4 tens is 8 tens, which is 80. It is like 4 + 4 = 8, with tens."
+  },
+  {
+    "id": "en-g1-2-hard-math-035",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is 6 + 7?",
+    "choices": [
+      "67",
+      "14",
+      "13",
+      "12"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "6 + 6 = 12, and 7 is one more than 6, so 6 + 7 = 13. This is called a near double."
+  },
+  {
+    "id": "en-g1-2-hard-math-036",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "A carton holds 12 eggs. 5 eggs break. How many eggs are not broken?",
+    "choices": [
+      "8",
+      "17",
+      "5",
+      "7"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Take away the broken eggs: 12 − 5 = 7. A carton of 12 eggs is called a dozen."
+  },
+  {
+    "id": "en-g1-2-hard-math-037",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Tom has 15 marbles. Ana has 9 marbles. How many more marbles does Tom have?",
+    "choices": [
+      "9",
+      "6",
+      "24",
+      "5"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "'How many more' means finding the difference: 15 − 9 = 6. Tom has 6 more marbles."
+  },
+  {
+    "id": "en-g1-2-hard-math-038",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "How many days are in 2 weeks?",
+    "choices": [
+      "14",
+      "21",
+      "7",
+      "12"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "One week has 7 days, so 2 weeks have 7 + 7 = 14 days. Two weeks are sometimes called a fortnight."
+  },
+  {
+    "id": "en-g1-2-hard-math-039",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "How many wheels do 3 bicycles have?",
+    "choices": [
+      "3",
+      "9",
+      "6",
+      "5"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Each bicycle has 2 wheels: 2 + 2 + 2 = 6 wheels."
+  },
+  {
+    "id": "en-g1-2-hard-math-040",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which month comes after March?",
+    "choices": [
+      "April",
+      "May",
+      "February",
+      "June"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The months go January, February, March, April, May, June, July, August, September, October, November, December."
+  },
+  {
+    "id": "en-g1-2-hard-math-041",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "How many centimeters make one meter?",
+    "choices": [
+      "12",
+      "100",
+      "1,000",
+      "10"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "'Centi' means one hundredth, so a centimeter is one hundredth of a meter. 100 centimeters make 1 meter."
+  },
+  {
+    "id": "en-g1-2-hard-math-042",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is the name of a solid shape that is perfectly round, like a ball?",
+    "choices": [
+      "A sphere",
+      "A cone",
+      "A square",
+      "A cube"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A sphere is round in every direction, like a ball or a marble. Every point on it is the same distance from the middle."
+  },
+  {
+    "id": "en-g1-2-hard-math-043",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What shape is a can of soup?",
+    "choices": [
+      "A cube",
+      "A sphere",
+      "A pyramid",
+      "A cylinder"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A cylinder has two flat circles at the ends and a curved side. Cans, drums and candles are often cylinders."
+  },
+  {
+    "id": "en-g1-2-hard-math-044",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is 50 − 25?",
+    "choices": [
+      "75",
+      "25",
+      "30",
+      "20"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Half of 50 is 25, so taking away 25 leaves 25. Check: 25 + 25 = 50."
+  },
+  {
+    "id": "en-g1-2-hard-math-045",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "There are 20 children in a class. 10 are girls. How many are boys?",
+    "choices": [
+      "12",
+      "20",
+      "30",
+      "10"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The boys are the children who are not girls: 20 − 10 = 10."
+  },
+  {
+    "id": "en-g1-2-hard-math-046",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which number comes between 67 and 69?",
+    "choices": [
+      "68",
+      "70",
+      "78",
+      "66"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Counting up: 67, 68, 69. The number in between is 68."
+  },
+  {
+    "id": "en-g1-2-hard-math-047",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which is the smallest number: 0, 1, 10 or 100?",
+    "choices": [
+      "0",
+      "100",
+      "10",
+      "1"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Zero means none at all, so it is the smallest of these. Every counting number is bigger than zero."
+  },
+  {
+    "id": "en-g1-2-hard-math-048",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is 11 + 11?",
+    "choices": [
+      "21",
+      "22",
+      "1111",
+      "12"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "11 is 1 ten and 1 one. Two of them make 2 tens and 2 ones, which is 22."
+  },
+  {
+    "id": "en-g1-2-hard-math-049",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "How many sides do 2 triangles have in all?",
+    "choices": [
+      "6",
+      "5",
+      "8",
+      "3"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A triangle has 3 sides. Two triangles have 3 + 3 = 6 sides."
+  },
+  {
+    "id": "en-g1-2-hard-math-050",
+    "subject": "math",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "How much money is 2 dimes and 1 nickel?",
+    "choices": [
+      "25 cents",
+      "3 cents",
+      "30 cents",
+      "21 cents"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A dime is 10 cents, so 2 dimes are 20 cents. A nickel adds 5 cents: 20 + 5 = 25 cents."
+  },
+  {
+    "id": "en-g1-2-hard-geography-001",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "How many continents are there?",
+    "choices": [
+      "7",
+      "50",
+      "3",
+      "10"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "There are 7 continents: Africa, Antarctica, Asia, Australia, Europe, North America and South America. Asia is the biggest and Australia is the smallest."
+  },
+  {
+    "id": "en-g1-2-hard-geography-002",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which continent is the biggest?",
+    "choices": [
+      "Australia",
+      "Antarctica",
+      "Asia",
+      "Europe"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Asia is the biggest continent. It has the tallest mountain, Mount Everest, and more people live there than on any other continent, including in China and India."
+  },
+  {
+    "id": "en-g1-2-hard-geography-003",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which continent, covered in thick ice at the South Pole, is the coldest?",
+    "choices": [
+      "Australia",
+      "South America",
+      "Antarctica",
+      "Africa"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Antarctica, at the South Pole, is the coldest continent. It is almost all covered in thick ice. No people live there all the time, only scientists who visit for a while, and penguins!"
+  },
+  {
+    "id": "en-g1-2-hard-geography-004",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which ocean is between America and Europe?",
+    "choices": [
+      "The Atlantic Ocean",
+      "The Pacific Ocean",
+      "The Indian Ocean",
+      "The Arctic Ocean"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Atlantic Ocean lies between the Americas and Europe and Africa. It is the second-biggest ocean. Long ago, sailors crossed it in wooden ships; today planes fly over it in a few hours."
+  },
+  {
+    "id": "en-g1-2-hard-geography-005",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do the four letters N, E, S and W on a compass mean?",
+    "choices": [
+      "New, Empty, Small and Warm",
+      "North, East, South and West",
+      "Nose, Ear, Smile and Wave",
+      "Near, Easy, Slow and Wide"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "N, E, S and W stand for north, east, south and west, the four main directions. A compass needle points north, so you can always find your way. A saying to remember the order is \"Never Eat Soggy Waffles\"."
+  },
+  {
+    "id": "en-g1-2-hard-geography-006",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In which city does the President of the United States live and work?",
+    "choices": [
+      "Washington, D.C.",
+      "Miami",
+      "Los Angeles",
+      "New York City"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Washington, D.C. is the capital of the United States. The President lives and works there in the White House. It is named after George Washington, the first President."
+  },
+  {
+    "id": "en-g1-2-hard-geography-007",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do we call a very big area of land covered with trees?",
+    "choices": [
+      "A beach",
+      "An ocean",
+      "A desert",
+      "A forest"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A forest is a large area covered with trees. Forests give homes to many animals and help clean the air. The biggest forest on Earth is the taiga, across the far north of Russia and Canada."
+  },
+  {
+    "id": "en-g1-2-hard-geography-008",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is the longest river in Africa?",
+    "choices": [
+      "The Nile",
+      "The Mississippi",
+      "The Thames",
+      "The Amazon"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Nile is the longest river in Africa and one of the longest in the world. It flows north through Egypt into the Mediterranean Sea. Ancient Egyptians lived along it and built their pyramids nearby."
+  },
+  {
+    "id": "en-g1-2-hard-geography-009",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a volcano?",
+    "choices": [
+      "A kind of tree",
+      "A very deep lake",
+      "A mountain that can send out hot lava",
+      "A big cloud"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A volcano is an opening in the Earth where hot melted rock, called lava, can come out. Many volcanoes are shaped like mountains. Hawaii has volcanoes that still make new land today."
+  },
+  {
+    "id": "en-g1-2-hard-geography-010",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "On a map, what color is usually used for water like lakes and oceans?",
+    "choices": [
+      "Blue",
+      "Red",
+      "Yellow",
+      "Black"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Maps usually show water in blue, forests in green, and deserts in yellow or brown. A map's key, or legend, explains what each color and symbol means."
+  },
+  {
+    "id": "en-g1-2-hard-geography-011",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In which country is the city of Tokyo?",
+    "choices": [
+      "Italy",
+      "China",
+      "Japan",
+      "Brazil"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Tokyo is the capital of Japan, a country made of islands in Asia. It is one of the biggest cities in the world. Japan is famous for its fast bullet trains and for Mount Fuji."
+  },
+  {
+    "id": "en-g1-2-hard-geography-012",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which animal is a symbol of Australia and hops on two big back legs?",
+    "choices": [
+      "The penguin",
+      "The lion",
+      "The kangaroo",
+      "The elephant"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The kangaroo lives only in Australia. It hops on its big back legs and uses its strong tail for balance. Mothers carry their babies, called joeys, in a pouch."
+  },
+  {
+    "id": "en-g1-2-hard-geography-013",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is the name of the imaginary line around the middle of the Earth?",
+    "choices": [
+      "The North Pole",
+      "The horizon",
+      "The rainbow",
+      "The equator"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The equator is an imaginary line around the middle of the Earth, halfway between the North and South Poles. Places near it are hot all year, because the Sun shines high in the sky there."
+  },
+  {
+    "id": "en-g1-2-hard-geography-014",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which is bigger: a town or a city?",
+    "choices": [
+      "A house",
+      "A city",
+      "They are always the same",
+      "A town"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A city is usually bigger than a town, with more people, buildings and streets. A village is smaller than a town. The biggest cities in the world have millions of people."
+  },
+  {
+    "id": "en-g1-2-hard-geography-015",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Where does rain come from?",
+    "choices": [
+      "Clouds",
+      "Trees",
+      "The ground",
+      "The Moon"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Rain falls from clouds. The Sun warms water in oceans and lakes, and it rises into the air as invisible water vapor. High up, it cools and forms clouds, and when the drops get heavy they fall as rain. This is called the water cycle."
+  },
+  {
+    "id": "en-g1-2-hard-geography-016",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "On a map, what does the key (or legend) tell you?",
+    "choices": [
+      "Who made the map",
+      "What the symbols on the map mean",
+      "The price of the map",
+      "How old the map is"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A map key, or legend, is a small box that explains the symbols: for example a tiny tree for a forest, a blue line for a river and a star for a capital city."
+  },
+  {
+    "id": "en-g1-2-hard-geography-017",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Pacific, Atlantic, Indian, Southern, Arctic: how many oceans is that?",
+    "choices": [
+      "Seven",
+      "Ten",
+      "Five",
+      "Two"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "There are five oceans: the Pacific, the Atlantic, the Indian, the Southern (around Antarctica) and the Arctic (around the North Pole). They are all connected."
+  },
+  {
+    "id": "en-g1-2-hard-geography-018",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which is the smallest continent?",
+    "choices": [
+      "Australia",
+      "Asia",
+      "North America",
+      "Africa"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Australia is the smallest continent. It is also a country. Asia is the biggest continent."
+  },
+  {
+    "id": "en-g1-2-hard-geography-019",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In which country is the Taj Mahal?",
+    "choices": [
+      "Mexico",
+      "India",
+      "China",
+      "Egypt"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Taj Mahal is a white marble building in Agra, India. Emperor Shah Jahan built it in the 1600s in memory of his wife Mumtaz Mahal."
+  },
+  {
+    "id": "en-g1-2-hard-geography-020",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Mount Fuji, a snowy volcano, is the highest mountain of which country?",
+    "choices": [
+      "India",
+      "Chile",
+      "China",
+      "Japan"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Mount Fuji is the highest mountain in Japan, 3,776 meters tall. It is a volcano with a snowy top and is a famous symbol of Japan."
+  },
+  {
+    "id": "en-g1-2-hard-geography-021",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In which country is most of the Amazon rainforest?",
+    "choices": [
+      "Egypt",
+      "Mexico",
+      "Canada",
+      "Brazil"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "About 60 percent of the Amazon rainforest is in Brazil. The rest is in eight other South American countries, like Peru and Colombia."
+  },
+  {
+    "id": "en-g1-2-hard-geography-022",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a canyon?",
+    "choices": [
+      "A deep valley with steep sides, cut by a river",
+      "A kind of island",
+      "A flat field",
+      "A tall tower"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A canyon is a deep, narrow valley with steep rock walls. A river cuts it slowly, over millions of years."
+  },
+  {
+    "id": "en-g1-2-hard-geography-023",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In which country is the Grand Canyon?",
+    "choices": [
+      "Italy",
+      "Australia",
+      "Brazil",
+      "The United States"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Grand Canyon is in Arizona, in the United States. The Colorado River carved it. It is about 1,800 meters deep in places."
+  },
+  {
+    "id": "en-g1-2-hard-geography-024",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "You sail from Africa straight to Australia. Which ocean do you cross?",
+    "choices": [
+      "The Pacific Ocean",
+      "The Atlantic Ocean",
+      "The Arctic Ocean",
+      "The Indian Ocean"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Indian Ocean is between Africa, Asia and Australia. It is the third biggest ocean and the warmest."
+  },
+  {
+    "id": "en-g1-2-hard-geography-025",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which is the biggest country in the world?",
+    "choices": [
+      "Russia",
+      "China",
+      "Australia",
+      "The United States"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Russia is the biggest country by area. It is so wide that when it is morning in the west, it is already evening in the east."
+  },
+  {
+    "id": "en-g1-2-hard-geography-026",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "On which continent is Brazil?",
+    "choices": [
+      "South America",
+      "Europe",
+      "North America",
+      "Africa"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Brazil is the biggest country in South America. Its people speak Portuguese, and its capital is Brasilia."
+  },
+  {
+    "id": "en-g1-2-hard-geography-027",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "On which continent is China?",
+    "choices": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "South America"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "China is in eastern Asia. It is one of the biggest countries in the world and has more than a billion people."
+  },
+  {
+    "id": "en-g1-2-hard-geography-028",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "On which continent do lions, zebras and giraffes live in the wild?",
+    "choices": [
+      "Antarctica",
+      "Africa",
+      "Europe",
+      "North America"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Lions, zebras and giraffes live on the grasslands of Africa, called savannas. Some lions also live in a forest in India."
+  },
+  {
+    "id": "en-g1-2-hard-geography-029",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a glacier?",
+    "choices": [
+      "A huge, slow river of ice",
+      "A deep lake",
+      "A sandy hill",
+      "A hot spring"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A glacier is a huge mass of ice that moves very slowly downhill, often just a few centimeters a day. Glaciers form where more snow falls than melts."
+  },
+  {
+    "id": "en-g1-2-hard-geography-030",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is an iceberg?",
+    "choices": [
+      "An ice cream shop",
+      "A big piece of ice floating in the sea",
+      "A frozen lake",
+      "A snowy mountain"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Icebergs break off glaciers and ice sheets and float in the sea. Most of an iceberg is hidden under the water; only about one tenth shows above it."
+  },
+  {
+    "id": "en-g1-2-hard-geography-031",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which US state is made up of islands in the Pacific Ocean?",
+    "choices": [
+      "Hawaii",
+      "Texas",
+      "Florida",
+      "Alaska"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Hawaii is a chain of volcanic islands in the middle of the Pacific Ocean. It became the 50th US state in 1959."
+  },
+  {
+    "id": "en-g1-2-hard-geography-032",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which is the biggest state of the United States?",
+    "choices": [
+      "Alaska",
+      "Hawaii",
+      "California",
+      "Texas"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Alaska is the biggest US state, more than twice as big as Texas. It is in the far northwest, next to Canada."
+  },
+  {
+    "id": "en-g1-2-hard-geography-033",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is the capital of France?",
+    "choices": [
+      "Paris",
+      "Madrid",
+      "Rome",
+      "London"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Paris is the capital and biggest city of France. The Eiffel Tower and the Louvre museum are there."
+  },
+  {
+    "id": "en-g1-2-hard-geography-034",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is the capital of Italy?",
+    "choices": [
+      "Paris",
+      "Rome",
+      "Venice",
+      "Athens"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Rome is the capital of Italy. It is a very old city, with the Colosseum and other buildings from ancient Roman times."
+  },
+  {
+    "id": "en-g1-2-hard-geography-035",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is the weather like near the equator?",
+    "choices": [
+      "Dark for six months",
+      "Freezing all year",
+      "Snowy in summer",
+      "Hot all year"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Near the equator the Sun is high in the sky all year, so it is hot all year round. Many places there have rainforests."
+  },
+  {
+    "id": "en-g1-2-hard-geography-036",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a plain?",
+    "choices": [
+      "A narrow river",
+      "A wide area of flat land",
+      "A deep hole",
+      "A very tall mountain"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A plain is a big area of flat or gently rolling land. The Great Plains of North America are used for farming wheat and corn."
+  },
+  {
+    "id": "en-g1-2-hard-geography-037",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do we call a long line of mountains joined together?",
+    "choices": [
+      "A valley floor",
+      "A mountain goat",
+      "A mountain range",
+      "A mountain lake"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A mountain range is a line of mountains. The Rocky Mountains in North America and the Alps in Europe are mountain ranges."
+  },
+  {
+    "id": "en-g1-2-hard-geography-038",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which famous waterfalls are on the border between the United States and Canada?",
+    "choices": [
+      "Victoria Falls",
+      "Niagara Falls",
+      "Iguazu Falls",
+      "Angel Falls"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Niagara Falls is on the Niagara River between New York State and Ontario, Canada. Huge amounts of water pour over it every second."
+  },
+  {
+    "id": "en-g1-2-hard-geography-039",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which country is famous for windmills and tulips?",
+    "choices": [
+      "Brazil",
+      "Japan",
+      "Egypt",
+      "The Netherlands"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Netherlands is famous for windmills, tulips and canals. Much of the country is below sea level, and windmills once pumped the water out."
+  },
+  {
+    "id": "en-g1-2-hard-geography-040",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In a desert, what do we call a green spot with water and palm trees?",
+    "choices": [
+      "A canyon",
+      "A volcano",
+      "A glacier",
+      "An oasis"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "An oasis is a green spot in a desert where water comes up from under the ground. Palm trees grow there, and travelers stop to rest."
+  },
+  {
+    "id": "en-g1-2-hard-geography-041",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "On most maps, which direction is at the top?",
+    "choices": [
+      "South",
+      "East",
+      "West",
+      "North"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Most maps put north at the top, south at the bottom, east on the right and west on the left. A small arrow or a compass rose shows which way north is."
+  },
+  {
+    "id": "en-g1-2-hard-geography-042",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a continent?",
+    "choices": [
+      "A mountain top",
+      "A type of ocean",
+      "A small town",
+      "One of the seven huge areas of land on Earth"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A continent is one of the Earth's seven very large land areas: Africa, Antarctica, Asia, Australia, Europe, North America and South America."
+  },
+  {
+    "id": "en-g1-2-hard-geography-043",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which city is the capital of Spain?",
+    "choices": [
+      "Rome",
+      "Paris",
+      "Madrid",
+      "Lisbon"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Madrid is the capital of Spain. It is near the middle of the country and is Spain's biggest city."
+  },
+  {
+    "id": "en-g1-2-hard-geography-044",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In which country is the city of Sydney, with its famous Opera House?",
+    "choices": [
+      "Canada",
+      "Australia",
+      "India",
+      "England"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Sydney Opera House, with a roof that looks like white sails, stands by the harbor in Sydney, Australia. It opened in 1973."
+  },
+  {
+    "id": "en-g1-2-hard-geography-045",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do we call the very dry, cold land around the South Pole?",
+    "choices": [
+      "Siberia",
+      "Antarctica",
+      "The Arctic",
+      "The Sahara"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Antarctica is the continent around the South Pole. It is the coldest, windiest and driest continent. No one lives there for good, but scientists visit."
+  },
+  {
+    "id": "en-g1-2-hard-geography-046",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What are the big grasslands of Africa called?",
+    "choices": [
+      "The desert",
+      "The tundra",
+      "The savanna",
+      "The rainforest"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The savanna is a grassland with a few trees. Elephants, lions, zebras and giraffes live on the African savanna."
+  },
+  {
+    "id": "en-g1-2-hard-geography-047",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a volcano's melted rock called when it comes out?",
+    "choices": [
+      "Ice",
+      "Lava",
+      "Clay",
+      "Sand"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Melted rock under the ground is called magma. When it comes out of a volcano, it is called lava. It can be hotter than 1,000 degrees Celsius."
+  },
+  {
+    "id": "en-g1-2-hard-geography-048",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which country has a flag with a red circle on a white background?",
+    "choices": [
+      "Canada",
+      "Japan",
+      "Brazil",
+      "China"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Japan's flag is white with a red circle, which stands for the Sun. Japan is called the Land of the Rising Sun."
+  },
+  {
+    "id": "en-g1-2-hard-geography-049",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which river flows through the city of London?",
+    "choices": [
+      "The Nile",
+      "The Seine",
+      "The Thames",
+      "The Amazon"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The River Thames flows through London and out to the North Sea. Tower Bridge crosses it near the Tower of London."
+  },
+  {
+    "id": "en-g1-2-hard-geography-050",
+    "subject": "geography",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In which country would you find the city of Cairo?",
+    "choices": [
+      "Egypt",
+      "Canada",
+      "India",
+      "Brazil"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Cairo is the capital of Egypt, on the Nile River. The pyramids of Giza are just outside the city."
+  },
+  {
+    "id": "en-g1-2-hard-biology-001",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which animal is a mammal?",
+    "choices": [
+      "A snake",
+      "A goldfish",
+      "A frog",
+      "A dog"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Dogs are mammals. Mammals have hair or fur, breathe air and feed their babies milk. People, cats, horses, whales and bats are mammals too."
+  },
+  {
+    "id": "en-g1-2-hard-biology-002",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is the name for animals, like cows and rabbits, that eat only plants?",
+    "choices": [
+      "Herbivores",
+      "Insects",
+      "Carnivores",
+      "Robots"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Animals that eat only plants are herbivores. Cows, rabbits, elephants and giraffes are herbivores. Animals that eat meat are carnivores, and animals that eat both are omnivores."
+  },
+  {
+    "id": "en-g1-2-hard-biology-003",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which part of your body pumps blood?",
+    "choices": [
+      "Your knee",
+      "Your stomach",
+      "Your heart",
+      "Your hair"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Your heart is a strong muscle about the size of your fist. It pumps blood all around your body, day and night. You can feel it beating if you put your hand on your chest."
+  },
+  {
+    "id": "en-g1-2-hard-biology-004",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Ants and bees are insects. How many legs do they have?",
+    "choices": [
+      "10",
+      "8",
+      "6",
+      "4"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Every insect has 6 legs. Ants, bees, butterflies and beetles are insects. Spiders have 8 legs, so spiders are not insects."
+  },
+  {
+    "id": "en-g1-2-hard-biology-005",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do we call the hard outside part of a tree trunk?",
+    "choices": [
+      "Petals",
+      "Leaves",
+      "Bark",
+      "Roots"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Bark is the hard outer layer of a tree trunk and branches. It protects the tree like skin protects us. Some bark, like cinnamon bark, is even used as a spice."
+  },
+  {
+    "id": "en-g1-2-hard-biology-006",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which bones protect your brain?",
+    "choices": [
+      "Your skull",
+      "Your toes",
+      "Your ribs",
+      "Your fingers"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Your skull is the hard bony case around your brain. It keeps the brain safe. That is why wearing a helmet when you ride a bike is a good idea."
+  },
+  {
+    "id": "en-g1-2-hard-biology-007",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What does a seed grow into?",
+    "choices": [
+      "A new plant",
+      "A rock",
+      "A bird",
+      "A cloud"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A seed has a tiny baby plant inside, with food to help it start growing. With water, warmth and soil, it sprouts roots and a shoot and grows into a new plant."
+  },
+  {
+    "id": "en-g1-2-hard-biology-008",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which sense do you use to taste food?",
+    "choices": [
+      "Your elbows",
+      "Your ears",
+      "Your tongue",
+      "Your hair"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "You taste food with your tongue, which is covered with thousands of tiny taste buds. They can taste sweet, salty, sour, bitter and savory. Your nose helps too!"
+  },
+  {
+    "id": "en-g1-2-hard-biology-009",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do tadpoles grow into?",
+    "choices": [
+      "Fish",
+      "Frogs",
+      "Butterflies",
+      "Turtles"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Tadpoles hatch from frog eggs in water. They breathe with gills and swim with a tail. Slowly they grow legs, lose their tail and become frogs that can hop on land."
+  },
+  {
+    "id": "en-g1-2-hard-biology-010",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do we call the special journey birds make when they fly south for the winter?",
+    "choices": [
+      "Hibernation",
+      "Hopping",
+      "Vacation",
+      "Migration"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Many birds fly to warmer places in winter, where they can find food, and come back in spring. This journey is called migration. Some birds fly thousands of kilometers every year."
+  },
+  {
+    "id": "en-g1-2-hard-biology-011",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is the largest land animal?",
+    "choices": [
+      "The giraffe",
+      "The lion",
+      "The African elephant",
+      "The horse"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The African elephant is the biggest animal that lives on land. A big one can weigh as much as four cars! It uses its long trunk to drink, eat and say hello."
+  },
+  {
+    "id": "en-g1-2-hard-biology-012",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do animals breathe in to stay alive?",
+    "choices": [
+      "Smoke",
+      "Water",
+      "Oxygen",
+      "Sand"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Animals, including people, breathe in oxygen, a gas in the air. Plants make oxygen, so animals and plants help each other."
+  },
+  {
+    "id": "en-g1-2-hard-biology-013",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which animal has black and white stripes?",
+    "choices": [
+      "A lion",
+      "A hippo",
+      "An elephant",
+      "A zebra"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Zebras have black and white stripes, and every zebra's pattern is different, like a fingerprint. Zebras live in Africa and eat grass."
+  },
+  {
+    "id": "en-g1-2-hard-biology-014",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do we call a baby sheep?",
+    "choices": [
+      "A calf",
+      "A chick",
+      "A lamb",
+      "A foal"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A baby sheep is a lamb. Sheep give us wool, which is cut off once a year and made into warm sweaters."
+  },
+  {
+    "id": "en-g1-2-hard-biology-015",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Why do we need to eat fruit and vegetables?",
+    "choices": [
+      "They make our hair blue",
+      "They are only for rabbits",
+      "They make us fly",
+      "They have vitamins that keep us healthy"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Fruit and vegetables have vitamins, minerals and fiber that help us grow, fight germs and stay healthy. Eating many different colors of fruit and vegetables is a good idea."
+  },
+  {
+    "id": "en-g1-2-hard-biology-016",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Lions and wolves eat only meat. What are such animals called?",
+    "choices": [
+      "Herbivores",
+      "Omnivores",
+      "Carnivores",
+      "Vegetables"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Carnivores, like lions, wolves and sharks, eat other animals. 'Carni' means meat. They usually have sharp teeth for tearing."
+  },
+  {
+    "id": "en-g1-2-hard-biology-017",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Bears eat berries and also fish. What do we call animals that eat both plants and meat?",
+    "choices": [
+      "Insects",
+      "Carnivores",
+      "Omnivores",
+      "Herbivores"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Omnivores eat both plants and animals. Bears, pigs, raccoons and most people are omnivores."
+  },
+  {
+    "id": "en-g1-2-hard-biology-018",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do people call a baby kangaroo that lives in its mother's pouch?",
+    "choices": [
+      "A kitten",
+      "A calf",
+      "A cub",
+      "A joey"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A baby kangaroo is called a joey. When it is born it is only about the size of a jelly bean, and it crawls into its mother's pouch."
+  },
+  {
+    "id": "en-g1-2-hard-biology-019",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which part of a plant makes food using sunlight?",
+    "choices": [
+      "The flowers",
+      "The bark",
+      "The roots",
+      "The leaves"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Leaves use sunlight, water and air to make sugar, the plant's food. This is called photosynthesis. It also gives off the oxygen we breathe."
+  },
+  {
+    "id": "en-g1-2-hard-biology-020",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "A frog starts life in water and later lives on land too. What kind of animal is it?",
+    "choices": [
+      "A bird",
+      "A fish",
+      "An amphibian",
+      "A reptile"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Amphibians, like frogs and salamanders, start life in water and can live on land when they grow up. Their skin is smooth and moist."
+  },
+  {
+    "id": "en-g1-2-hard-biology-021",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "How many arms does an octopus have?",
+    "choices": [
+      "Eight",
+      "Six",
+      "Ten",
+      "Four"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "An octopus has eight arms covered with suckers. 'Octo' means eight, like in octagon."
+  },
+  {
+    "id": "en-g1-2-hard-biology-022",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a group of fish swimming together called?",
+    "choices": [
+      "A flock",
+      "A herd",
+      "A school",
+      "A pack"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A group of fish is a school. Swimming together helps them stay safe, because it is hard for a hunter to pick one fish from a big group."
+  },
+  {
+    "id": "en-g1-2-hard-biology-023",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a group of cows called?",
+    "choices": [
+      "A school",
+      "A swarm",
+      "A herd",
+      "A pack"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A group of cows, elephants or horses is called a herd. Staying in a herd keeps the animals safer."
+  },
+  {
+    "id": "en-g1-2-hard-biology-024",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which big bird cannot fly but can run very fast?",
+    "choices": [
+      "The ostrich",
+      "The parrot",
+      "The eagle",
+      "The owl"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The ostrich is the biggest bird. It cannot fly, but it can run about 70 kilometers an hour on its long, strong legs."
+  },
+  {
+    "id": "en-g1-2-hard-biology-025",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do we call the long winter sleep of some animals?",
+    "choices": [
+      "Celebration",
+      "Migration",
+      "Hibernation",
+      "Vacation"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Some animals, like dormice, bats and ground squirrels, hibernate: they sleep through the winter, their hearts slow down, and they live on stored fat."
+  },
+  {
+    "id": "en-g1-2-hard-biology-026",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What does your skeleton do?",
+    "choices": [
+      "It makes you sneeze",
+      "It holds your body up and protects what is inside",
+      "It helps you taste",
+      "It pumps your blood"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Your skeleton is all your bones together. It holds you up, protects your heart, lungs and brain, and works with your muscles so you can move."
+  },
+  {
+    "id": "en-g1-2-hard-biology-027",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which insect lights up at night?",
+    "choices": [
+      "The bee",
+      "The grasshopper",
+      "The firefly",
+      "The ant"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Fireflies, also called lightning bugs, make light in their bellies. They blink to find each other on summer nights."
+  },
+  {
+    "id": "en-g1-2-hard-biology-028",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which mammal can truly fly?",
+    "choices": [
+      "The bat",
+      "The penguin",
+      "The flying squirrel",
+      "The ostrich"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Bats are the only mammals that can really fly. Their wings are thin skin stretched over long finger bones. Flying squirrels only glide."
+  },
+  {
+    "id": "en-g1-2-hard-biology-029",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a baby deer called?",
+    "choices": [
+      "A lamb",
+      "A fawn",
+      "A foal",
+      "A joey"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A baby deer is a fawn. Fawns have white spots on their brown coat, which help them hide in sunny patches of the forest."
+  },
+  {
+    "id": "en-g1-2-hard-biology-030",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which of these animals is a reptile?",
+    "choices": [
+      "A snake",
+      "A dolphin",
+      "A frog",
+      "A robin"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Snakes are reptiles: they have dry, scaly skin, and most lay eggs. Lizards, turtles and crocodiles are reptiles too."
+  },
+  {
+    "id": "en-g1-2-hard-biology-031",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do caterpillars eat the most?",
+    "choices": [
+      "Meat",
+      "Honey",
+      "Seeds",
+      "Leaves"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Caterpillars eat leaves almost all the time, so they grow fast. Many kinds only eat one sort of plant, like monarch caterpillars and milkweed."
+  },
+  {
+    "id": "en-g1-2-hard-biology-032",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Bees get a yellow dust on them when they visit flowers. What is it called?",
+    "choices": [
+      "Water",
+      "Pollen",
+      "Sand",
+      "Leaves"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Pollen is a yellow dust made by flowers. It sticks to bees, and when they visit the next flower some of it rubs off. This helps the plant make seeds."
+  },
+  {
+    "id": "en-g1-2-hard-biology-033",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Why do we sweat when we are hot?",
+    "choices": [
+      "To grow hair",
+      "To help us see",
+      "To make us stronger",
+      "To cool the body down"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Sweat is water that comes out of your skin. When it dries, it takes heat away with it, so your body cools down."
+  },
+  {
+    "id": "en-g1-2-hard-biology-034",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What are the bones down the middle of your back called?",
+    "choices": [
+      "The teeth",
+      "The skull",
+      "The spine",
+      "The ribs"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Your spine, or backbone, is a stack of small bones called vertebrae. It holds you up and protects the nerves that go from your brain to your body."
+  },
+  {
+    "id": "en-g1-2-hard-biology-035",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do we call trees that keep their green leaves all year?",
+    "choices": [
+      "Deciduous trees",
+      "Palm flowers",
+      "Evergreens",
+      "Seedlings"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Evergreen trees, like pines and firs, stay green all year. Their needles are tough and waxy, so they survive cold winters."
+  },
+  {
+    "id": "en-g1-2-hard-biology-036",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which food helps build strong bones and teeth?",
+    "choices": [
+      "Candy",
+      "Chips",
+      "Milk",
+      "Soda"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Milk, cheese and yogurt have calcium, which your body uses to build strong bones and teeth. Leafy greens and some fish have calcium too."
+  },
+  {
+    "id": "en-g1-2-hard-biology-037",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which animal can grow back its tail if it loses it?",
+    "choices": [
+      "A dog",
+      "A horse",
+      "A lizard",
+      "A parrot"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Many lizards can drop their tail to escape a hunter. The tail wiggles and distracts the hunter, and a new tail slowly grows back."
+  },
+  {
+    "id": "en-g1-2-hard-biology-038",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "How does a butterfly begin its life?",
+    "choices": [
+      "As a bird",
+      "As an egg",
+      "As a seed",
+      "As a flower"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A butterfly starts as a tiny egg on a leaf. Then it becomes a caterpillar, then a chrysalis, and at last a butterfly."
+  },
+  {
+    "id": "en-g1-2-hard-biology-039",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What helps a fish swim and steer?",
+    "choices": [
+      "Its fins and tail",
+      "Its legs",
+      "Its ears",
+      "Its feathers"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Fish push themselves forward with their tail and use their fins to steer, stop and stay upright in the water."
+  },
+  {
+    "id": "en-g1-2-hard-biology-040",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do we call an animal that hunts other animals for food?",
+    "choices": [
+      "A prey",
+      "A plant",
+      "A pet",
+      "A predator"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A predator hunts other animals. The animal it hunts is its prey. Owls are predators and mice are their prey."
+  },
+  {
+    "id": "en-g1-2-hard-biology-041",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do we call the hard covering that protects a turtle?",
+    "choices": [
+      "A shell",
+      "A scale",
+      "A web",
+      "A feather"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A turtle's shell is part of its skeleton, joined to its ribs and backbone. A turtle cannot crawl out of its shell."
+  },
+  {
+    "id": "en-g1-2-hard-biology-042",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which body part pumps air in and out of your body?",
+    "choices": [
+      "Your liver",
+      "Your lungs",
+      "Your heart",
+      "Your stomach"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Your two lungs are in your chest. When you breathe in, they fill with air and take in oxygen. When you breathe out, they push out carbon dioxide."
+  },
+  {
+    "id": "en-g1-2-hard-biology-043",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Where does the food go after you swallow it?",
+    "choices": [
+      "Down to your stomach",
+      "Into your bones",
+      "Up to your brain",
+      "Into your lungs"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Food goes down a tube called the esophagus into your stomach. The stomach mixes it with juices that start to break it down."
+  },
+  {
+    "id": "en-g1-2-hard-biology-044",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which animal is known for building dams in rivers?",
+    "choices": [
+      "The beaver",
+      "The fox",
+      "The rabbit",
+      "The owl"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Beavers cut down trees with their strong front teeth and build dams of sticks and mud. The dam makes a pond where they build their home, called a lodge."
+  },
+  {
+    "id": "en-g1-2-hard-biology-045",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which bird is a symbol of the United States?",
+    "choices": [
+      "The penguin",
+      "The ostrich",
+      "The parrot",
+      "The bald eagle"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The bald eagle became the national bird of the United States in 1782. It is not really bald: its head is covered with white feathers."
+  },
+  {
+    "id": "en-g1-2-hard-biology-046",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a seed?",
+    "choices": [
+      "A bit of soil",
+      "A tiny package that can grow into a new plant",
+      "A drop of rain",
+      "A kind of insect"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A seed holds a baby plant and some food for it, inside a protective coat. With water and warmth, the seed sprouts and grows."
+  },
+  {
+    "id": "en-g1-2-hard-biology-047",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do we call the animals with six legs and three body parts, like ants and beetles?",
+    "choices": [
+      "Fish",
+      "Spiders",
+      "Worms",
+      "Insects"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Insects have six legs and three body parts: head, thorax and abdomen. Many also have wings and feelers called antennae."
+  },
+  {
+    "id": "en-g1-2-hard-biology-048",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which animal makes a sound called a 'hoot' at night?",
+    "choices": [
+      "A duck",
+      "A frog",
+      "A cow",
+      "An owl"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Owls hoot to talk to each other. They hunt at night with great eyes and ears, and their soft feathers let them fly almost silently."
+  },
+  {
+    "id": "en-g1-2-hard-biology-049",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do plants need to keep in the ground so they do not blow away?",
+    "choices": [
+      "Their leaves",
+      "Their roots",
+      "Their flowers",
+      "Their fruit"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Roots hold a plant in the ground and drink up water and minerals from the soil. Some tree roots spread wider than the tree is tall."
+  },
+  {
+    "id": "en-g1-2-hard-biology-050",
+    "subject": "biology",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a group of birds flying together called?",
+    "choices": [
+      "A school",
+      "A litter",
+      "A herd",
+      "A flock"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A group of birds is called a flock. Geese often fly in a V shape, which saves energy on long trips."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-001",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "You want to join a game that other kids are playing. What is a good way to ask?",
+    "choices": [
+      "Can I play too, please?",
+      "Give me the ball!",
+      "I'm the boss now.",
+      "Your game is silly."
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Asking kindly, \"Can I play too, please?\", is polite and friendly. Most kids are happy to share a game when someone asks nicely. If they say no, you can find another game or ask again later."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-002",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Your friend is sad because her pet is sick. What can you say?",
+    "choices": [
+      "Who cares?",
+      "I'm sorry. Do you want to talk about it?",
+      "My pet is better.",
+      "That's funny."
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "When a friend is sad, showing that you care helps a lot. Saying you are sorry and listening makes her feel less alone. This is called empathy: understanding how someone else feels."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-003",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "You find a toy in the classroom that is not yours. What should you do?",
+    "choices": [
+      "Take it home",
+      "Hide it",
+      "Give it to the teacher so it gets back to its owner",
+      "Throw it away"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Giving a lost toy to the teacher is honest. The owner is probably looking for it and will be happy to get it back. Keeping things that are not yours is not fair."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-004",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Your little brother wants a turn with your game. What is kind?",
+    "choices": [
+      "Tell him he is too small",
+      "Let him have a turn",
+      "Never let him play",
+      "Hide the game"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Taking turns and sharing with family is kind. Your brother will be happy, and he may share with you next time. Sharing makes playing together more fun."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-005",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What should you do if you see someone drop their glove?",
+    "choices": [
+      "Kick it away",
+      "Keep it",
+      "Laugh",
+      "Pick it up and give it back"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Picking up something someone dropped and giving it back is helpful and kind. Small acts like this make people's day better."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-006",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Your team won the game. How should you act?",
+    "choices": [
+      "Brag all day",
+      "Laugh at the other team",
+      "Be happy and say 'good game' to the other team",
+      "Say they are bad players"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A good winner is happy without making the losing team feel bad. Saying \"good game\" shows respect. Next time, you might be the one who loses."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-007",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "A classmate looks different from you. How should you treat them?",
+    "choices": [
+      "Kindly, like everyone else",
+      "Stare at them",
+      "Leave them out",
+      "Call them names"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Everyone is different in some way: how they look, talk or dress. Treating everyone kindly is called respect. Differences make the world interesting."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-008",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Someone helped you with your homework. What do you say?",
+    "choices": [
+      "That took too long.",
+      "Thank you for helping me!",
+      "You should do all of it.",
+      "Nothing."
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Saying thank you shows you are grateful for their time and help. People like to help others who are thankful."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-009",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What does it mean to 'keep a promise'?",
+    "choices": [
+      "To say sorry",
+      "To do what you said you would do",
+      "To forget what you said",
+      "To run away"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Keeping a promise means doing what you said you would do. If you promise to help clean up, you help clean up. People trust you when you keep your promises."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-010",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "You are angry at your friend. What is a good thing to do first?",
+    "choices": [
+      "Take a deep breath and calm down",
+      "Yell mean words",
+      "Hit your friend",
+      "Break a toy"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "When you feel angry, taking a deep breath or counting to ten helps you calm down. Then you can talk about the problem without hurting anyone."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-011",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "An older lady is crossing the street slowly. What is kind to do?",
+    "choices": [
+      "Laugh at her",
+      "Honk loudly",
+      "Rush past her",
+      "Be patient and let her cross safely"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Older people may walk slowly. Being patient and giving them time and space to cross safely is kind and respectful."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-012",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Someone is being left out at recess. What can you do?",
+    "choices": [
+      "Leave them alone",
+      "Make fun of them",
+      "Tell them to go away",
+      "Invite them to play"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Being left out feels lonely. Inviting someone to play shows you care and can make a new friend. Everyone likes to be included."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-013",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Why should we not take things without asking?",
+    "choices": [
+      "There is no reason",
+      "Because things are heavy",
+      "Because they belong to someone else",
+      "Because it is too easy"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Things belong to people, and taking them without asking is not fair. Asking first shows respect. If you take something without asking, it is called stealing."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-014",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "When should you use a quiet voice?",
+    "choices": [
+      "On the playground",
+      "Never",
+      "At a soccer game",
+      "In the library or when someone is sleeping"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "In places like the library, at a movie or when someone is sleeping, a quiet voice shows respect for others. Outside on the playground, you can be loud!"
+  },
+  {
+    "id": "en-g1-2-hard-ethics-015",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "You see someone drop litter on the ground. What can you do?",
+    "choices": [
+      "Drop more litter",
+      "Pick it up and put it in a bin, if it is safe",
+      "Kick it into the street",
+      "Step on it"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Picking up litter keeps our school and parks clean and safe for animals. Always ask an adult first if something might be sharp or dirty."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-016",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "You find a dollar on the classroom floor. What is the honest thing to do?",
+    "choices": [
+      "Keep it quietly",
+      "Give it to the teacher",
+      "Hide it in your desk",
+      "Buy candy with it"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The dollar belongs to someone who might be sad to lose it. Giving it to the teacher helps it get back to its owner. That is what honest people do."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-017",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Your friend tells you a secret about a birthday surprise. What should you do?",
+    "choices": [
+      "Tell the whole class",
+      "Write it on the board",
+      "Tell the birthday child",
+      "Keep the secret"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A happy secret, like a surprise party, should be kept. Keeping a friend's secret shows you can be trusted."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-018",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "You lost a game and feel upset. What is a good way to act?",
+    "choices": [
+      "Throw the game pieces",
+      "Shake hands and try again next time",
+      "Refuse to ever play again",
+      "Say the winner cheated"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Losing is hard, but being a good sport means staying calm, congratulating the winner and trying again. Everyone loses sometimes."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-019",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What does it mean to be responsible?",
+    "choices": [
+      "To be the boss of everyone",
+      "To always win",
+      "To never help",
+      "To do your jobs and take care of your things"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A responsible person does what they should, like homework and chores, and owns up to mistakes. People can count on them."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-020",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "You hear a rumor about a classmate. What is the kind thing to do?",
+    "choices": [
+      "Laugh about it",
+      "Not pass it on",
+      "Tell everybody quickly",
+      "Add something to it"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A rumor is a story that may not be true, and it can hurt someone. Stopping it with you is kind and fair."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-021",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "A classmate forgot their lunch. What could you do?",
+    "choices": [
+      "Eat in front of them and laugh",
+      "Tell them it's their fault",
+      "Ignore them",
+      "Tell the teacher so they can get food"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Telling the teacher helps your classmate get food. Some children have allergies, so it is good to check before sharing your own food."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-022",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "You wait calmly for your turn without getting upset. What is that called?",
+    "choices": [
+      "Speed",
+      "Bragging",
+      "Giving up",
+      "Patience"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Patience means waiting calmly, like waiting your turn or waiting for a cake to bake. It is hard, but it gets easier with practice."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-023",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Your team wins thanks to a friend's great play. What is kind to say?",
+    "choices": [
+      "I did everything",
+      "Nothing at all",
+      "Great job! You helped us win!",
+      "That was just luck"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Giving credit to others shows you are fair and a good teammate. Everyone likes to hear that their work helped."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-024",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "You broke a rule at school and the teacher asks who did it. What should you do?",
+    "choices": [
+      "Blame a friend",
+      "Run away",
+      "Say nothing and hope",
+      "Tell the truth"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Telling the truth, even when it is hard, is called being honest. People trust you more when you own up to your mistakes."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-025",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Someone apologizes to you for being mean. What is a kind reply?",
+    "choices": [
+      "Thank you for saying sorry. I forgive you.",
+      "Go away forever!",
+      "I'll be mean to you too.",
+      "I will never forgive you!"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Forgiving someone means you stop being angry at them. It helps both of you feel better and stay friends."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-026",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Why should we recycle paper, cans and bottles?",
+    "choices": [
+      "So they can be made into new things and make less trash",
+      "Because bins are pretty",
+      "There is no reason",
+      "To make the trash heavier"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Recycling turns old paper, cans and bottles into new things. It saves trees and energy and keeps trash out of landfills and the ocean."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-027",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "You are playing a board game and notice you could cheat without anyone seeing. What should you do?",
+    "choices": [
+      "Tell others to cheat",
+      "Play fair anyway",
+      "Cheat because nobody sees",
+      "Cheat only a little"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Being honest when nobody is watching is called integrity. A win by cheating is not a real win."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-028",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "A friend is getting teased because of their glasses. What can you do?",
+    "choices": [
+      "Walk away and laugh",
+      "Tease them too",
+      "Take their glasses",
+      "Stand with your friend and tell the teaser to stop"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Standing up for a friend shows you care. If the teasing goes on, tell a teacher. Nobody should be teased for how they look."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-029",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What does it mean to respect someone?",
+    "choices": [
+      "To treat them kindly and think about their feelings",
+      "To be scared of them",
+      "To always agree with them",
+      "To ignore them"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Respect means treating people the way you want to be treated: listening, being polite and caring about their feelings, even when you disagree."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-030",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "You are at a friend's house for dinner and do not like the food. What should you do?",
+    "choices": [
+      "Spit it out on the table",
+      "Throw it on the floor",
+      "Try a little and say 'no, thank you' politely",
+      "Say 'yuck!'"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Trying a little food and saying 'no, thank you' politely is good manners. The cook worked hard, so be kind about their food."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-031",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "A grown-up you do not know offers you candy and asks you to come with them. What should you do?",
+    "choices": [
+      "Go with them",
+      "Take the candy and follow",
+      "Tell them where you live",
+      "Say no, move away and tell a trusted adult"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Never go anywhere with a stranger. Say no loudly, get away and tell your parent, teacher or another trusted adult right away."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-032",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "You said you would play with a friend, but another friend asks you to play something more fun. What should you do?",
+    "choices": [
+      "Tell both you are busy",
+      "Hide from both",
+      "Keep your promise to the first friend",
+      "Go with the new friend without a word"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Keeping a promise shows you are trustworthy. You could also ask if all three of you can play together!"
+  },
+  {
+    "id": "en-g1-2-hard-ethics-033",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a fair way to choose who goes first in a game?",
+    "choices": [
+      "The oldest always goes first",
+      "The loudest person goes first",
+      "Whoever grabs the game",
+      "Flip a coin or roll a die"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A coin flip or a die roll is fair because everyone has the same chance. Fair rules make games more fun."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-034",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Your friend is much slower at running than you. What is kind to do?",
+    "choices": [
+      "Tell them not to play",
+      "Make fun of them",
+      "Cheer for them and do not tease",
+      "Run away from them"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Everyone has different strengths. Cheering for others helps them try their best, and they may be great at something else."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-035",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Why do we follow rules in class?",
+    "choices": [
+      "There is no reason",
+      "Because rules are fun to break",
+      "So everyone can learn and be safe",
+      "To make the teacher happy only"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Rules, like raising your hand and walking instead of running, help everyone learn and stay safe. They are fair for everyone."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-036",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Your classmate speaks another language at home. What is a good thing to do?",
+    "choices": [
+      "Leave them out",
+      "Be curious and kind, and maybe learn a word from them",
+      "Tell them to stop",
+      "Laugh at their words"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Speaking more than one language is a great skill. Asking your classmate to teach you a word, like 'hello', is a friendly way to learn."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-037",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "You made a mistake on a project and your friend points it out nicely. How should you react?",
+    "choices": [
+      "Say thanks and fix it",
+      "Get angry at your friend",
+      "Tear up your project",
+      "Say it is their fault"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Everyone makes mistakes. When someone helps you see one kindly, saying thanks and fixing it helps you learn."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-038",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a good way to show you are listening?",
+    "choices": [
+      "Look at your toys",
+      "Look at the speaker and nod",
+      "Cover your ears",
+      "Talk to someone else"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Looking at the speaker, nodding and asking a question at the end show that you are really listening."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-039",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Your little cousin knocks over your block tower by accident. What is kind to say?",
+    "choices": [
+      "That's okay, let's build it again together",
+      "You ruin everything!",
+      "I'll knock yours down too",
+      "Go away, baby!"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Accidents happen, especially with little children. Being calm and kind turns an accident into a new game."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-040",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Your neighbor's dog runs out of its gate. What should you do?",
+    "choices": [
+      "Tell your neighbor or a grown-up",
+      "Keep the dog for yourself",
+      "Throw things at it",
+      "Chase it into the road"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Telling the owner or a grown-up is the safe and helpful thing to do. Running after a dog near a road can be dangerous for you and the dog."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-041",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What does it mean to be a good citizen?",
+    "choices": [
+      "To litter in the park",
+      "To help your community and follow its rules",
+      "To only think about yourself",
+      "To break rules when you want"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A good citizen helps their town or city: obeying laws, keeping places clean, helping neighbors and taking care of shared things like parks."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-042",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "A friend wants to play a game you do not like. What is a fair idea?",
+    "choices": [
+      "Play their game now and yours next",
+      "Walk away angry",
+      "Refuse to play anything",
+      "Make them play your game"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Taking turns choosing the game is fair. Everyone gets to do something they like."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-043",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Your grandpa tells a long story. What is respectful?",
+    "choices": [
+      "Tell him to be quiet",
+      "Play a loud video",
+      "Walk away in the middle",
+      "Listen and ask him a question"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Older people have many stories and a lot to teach. Listening and asking questions shows you respect them."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-044",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "You see a kid being pushed on the playground again and again. What should you do?",
+    "choices": [
+      "Do nothing ever",
+      "Tell a teacher or playground helper",
+      "Push them too",
+      "Watch and laugh"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "When someone is hurt again and again, that is bullying. Telling an adult is not being a tattletale: it helps keep everyone safe."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-045",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "You get a better grade than your friend. What is kind to do?",
+    "choices": [
+      "Show off to everyone",
+      "Tell your friend they are not smart",
+      "Be happy quietly and not brag",
+      "Tease your friend"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Bragging can make others feel bad. You can be proud of your work and still be kind to people who found it harder."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-046",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "You see someone drop their ticket on the bus. What should you do?",
+    "choices": [
+      "Throw it away",
+      "Pick it up and give it back to them",
+      "Keep it",
+      "Step on it"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Giving back what someone dropped is kind and honest. They might need that ticket to get home."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-047",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Why is it good to say 'thank you' to people who help you?",
+    "choices": [
+      "It is a rule only at school",
+      "It makes them help less",
+      "It is not needed",
+      "It shows you notice and value their help"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Saying thank you shows gratitude. People feel happy when their help is noticed, and they are glad to help again."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-048",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "A boy in your class likes to play with dolls. What is a kind thing to think?",
+    "choices": [
+      "Boys must not play with dolls",
+      "He should play alone",
+      "Everyone can play with the toys they like",
+      "He should be teased"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "There are no 'boy toys' or 'girl toys'. Everyone can play with what they enjoy, and being kind about it is what matters."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-049",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "You want to tell your friend something while the teacher is talking. What is best?",
+    "choices": [
+      "Wait until the teacher finishes",
+      "Throw a note",
+      "Pull your friend's hair",
+      "Shout it across the room"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Waiting until the teacher finishes shows respect and helps everyone hear the lesson. You can tell your friend at break time."
+  },
+  {
+    "id": "en-g1-2-hard-ethics-050",
+    "subject": "ethics",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Your mom says no to something you want. What is the best way to act?",
+    "choices": [
+      "Slam the door",
+      "Scream and stamp your feet",
+      "Say mean words",
+      "Stay calm and ask why, politely"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "It is normal to feel disappointed. Staying calm and asking politely why shows you are growing up, and your mom may explain her reasons."
+  },
+  {
+    "id": "en-g1-2-hard-religions-001",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Christianity, where was Jesus born, according to the Bible?",
+    "choices": [
+      "Cairo",
+      "Rome",
+      "Paris",
+      "Bethlehem"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Bible says Jesus was born in Bethlehem, a small town near Jerusalem. Christmas celebrates his birth, and many families set up a nativity scene showing Mary, Joseph and baby Jesus in a stable."
+  },
+  {
+    "id": "en-g1-2-hard-religions-002",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Judaism, what special hat do many Jewish men and boys wear?",
+    "choices": [
+      "A cowboy hat",
+      "A crown",
+      "A kippah",
+      "A helmet"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A kippah (also called a yarmulke) is a small round cap. Many Jewish men and boys wear it as a sign of respect for God, especially when praying."
+  },
+  {
+    "id": "en-g1-2-hard-religions-003",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Islam, what is the name for God in Arabic?",
+    "choices": [
+      "Krishna",
+      "Buddha",
+      "Allah",
+      "Zeus"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Allah is the Arabic word for God. Muslims believe in one God. Arabic-speaking Christians also use the word Allah for God."
+  },
+  {
+    "id": "en-g1-2-hard-religions-004",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Hinduism, which animal is treated with special respect?",
+    "choices": [
+      "The mouse",
+      "The cow",
+      "The snake",
+      "The crocodile"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Many Hindus treat cows with special respect as a symbol of gentleness and of the gifts of the earth, like milk. In parts of India, cows can walk freely on the streets."
+  },
+  {
+    "id": "en-g1-2-hard-religions-005",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Buddhism, what do Buddhists do to calm their minds, often sitting still with their eyes closed?",
+    "choices": [
+      "Meditate",
+      "Dance",
+      "Shout",
+      "Run"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Buddhists meditate to calm and focus the mind, often by paying attention to their breathing. The Buddha is usually shown sitting cross-legged in meditation."
+  },
+  {
+    "id": "en-g1-2-hard-religions-006",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Christianity, what do many families put up and decorate at Christmas?",
+    "choices": [
+      "A snowman only",
+      "A Christmas tree",
+      "A pumpkin",
+      "A kite"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Many Christian families decorate an evergreen tree with lights and ornaments at Christmas, often with a star or angel on top. The custom became popular in Germany and spread around the world."
+  },
+  {
+    "id": "en-g1-2-hard-religions-007",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Judaism, what is the special candle holder for Hanukkah called?",
+    "choices": [
+      "A menorah",
+      "A torch",
+      "A lantern",
+      "A chandelier"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "At Hanukkah, Jewish families light a special candle holder with nine branches, called a menorah or hanukkiah. One more candle is lit each night for eight nights, using the ninth candle as the helper."
+  },
+  {
+    "id": "en-g1-2-hard-religions-008",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Islam, which month ends with the festival of Eid al-Fitr?",
+    "choices": [
+      "Lent",
+      "December",
+      "Ramadan",
+      "Diwali"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Eid al-Fitr comes at the end of Ramadan, the month of fasting. Muslims celebrate with special prayers, new clothes, family visits, sweets and gifts for children."
+  },
+  {
+    "id": "en-g1-2-hard-religions-009",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Sikhism, what do many Sikh men wear on their heads?",
+    "choices": [
+      "A turban",
+      "A hood",
+      "A crown",
+      "A baseball cap"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Many Sikh men, and some women, wear a turban, a long cloth wrapped around the head. It covers their long, uncut hair and is an important sign of their faith."
+  },
+  {
+    "id": "en-g1-2-hard-religions-010",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Christianity, what is the name of the prayer that begins 'Our Father'?",
+    "choices": [
+      "The Shahada",
+      "The Shema",
+      "The Golden Rule",
+      "The Lord's Prayer"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Lord's Prayer begins \"Our Father, who art in heaven\". The Bible says Jesus taught it to his followers, and Christians around the world pray it."
+  },
+  {
+    "id": "en-g1-2-hard-religions-011",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Hinduism, who is the elephant-headed god of good beginnings?",
+    "choices": [
+      "Thor",
+      "Zeus",
+      "Ganesha",
+      "Santa Claus"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Ganesha, with the head of an elephant, is one of the most loved Hindu gods. People pray to him at the start of something new, like a school year, for good luck."
+  },
+  {
+    "id": "en-g1-2-hard-religions-012",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which holiday do many Christians celebrate with colored eggs in spring?",
+    "choices": [
+      "Hanukkah",
+      "Easter",
+      "Diwali",
+      "Halloween"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Easter is a Christian holiday in spring celebrating that Jesus rose from the dead. Many families decorate eggs, a sign of new life, and children may hunt for eggs."
+  },
+  {
+    "id": "en-g1-2-hard-religions-013",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Judaism, what is the weekly day of rest called?",
+    "choices": [
+      "Holi",
+      "Ramadan",
+      "Sunday School",
+      "Shabbat"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Shabbat (the Sabbath) begins at sunset on Friday and ends on Saturday night. Jewish families light candles, share a special meal and rest from work."
+  },
+  {
+    "id": "en-g1-2-hard-religions-014",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Islam, which direction do Muslims face when they pray?",
+    "choices": [
+      "Toward the sea",
+      "Toward the nearest tree",
+      "Toward Mecca",
+      "Toward the Moon"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Muslims all over the world face toward the Kaaba in Mecca, Saudi Arabia, when they pray. This direction is called the qibla."
+  },
+  {
+    "id": "en-g1-2-hard-religions-015",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a prayer?",
+    "choices": [
+      "A song about animals",
+      "A kind of food",
+      "Talking to God or a higher power",
+      "A sports game"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A prayer is talking to God or a higher power, to say thank you, ask for help or show love. People of many religions pray, in words, songs or silence."
+  },
+  {
+    "id": "en-g1-2-hard-religions-016",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Buddhism, what was the Buddha's name before he became the Buddha?",
+    "choices": [
+      "Confucius",
+      "Krishna",
+      "Guru Nanak",
+      "Siddhartha Gautama"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Siddhartha Gautama was a prince who lived about 2,500 years ago in what is now Nepal and India. He left his palace to understand why people suffer, and after long thinking he became the Buddha, 'the awakened one'."
+  },
+  {
+    "id": "en-g1-2-hard-religions-017",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which Christian saint is Santa Claus based on?",
+    "choices": [
+      "Saint Peter",
+      "Saint Francis",
+      "Saint Nicholas",
+      "Saint Patrick"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Saint Nicholas was a kind bishop in Myra (now in Turkey) about 1,700 years ago. He was known for secret gifts to the poor. His Dutch name, Sinterklaas, became 'Santa Claus'."
+  },
+  {
+    "id": "en-g1-2-hard-religions-018",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Hinduism, which god is often shown with blue skin, playing a flute?",
+    "choices": [
+      "Hanuman",
+      "Ganesha",
+      "Shiva",
+      "Krishna"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Krishna is one of the most loved Hindu gods. Stories tell of him as a playful child who loved butter and as a young cowherd who played the flute. His skin is shown blue, like the sky."
+  },
+  {
+    "id": "en-g1-2-hard-religions-019",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is the tall tower of a mosque called?",
+    "choices": [
+      "A dome",
+      "A pagoda",
+      "A minaret",
+      "A steeple"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A minaret is a tall, thin tower next to a mosque. From it, the call to prayer is made. Today it often comes through loudspeakers."
+  },
+  {
+    "id": "en-g1-2-hard-religions-020",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Judaism, when does Shabbat, the day of rest, begin?",
+    "choices": [
+      "On Friday evening",
+      "On Sunday at noon",
+      "On Wednesday night",
+      "On Monday morning"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Shabbat starts at sunset on Friday and ends after dark on Saturday. Families light candles, share a meal and rest from work."
+  },
+  {
+    "id": "en-g1-2-hard-religions-021",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "According to the Bible, how many apostles (special followers) did Jesus choose?",
+    "choices": [
+      "Three",
+      "Seven",
+      "Twelve",
+      "Forty"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Jesus chose twelve apostles, among them Peter, John and Matthew. Many were fishermen. After Jesus, they spread his teachings."
+  },
+  {
+    "id": "en-g1-2-hard-religions-022",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What does Jesus's story of the Good Samaritan teach?",
+    "choices": [
+      "To stay away from strangers",
+      "To help anyone who needs help",
+      "To win races",
+      "To always travel in groups"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "In the story, a man is hurt on the road. Two people walk past, but a Samaritan, from a group people disliked, stops and helps him. The lesson: everyone is your neighbor."
+  },
+  {
+    "id": "en-g1-2-hard-religions-023",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In the Bible, on what animal did Jesus ride into Jerusalem on Palm Sunday?",
+    "choices": [
+      "An elephant",
+      "A horse",
+      "A camel",
+      "A donkey"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Palm Sunday, the Sunday before Easter, remembers Jesus riding into Jerusalem on a donkey while people waved palm branches. Many churches give out palm leaves that day."
+  },
+  {
+    "id": "en-g1-2-hard-religions-024",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Christianity, what is baptism?",
+    "choices": [
+      "A church building",
+      "A ceremony with water that welcomes someone into the Church",
+      "A kind of prayer bead",
+      "A Christmas dinner"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "In baptism, water is poured on a person or they are dipped in water. It is a sign of being washed clean and joining the Christian family. Many babies are baptized."
+  },
+  {
+    "id": "en-g1-2-hard-religions-025",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What are the two main parts of the Christian Bible?",
+    "choices": [
+      "The Gospels and the Vedas",
+      "The Torah and the Quran",
+      "The Old Testament and the New Testament",
+      "The Front and the Back"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Old Testament contains the Jewish holy books. The New Testament tells about the life and teachings of Jesus and the first Christians."
+  },
+  {
+    "id": "en-g1-2-hard-religions-026",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Who is the leader of the Catholic Church?",
+    "choices": [
+      "The Imam",
+      "The Dalai Lama",
+      "The Pope",
+      "The Queen"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Pope is the leader of the Roman Catholic Church, the biggest Christian church. He lives in Vatican City, inside Rome."
+  },
+  {
+    "id": "en-g1-2-hard-religions-027",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Judaism, what is Yom Kippur?",
+    "choices": [
+      "A day of costumes",
+      "The Day of Atonement, when people fast and ask forgiveness",
+      "A summer picnic day",
+      "The festival of lights"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Yom Kippur is the holiest day of the Jewish year. Many Jews fast for about 25 hours and pray, asking forgiveness for their wrongs and promising to do better."
+  },
+  {
+    "id": "en-g1-2-hard-religions-028",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Judaism, at what age does a boy have his bar mitzvah?",
+    "choices": [
+      "21",
+      "13",
+      "8",
+      "5"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "At 13 a Jewish boy has his bar mitzvah, and at 12 or 13 a girl has her bat mitzvah. They often read from the Torah in the synagogue and are now responsible for following Jewish law."
+  },
+  {
+    "id": "en-g1-2-hard-religions-029",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Judaism, what is the small case with a holy scroll fixed to the doorpost of a Jewish home?",
+    "choices": [
+      "A mezuzah",
+      "A menorah",
+      "A dreidel",
+      "A kippah"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A mezuzah holds a tiny scroll with words from the Torah, including the prayer 'Hear, O Israel'. Many Jews touch it when they go through the door."
+  },
+  {
+    "id": "en-g1-2-hard-religions-030",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Judaism, during the festival of Sukkot, what do families build and eat in?",
+    "choices": [
+      "A snowman",
+      "A tent made of gold",
+      "A treehouse with walls of stone",
+      "A sukkah, a little hut with a leafy roof"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "During Sukkot, in autumn, Jewish families build a sukkah with a roof of branches, through which you can see the stars. It reminds them of the huts of the Israelites in the desert."
+  },
+  {
+    "id": "en-g1-2-hard-religions-031",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In which language was most of the Torah first written?",
+    "choices": [
+      "English",
+      "Latin",
+      "Hebrew",
+      "Chinese"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Torah was written in Hebrew. Today, Hebrew is also the main language of Israel, and Torah scrolls are still written by hand in Hebrew."
+  },
+  {
+    "id": "en-g1-2-hard-religions-032",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "How many Pillars of Islam are there?",
+    "choices": [
+      "Five",
+      "Seven",
+      "Ten",
+      "Two"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Five Pillars of Islam are: believing and saying there is one God and Muhammad is his prophet, praying, giving to the poor, fasting in Ramadan, and the Hajj to Mecca."
+  },
+  {
+    "id": "en-g1-2-hard-religions-033",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Islam, which holiday remembers the Prophet Ibrahim's faith, and families share meat with the poor?",
+    "choices": [
+      "Diwali",
+      "Eid al-Adha",
+      "Ramadan",
+      "Eid al-Fitr"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Eid al-Adha, the Festival of the Sacrifice, remembers how Ibrahim (Abraham) was ready to obey God. It comes during the time of the Hajj. Families share meat with relatives, neighbors and the poor."
+  },
+  {
+    "id": "en-g1-2-hard-religions-034",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In which language was the Quran first written?",
+    "choices": [
+      "Hebrew",
+      "Arabic",
+      "Hindi",
+      "Greek"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Quran is in Arabic. Muslims all over the world learn to recite it in Arabic, even if they speak another language at home."
+  },
+  {
+    "id": "en-g1-2-hard-religions-035",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Hinduism, which goddess of wealth and good luck is welcomed at Diwali?",
+    "choices": [
+      "Kali",
+      "Saraswati",
+      "Lakshmi",
+      "Durga"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Lakshmi is the goddess of wealth and good fortune. At Diwali, families clean their homes and light lamps to welcome her."
+  },
+  {
+    "id": "en-g1-2-hard-religions-036",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Hinduism, who is the brave monkey god who helped Prince Rama?",
+    "choices": [
+      "Vishnu",
+      "Krishna",
+      "Hanuman",
+      "Ganesha"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Hanuman is a monkey god who is strong, brave and loyal. In the Ramayana story he leaps across the sea to find Sita and help Rama rescue her."
+  },
+  {
+    "id": "en-g1-2-hard-religions-037",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Hinduism, which holy sound and symbol is chanted at the start of prayers?",
+    "choices": [
+      "Amen",
+      "Om",
+      "Shalom",
+      "Hallelujah"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Om (or Aum) is a sacred sound in Hinduism, also used in Buddhism and Jainism. It is chanted at the start of prayers and meditation."
+  },
+  {
+    "id": "en-g1-2-hard-religions-038",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Hinduism, at Raksha Bandhan, what does a sister tie on her brother's wrist?",
+    "choices": [
+      "A rope",
+      "A watch",
+      "A rakhi, a special thread",
+      "A ribbon for a race"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "At Raksha Bandhan a sister ties a colorful thread called a rakhi on her brother's wrist, and he promises to protect her. They give each other gifts and sweets."
+  },
+  {
+    "id": "en-g1-2-hard-religions-039",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a Hindu temple often called?",
+    "choices": [
+      "A mosque",
+      "A gurdwara",
+      "A synagogue",
+      "A mandir"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A Hindu temple is called a mandir. Inside are statues, or murtis, of gods and goddesses. People bring flowers, fruit and sweets as offerings."
+  },
+  {
+    "id": "en-g1-2-hard-religions-040",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Buddhism, which festival celebrates the birth of the Buddha?",
+    "choices": [
+      "Hanukkah",
+      "Diwali",
+      "Vesak",
+      "Easter"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Vesak, in spring, celebrates the Buddha's birth, his awakening and his death. Buddhists visit temples, light lanterns and do kind acts."
+  },
+  {
+    "id": "en-g1-2-hard-religions-041",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Who is the spiritual leader of Tibetan Buddhism?",
+    "choices": [
+      "The Chief Rabbi",
+      "The Dalai Lama",
+      "The Pope",
+      "The Grand Imam"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Dalai Lama is the leader of Tibetan Buddhists. The 14th Dalai Lama, Tenzin Gyatso, born in 1935, won the Nobel Peace Prize in 1989."
+  },
+  {
+    "id": "en-g1-2-hard-religions-042",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Sikhism, which spring festival celebrates the founding of the Khalsa, the Sikh community?",
+    "choices": [
+      "Passover",
+      "Holi",
+      "Christmas",
+      "Vaisakhi"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Vaisakhi, in April, celebrates the day in 1699 when Guru Gobind Singh founded the Khalsa. Sikhs hold parades, sing hymns and share food."
+  },
+  {
+    "id": "en-g1-2-hard-religions-043",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "The Western Wall, a famous church and the Al-Aqsa Mosque are all in which holy city?",
+    "choices": [
+      "Paris",
+      "Jerusalem",
+      "Tokyo",
+      "Rome"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Jerusalem is holy to all three religions. It has the Western Wall for Jews, the Church of the Holy Sepulchre for Christians and the Al-Aqsa Mosque for Muslims."
+  },
+  {
+    "id": "en-g1-2-hard-religions-044",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In the story of Moses, what happened at the Red Sea?",
+    "choices": [
+      "It dried up forever",
+      "It turned into chocolate",
+      "It froze into ice",
+      "The water parted so the people could cross"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Torah tells that when the Israelites escaped from Egypt, God parted the Red Sea so they could walk across on dry land. Passover remembers this escape."
+  },
+  {
+    "id": "en-g1-2-hard-religions-045",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a hymn?",
+    "choices": [
+      "A holy building",
+      "A religious song of praise",
+      "A special food",
+      "A kind of prayer mat"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A hymn is a song that praises God, often sung together in church. 'Amazing Grace' is a famous hymn."
+  },
+  {
+    "id": "en-g1-2-hard-religions-046",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Buddhism, how should people treat living things?",
+    "choices": [
+      "With kindness, trying not to harm them",
+      "Only be kind to pets",
+      "Any way they like",
+      "Only be kind to people"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Buddha taught kindness and compassion to all living beings. Many Buddhists try not to harm any creature, and some do not eat meat."
+  },
+  {
+    "id": "en-g1-2-hard-religions-047",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In the Christmas story, what animals did shepherds look after when angels told them about Jesus?",
+    "choices": [
+      "Cows",
+      "Sheep",
+      "Goats",
+      "Horses"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Gospel of Luke tells that shepherds were watching their sheep at night near Bethlehem when angels told them of Jesus's birth. They went to see the baby."
+  },
+  {
+    "id": "en-g1-2-hard-religions-048",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What do many Muslims use to pray on, so that the place is clean?",
+    "choices": [
+      "A carpet of sand",
+      "A skateboard",
+      "A beach towel with a ball",
+      "A prayer mat"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A prayer mat, or prayer rug, gives a clean place to pray. Many have a pattern showing an arch, which is pointed toward Mecca."
+  },
+  {
+    "id": "en-g1-2-hard-religions-049",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which symbol is often seen on mosques and on the flags of many Muslim countries?",
+    "choices": [
+      "A lotus",
+      "A cross",
+      "A six-pointed star",
+      "A crescent moon and star"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The crescent moon and star is often used as a symbol of Islam, on mosques and on flags like those of Turkey and Pakistan. The Islamic calendar follows the moon."
+  },
+  {
+    "id": "en-g1-2-hard-religions-050",
+    "subject": "religions",
+    "grade": 1,
+    "maxGrade": 2,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "On which day do many Muslims gather at the mosque for a special midday prayer?",
+    "choices": [
+      "Friday",
+      "Saturday",
+      "Sunday",
+      "Monday"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "On Friday, many Muslims go to the mosque for Jumu'ah, the Friday prayer, with a talk called a sermon."
+  }
+]

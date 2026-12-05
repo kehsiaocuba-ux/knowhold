@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Knowhold
+GenericName=Trivia board game
+GenericName[es]=Juego de mesa de preguntas
+GenericName[fr]=Jeu de plateau de questions
+Comment=The Grand Prix of Knowledge: race round the track, answer questions and own the board
+Comment[es]=El Gran Premio del Conocimiento: corre por la pista, responde preguntas y hazte dueño del tablero
+Comment[fr]=Le Grand Prix du Savoir : fais le tour de la piste, réponds aux questions et possède le plateau
+Exec=knowhold
+Icon=knowhold
+Terminal=false
+Categories=Education;Game;BoardGame;
+Keywords=trivia;quiz;school;board;game;
+StartupNotify=false

@@ -1,0 +1,181 @@
+# The packages for computers (npm run installers) and for phones (npm run android, npm run ios), made for every
+# new version: push a tag like v0.2.0, or run this workflow by hand from the Actions tab. The packages are
+# attached to the workflow run, and for a tag, to a GitHub release with the same name.
+#
+# Signing (optional, recommended): without it, Windows and macOS warn that the game comes from an unknown
+# developer (README.txt tells families how to go on). To sign, add these secrets in Settings > Secrets:
+#   Windows: WINDOWS_CERTIFICATE (a .pfx code signing certificate, base64) and WINDOWS_CERTIFICATE_PASSWORD
+#   macOS:   MACOS_CERTIFICATE (a "Developer ID Application" .p12, base64), MACOS_CERTIFICATE_PASSWORD,
+#            MACOS_SIGNING_IDENTITY (for example "Developer ID Application: Name (TEAMID)"), and for notarization
+#            APPLE_ID, APPLE_APP_PASSWORD (an app-specific password) and APPLE_TEAM_ID.
+name: Desktop installers
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      WINDOWS_CERTIFICATE: ${{ secrets.WINDOWS_CERTIFICATE }}
+      WINDOWS_CERTIFICATE_PASSWORD: ${{ secrets.WINDOWS_CERTIFICATE_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.24"
+          cache-dependency-path: |
+            desktop/launcher/go.mod
+      - name: Tools for the Windows installer
+        run: sudo apt-get update && sudo apt-get install -y nsis binutils-mingw-w64-x86-64 osslsigncode
+      - run: npm ci
+      # The icons are drawn by Chromium.
+      - run: npx playwright install --with-deps chromium
+      - name: Launcher tests
+        working-directory: desktop/launcher
+        run: go vet ./... && go test ./...
+      - run: npm run installers
+      - name: Try the Linux launcher in a browser
+        run: npx playwright test e2e/launcher.spec.ts --project desktop
+      - name: Sign the Windows programs
+        if: env.WINDOWS_CERTIFICATE != ''
+        run: |
+          echo "$WINDOWS_CERTIFICATE" | base64 -d > cert.pfx
+          for f in dist/installers/*.exe; do
+            osslsigncode sign -pkcs12 cert.pfx -pass "$WINDOWS_CERTIFICATE_PASSWORD" -n "Knowhold" -i "https://github.com/kehsiaocuba-ux/knowhold" \
+              -t http://timestamp.digicert.com -in "$f" -out "$f.signed" && mv "$f.signed" "$f"
+          done
+          rm cert.pfx
+      - uses: actions/upload-artifact@v4
+        with:
+          name: installers
+          path: dist/installers
+
+  android:
+    # The app file for Android phones and tablets. The runner already has an Android SDK, so npm run android
+    # builds it with Gradle. Signing: with ANDROID_KEYSTORE (a .jks, base64) the app is signed with your own
+    # key, which Google Play needs; without it, a key made on the runner is used (good enough to install by
+    # hand, but not to update an app signed with another key).
+    runs-on: ubuntu-latest
+    env:
+      ANDROID_KEYSTORE: ${{ secrets.ANDROID_KEYSTORE }}
+      ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - run: npm ci
+      - name: Your own signing key
+        if: env.ANDROID_KEYSTORE != ''
+        run: |
+          mkdir -p dist/android-key
+          echo "$ANDROID_KEYSTORE" | base64 -d > dist/android-key/knowhold.jks
+      - run: npm run android
+      # For iPhone and iPad: the home screen profile and the game as web files.
+      - run: npm run ios
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android
+          path: |
+            dist/installers/Knowhold-*-android.apk
+            dist/installers/Knowhold-*-iphone.mobileconfig
+            dist/installers/Knowhold-*-web.zip
+
+  macos:
+    # Finish the Mac app on a Mac: sign it (at least "ad hoc", which Apple Silicon needs for the whole app), and
+    # make the .dmg disk image families know from other Mac apps.
+    needs: build
+    runs-on: macos-latest
+    env:
+      MACOS_CERTIFICATE: ${{ secrets.MACOS_CERTIFICATE }}
+      MACOS_CERTIFICATE_PASSWORD: ${{ secrets.MACOS_CERTIFICATE_PASSWORD }}
+      MACOS_SIGNING_IDENTITY: ${{ secrets.MACOS_SIGNING_IDENTITY }}
+      APPLE_ID: ${{ secrets.APPLE_ID }}
+      APPLE_APP_PASSWORD: ${{ secrets.APPLE_APP_PASSWORD }}
+      APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: installers
+          path: installers
+      - name: Unpack the app
+        run: |
+          zip=$(ls installers/Knowhold-*-macos.zip)
+          echo "ZIP=$zip" >> "$GITHUB_ENV"
+          echo "DMG=${zip%.zip}.dmg" >> "$GITHUB_ENV"
+          ditto -x -k "$zip" app
+      - name: Sign with a Developer ID
+        if: env.MACOS_CERTIFICATE != ''
+        run: |
+          echo "$MACOS_CERTIFICATE" | base64 -d > cert.p12
+          security create-keychain -p ci build.keychain
+          security default-keychain -s build.keychain
+          security unlock-keychain -p ci build.keychain
+          security import cert.p12 -k build.keychain -P "$MACOS_CERTIFICATE_PASSWORD" -T /usr/bin/codesign
+          security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k ci build.keychain
+          codesign --force --options runtime --timestamp --sign "$MACOS_SIGNING_IDENTITY" app/Knowhold.app
+          rm cert.p12
+      - name: Sign ad hoc (no Developer ID)
+        if: env.MACOS_CERTIFICATE == ''
+        run: codesign --force --deep --sign - app/Knowhold.app
+      - name: Make the disk image and the zip again
+        run: |
+          mkdir dmg && cp -R app/Knowhold.app dmg/ && ln -s /Applications dmg/Applications
+          hdiutil create -volname Knowhold -srcfolder dmg -ov -format UDZO "$DMG"
+          rm "$ZIP" && ditto -c -k --keepParent app/Knowhold.app "$ZIP"
+      - name: Notarize
+        if: env.APPLE_ID != '' && env.MACOS_CERTIFICATE != ''
+        run: |
+          xcrun notarytool submit "$DMG" --apple-id "$APPLE_ID" --password "$APPLE_APP_PASSWORD" --team-id "$APPLE_TEAM_ID" --wait
+          xcrun stapler staple "$DMG"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: macos
+          path: |
+            installers/Knowhold-*-macos.dmg
+            installers/Knowhold-*-macos.zip
+
+  release:
+    needs: [build, macos, android]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: installers
+          path: installers
+      - uses: actions/download-artifact@v4
+        with:
+          name: macos
+          path: installers
+      - uses: actions/download-artifact@v4
+        with:
+          name: android
+          path: installers
+      - name: Fingerprints
+        working-directory: installers
+        run: sha256sum $(ls | grep -v -e SHA256SUMS.txt -e README.txt) > SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Knowhold-all-installers
+          path: installers
+      - name: Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: installers/*
+          body_path: installers/README.txt

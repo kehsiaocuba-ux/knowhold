@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- The description of Knowhold.app for macOS (npm run installers fills in the version).
+     LSBackgroundOnly: the launcher has no window of its own (the game opens in a browser app window), so it does not
+     show in the Dock; it closes by itself a little while after the game window is closed. -->
+<plist version="1.0">
+<dict>
+  <key>CFBundleDevelopmentRegion</key><string>en</string>
+  <key>CFBundleLocalizations</key><array><string>en</string><string>es</string><string>fr</string></array>
+  <key>CFBundleDisplayName</key><string>Knowhold</string>
+  <key>CFBundleName</key><string>Knowhold</string>
+  <key>CFBundleExecutable</key><string>Knowhold</string>
+  <key>CFBundleIdentifier</key><string>io.github.kehsiaocuba-ux.knowhold</string>
+  <key>CFBundleIconFile</key><string>knowhold</string>
+  <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleShortVersionString</key><string>{{VERSION}}</string>
+  <key>CFBundleVersion</key><string>{{VERSION}}</string>
+  <key>LSApplicationCategoryType</key><string>public.app-category.education</string>
+  <key>LSMinimumSystemVersion</key><string>11.0</string>
+  <key>LSBackgroundOnly</key><true/>
+  <key>NSHumanReadableCopyright</key><string>Copyright © 2026 Alejandro Castaneda. MIT License.</string>
+</dict>
+</plist>

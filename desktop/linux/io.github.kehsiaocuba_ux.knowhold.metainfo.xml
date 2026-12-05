@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- What software centers (GNOME Software, KDE Discover...) show about Knowhold. -->
+<component type="desktop-application">
+  <id>io.github.kehsiaocuba_ux.knowhold</id>
+  <name>Knowhold</name>
+  <summary>The Grand Prix of Knowledge: a trivia board game</summary>
+  <summary xml:lang="es">El Gran Premio del Conocimiento: un juego de mesa de preguntas</summary>
+  <summary xml:lang="fr">Le Grand Prix du Savoir : un jeu de plateau de questions</summary>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <developer id="io.github.kehsiaocuba_ux"><name>Alejandro Castaneda</name></developer>
+  <description>
+    <p>
+      Knowhold is a board game of knowledge, like a car race. Each player drives a race car round the track. When
+      you stop on a subject square, you answer questions: answer well and the square becomes yours, and the other
+      players pay you when they stop there.
+    </p>
+    <p>
+      Questions for 1st to 12th grade in ten subjects, in English, Spanish and French. Play with 2 to 8 players or
+      teams on one computer, or practice alone against the clock.
+    </p>
+  </description>
+  <launchable type="desktop-id">knowhold.desktop</launchable>
+  <url type="homepage">https://github.com/kehsiaocuba-ux/knowhold</url>
+  <categories>
+    <category>Education</category>
+    <category>Game</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="{{VERSION}}" date="{{DATE}}"/>
+  </releases>
+</component>

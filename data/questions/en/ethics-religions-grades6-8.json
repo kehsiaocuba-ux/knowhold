@@ -1,0 +1,5702 @@
+[
+  {
+    "id": "en-g6-8-normal-ethics-001",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "The 'Six Pillars of Character' are trustworthiness, respect, responsibility, fairness, caring and which other one?",
+    "choices": [
+      "Strength",
+      "Wealth",
+      "Citizenship",
+      "Popularity"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Six Pillars of Character are trustworthiness, respect, responsibility, fairness, caring and citizenship. They were set out in 1992 by a group of educators meeting in Aspen, Colorado, for the Character Counts! program of the Josephson Institute of Ethics, and are used in many schools."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-002",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In the Six Pillars of Character, which pillar is about being honest, keeping promises and being loyal?",
+    "choices": [
+      "Caring",
+      "Trustworthiness",
+      "Citizenship",
+      "Fairness"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Trustworthiness means being honest, keeping promises, being reliable and being loyal to family and friends. Without trust, friendships, teams and businesses fall apart. It is the first of the Six Pillars of Character."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-003",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In the Six Pillars of Character, which pillar is about playing by the rules, taking turns and not taking advantage of others?",
+    "choices": [
+      "Respect",
+      "Trustworthiness",
+      "Caring",
+      "Fairness"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Fairness means playing by the rules, taking turns, sharing, being open-minded and not taking advantage of others or blaming them carelessly. It is about treating everyone by the same standards."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-004",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In the Six Pillars of Character, which pillar is about kindness, compassion and helping people in need?",
+    "choices": [
+      "Fairness",
+      "Caring",
+      "Citizenship",
+      "Responsibility"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Caring means being kind and compassionate, showing gratitude, forgiving others and helping people in need. Small acts count: helping a classmate, visiting a sick relative, or comforting a friend."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-005",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In the Six Pillars of Character, which pillar is about obeying laws, voting and protecting the environment?",
+    "choices": [
+      "Citizenship",
+      "Caring",
+      "Trustworthiness",
+      "Respect"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Citizenship means doing your share to make your community better: obeying laws and rules, voting when you are old enough, volunteering, protecting the environment and being a good neighbor."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-006",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In the Six Pillars of Character, which pillar is about doing your duty, planning ahead and accepting the results of your choices?",
+    "choices": [
+      "Citizenship",
+      "Caring",
+      "Responsibility",
+      "Fairness"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Responsibility means doing what you are supposed to do, planning ahead, persevering, using self-control and accepting the results of your choices instead of making excuses or blaming others."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-007",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What is plagiarism?",
+    "choices": [
+      "Quoting a source and naming it",
+      "Reading many books",
+      "Writing a very long essay",
+      "Presenting someone else's words or ideas as your own"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Plagiarism is presenting someone else's words or ideas as your own, even by accident. Avoid it by putting quotes in quotation marks, saying where ideas came from (citing sources) and writing in your own words. The word comes from the Latin \"plagiarius\", \"kidnapper\"."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-008",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What is a 'bystander' in a bullying situation?",
+    "choices": [
+      "Someone who sees it happen but does not take part",
+      "A teacher who stops it",
+      "The person doing the bullying",
+      "The person being bullied"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A bystander sees bullying but does not take part or help. Studies have found that when a bystander steps in, bullying often stops within seconds. Just not laughing along can help."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-009",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What is an 'upstander'?",
+    "choices": [
+      "Someone who joins the bullying",
+      "Someone who walks away",
+      "Someone who speaks up or gets help when they see something wrong",
+      "Someone who stands on a chair"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "An upstander speaks up, supports the person being hurt, or gets help from an adult when something is wrong. You do not have to confront a bully alone: telling a trusted adult or helping the victim get away also counts."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-010",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What is cyberbullying?",
+    "choices": [
+      "A video game",
+      "Bullying that happens online or by phone",
+      "Fixing broken computers",
+      "Learning to type fast"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Cyberbullying is bullying through phones, social media, games or messages: mean posts, sharing embarrassing photos, spreading rumors or excluding people online. It can follow someone everywhere, all day. Save the evidence, block the bully and tell a trusted adult."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-011",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "Before you post a photo of a friend online, what should you do?",
+    "choices": [
+      "Ask for their permission",
+      "Share it with strangers",
+      "Add a funny caption about them",
+      "Post it quickly before they notice"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Always ask before posting a photo of someone: they may not want it shared, and once something is online it can spread and stay for years. Respecting people's privacy is part of being a good digital citizen."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-012",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What is 'peer pressure'?",
+    "choices": [
+      "Feeling pushed by people your age to do what they do",
+      "Pressure from a doctor",
+      "Air pressure in a tire",
+      "Being the oldest in a group"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Peer pressure is feeling pushed to do what people your age do, to fit in. It can be good (joining a team, studying hard) or bad (breaking rules, being unkind). It helps to have friends who respect your choices and to practice saying \"No, thanks.\""
+  },
+  {
+    "id": "en-g6-8-normal-ethics-013",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "Many buses and trains have priority seats. Who are they for?",
+    "choices": [
+      "Older people, people with disabilities and pregnant women",
+      "Whoever gets on first",
+      "People with big bags",
+      "Only the driver's friends"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Priority seats are for people who need them most: older people, people with disabilities or injuries, pregnant women and people with small children. Many countries mark them with signs, and offering your seat even when no one asks is a kind habit."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-014",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "Someone holds the door for you. What is the polite thing to do?",
+    "choices": [
+      "Let it slam on the next person",
+      "Say thank you",
+      "Ask them to hurry",
+      "Walk through without looking"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Saying \"thank you\" when someone holds the door shows respect and gratitude. Small courtesies like this make everyday life friendlier, and you can pay it forward by holding the door for the next person."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-015",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What does 'integrity' mean?",
+    "choices": [
+      "Doing the right thing even when no one is watching",
+      "Having many friends online",
+      "Being very good at math",
+      "Always getting your way"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Integrity means doing the right thing even when no one is watching, and keeping your actions consistent with your values. The word comes from the Latin \"integer\", meaning \"whole\": a person of integrity is the same inside and out."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-016",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What is the 'Golden Rule'?",
+    "choices": [
+      "Always win at any cost",
+      "Whoever has the gold makes the rules",
+      "Treat others the way you want to be treated",
+      "Never share anything"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Golden Rule, \"treat others the way you want to be treated\", appears in some form in almost every culture and religion, from Confucius in China to the Bible and the Hadith. Some also speak of a \"Platinum Rule\": treat others the way they want to be treated."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-017",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What is the difference between equality and equity?",
+    "choices": [
+      "Equity means everyone gets nothing",
+      "Equality means only adults get help",
+      "Equality: everyone gets the same. Equity: each gets what they need.",
+      "There is no difference"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Equality gives everyone the same thing; equity gives each person what they need to reach the same chance. For example, giving everyone the same shoes is equal, but giving each person shoes in their size is equitable."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-018",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "Why is spreading gossip harmful?",
+    "choices": [
+      "It helps people become friends",
+      "It can hurt people and spread things that are not true",
+      "It makes everyone smarter",
+      "It is always true"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Gossip can hurt people's feelings and reputation, and stories often change as they spread, so untrue things get repeated. A good test: would you say it in front of the person? If not, it is probably better not to say it."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-019",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What is a good password habit?",
+    "choices": [
+      "Write it on your desk",
+      "Keep your passwords private, even from friends",
+      "Share it with your whole class",
+      "Use your name as your password"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Keep passwords private, even from friends, and use long, different passwords for different accounts, or a passphrase of several random words. Friends can fall out, and a shared password can be misused."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-020",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In a team project, one member does no work. What is a fair first step?",
+    "choices": [
+      "Leave their name off without telling anyone",
+      "Post about them online",
+      "Talk to them kindly and agree on who does what",
+      "Do all their work and say nothing"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A fair first step is to talk to the teammate privately and kindly, find out if something is wrong, and agree together on who does what. If that does not work, tell the teacher. Jumping to blame or public shaming rarely helps."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-021",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What does it mean to 'volunteer'?",
+    "choices": [
+      "To offer your time and help without being paid",
+      "To work only for money",
+      "To be forced to do a job",
+      "To skip school"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Volunteering means giving your time to help others without being paid, for example at a food bank, an animal shelter, a park clean-up or with younger children. Studies show volunteering also makes the volunteers happier."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-022",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What is good sportsmanship?",
+    "choices": [
+      "Playing fair and being gracious whether you win or lose",
+      "Arguing with the referee",
+      "Winning no matter what",
+      "Mocking the losing team"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Good sportsmanship means playing fair, respecting opponents and referees, and being gracious in victory and defeat: no gloating and no sulking. Many sports have fair-play awards, and shaking hands after a game is a sign of respect."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-023",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "You disagree with a friend's opinion. What is a respectful way to respond?",
+    "choices": [
+      "Shout until they agree",
+      "Call their idea stupid",
+      "Stop being their friend",
+      "Listen, then explain your view calmly"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Listening first and then explaining your view calmly shows respect and makes it more likely the other person will listen to you. You can disagree with an idea and still respect the person. Sometimes agreeing to disagree is fine."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-024",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What does it mean to be 'inclusive'?",
+    "choices": [
+      "Making sure everyone feels welcome and can take part",
+      "Only inviting your best friends",
+      "Keeping new people out",
+      "Making a secret club"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Being inclusive means making sure everyone feels welcome and can take part, whatever their background, abilities or interests: inviting someone who is alone to join a game, or making activities accessible to a classmate in a wheelchair."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-025",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What is a sincere apology?",
+    "choices": [
+      "Saying sorry, meaning it and trying to make things right",
+      "Apologizing only to avoid trouble",
+      "Saying sorry and doing it again",
+      "Saying 'sorry you feel that way'"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A sincere apology names what you did wrong, shows you understand how it affected the other person, and includes trying to make it right and not doing it again. \"I'm sorry you feel that way\" is not a real apology, because it takes no responsibility."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-026",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What is stealing?",
+    "choices": [
+      "Buying something on sale",
+      "Borrowing with permission",
+      "Getting a gift",
+      "Taking something that does not belong to you without permission"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Stealing is taking something that does not belong to you without permission. It breaks trust and hurts the owner, and it is against the law. It includes things like taking credit for others' work or using paid software without paying."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-027",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What is the honest thing to do if you find an answer key to tomorrow's test?",
+    "choices": [
+      "Give it to the teacher without looking",
+      "Sell copies",
+      "Study from it",
+      "Share it with friends"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Giving the key to the teacher without looking is honest and fair to classmates who studied. A test is meant to show what you really know. Being trusted for your honesty is worth far more than one grade."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-028",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "Why do we help older people in our community?",
+    "choices": [
+      "Out of respect and care for those who may need a hand",
+      "There is no reason",
+      "Because it is a rule only in school",
+      "Because they will pay us"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Many older people have given a lifetime of work and care to their families and communities. Helping them, with heavy bags, technology or just company, shows respect and kindness. Many cultures place great value on honoring elders."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-029",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "Which word means imagining how someone else feels and caring about it?",
+    "choices": [
+      "Envy",
+      "Apathy",
+      "Empathy",
+      "Pride"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Empathy is imagining how someone else feels and caring about it, \"walking in their shoes\". Scientists have found that empathy can grow with practice: listening, reading stories and meeting people different from ourselves."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-030",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "Reducing waste, recycling and saving water are part of being responsible toward what?",
+    "choices": [
+      "Your video games",
+      "The environment",
+      "The weather forecast",
+      "Your phone battery"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Reducing waste, recycling and saving water are ways of taking responsibility for the environment we share with future generations. Small habits add up: a dripping tap can waste thousands of liters of water a year."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-031",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "A news story online makes you very angry. What should you do before sharing it?",
+    "choices": [
+      "Add your own made-up details",
+      "Send it to everyone you know",
+      "Share it right away",
+      "Check whether it is true, using reliable sources"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "False stories spread fast because they make people emotional. Checking the source and looking for the same news elsewhere helps stop misinformation."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-032",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What is 'misinformation'?",
+    "choices": [
+      "False or misleading information, often spread by accident",
+      "A school subject",
+      "A secret code",
+      "Information that is always true"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Misinformation is shared without meaning harm; disinformation is spread on purpose to deceive. Both can hurt people."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-033",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "You accidentally break a neighbor's window with a ball. What is the responsible thing to do?",
+    "choices": [
+      "Blame a friend",
+      "Pretend it was the wind",
+      "Tell the neighbor, apologize and help pay for it",
+      "Run away"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Owning up is hard but right. Offering to fix the damage shows responsibility and usually earns more respect than hiding."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-034",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What does 'digital footprint' mean?",
+    "choices": [
+      "A type of video game",
+      "The trail of information you leave online",
+      "The size of your computer",
+      "A footprint in wet cement"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Posts, photos, comments and searches leave traces that can last for years. Colleges and employers sometimes look at them."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-035",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "A classmate shares a test answer with you by text during an exam. What should you do?",
+    "choices": [
+      "Share it with others",
+      "Sell it",
+      "Ignore it and tell the teacher if needed",
+      "Copy it"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Using the answer would be cheating. Keeping your own work honest protects you and is fair to classmates."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-036",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What does being a 'good steward' of the environment mean?",
+    "choices": [
+      "Owning lots of land",
+      "Using all resources now",
+      "Taking care of nature so it stays healthy for the future",
+      "Building more roads"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Stewardship means using resources wisely: saving energy and water, reducing waste and protecting wildlife."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-037",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "Why is it wrong to download movies or music illegally?",
+    "choices": [
+      "It is always allowed",
+      "It makes computers faster",
+      "Files are too large",
+      "It takes creators' work without paying them"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Artists, writers and musicians earn money from their work. Illegal downloading is a form of stealing their intellectual property."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-038",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What is 'self-respect'?",
+    "choices": [
+      "Never asking for help",
+      "Ignoring your feelings",
+      "Thinking you are better than others",
+      "Valuing yourself and treating yourself well"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "People with self-respect set healthy limits, take care of their health and do not let others treat them badly."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-039",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "Your friend group is mocking someone in a group chat. What is a good choice?",
+    "choices": [
+      "Add a joke",
+      "Stay silent and laugh",
+      "Forward the messages",
+      "Refuse to join in and support the person being mocked"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Group chats can make cruelty feel like a game. Not joining in, and telling the person you are sorry it happened, can make a big difference."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-040",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What is a 'compromise'?",
+    "choices": [
+      "Refusing to talk",
+      "Winning completely",
+      "Letting one person decide everything",
+      "An agreement where each side gives up something"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "In a compromise, everyone gets part of what they want. Good compromises keep friendships and teams working well."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-041",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "Why is it important to keep a promise even when it becomes inconvenient?",
+    "choices": [
+      "It makes you rich",
+      "Keeping promises builds trust",
+      "Promises never matter",
+      "Only written promises count"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "People learn whether they can rely on you by how you keep your promises, especially when it is not easy."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-042",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "Someone with a disability is trying to do something alone. What is respectful?",
+    "choices": [
+      "Ask if they would like help before helping",
+      "Stare at them",
+      "Take over without asking",
+      "Ignore them completely"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Many people with disabilities are very independent. Asking first respects their choice."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-043",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What is the main idea of 'reduce, reuse, recycle'?",
+    "choices": [
+      "Buy as much as possible",
+      "Burn all trash",
+      "Make less waste and use resources more than once",
+      "Throw everything away"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Reducing comes first: buying less and avoiding waste. Then reuse things, and finally recycle what is left."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-044",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "Why should you cite your sources in a school report?",
+    "choices": [
+      "To give credit and let others check your facts",
+      "Because teachers like lists",
+      "To hide where ideas came from",
+      "To make it longer"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Citing sources is honest and lets readers check your information. It is the opposite of plagiarism."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-045",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What is 'hate speech'?",
+    "choices": [
+      "A long speech",
+      "Any disagreement",
+      "Words that attack people because of their race, religion or other identity",
+      "A funny joke between friends"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Hate speech can make people feel unsafe and can lead to violence. Many schools and websites have rules against it."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-046",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "A cashier is very slow because they are new. What is kind?",
+    "choices": [
+      "Be patient and polite",
+      "Tell them to hurry",
+      "Complain loudly",
+      "Roll your eyes"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Everyone is new at some point. Patience and a kind word help people learn and make the day better for everyone."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-047",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What is 'discrimination'?",
+    "choices": [
+      "Being careful",
+      "Studying hard",
+      "Choosing a favorite color",
+      "Treating people unfairly because of who they are"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Discrimination can be about race, gender, religion, disability, age or other things. Many laws forbid it."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-048",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "Why is respecting other people's personal space important?",
+    "choices": [
+      "It is not important",
+      "It makes you stronger",
+      "It helps people feel safe and comfortable",
+      "Only adults need space"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "People have different comfort zones. Asking before hugging or touching others shows respect."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-049",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What is 'honesty' in schoolwork?",
+    "choices": [
+      "Copying quietly",
+      "Using AI without saying so when it is not allowed",
+      "Letting others do your homework",
+      "Doing your own work and giving credit to others"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Academic honesty means your work shows what you really know. Follow your teacher's rules about help, tools and sources."
+  },
+  {
+    "id": "en-g6-8-normal-ethics-050",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What is one way to be a good digital citizen?",
+    "choices": [
+      "Share others' passwords",
+      "Post rumors",
+      "Be kind online and think before posting",
+      "Send mean messages anonymously"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Good digital citizens treat people online as they would face to face, protect privacy and report harmful content."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-001",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a 'conflict of interest'?",
+    "choices": [
+      "When a personal gain could get in the way of doing your job fairly",
+      "A disagreement about homework",
+      "A fight between two countries",
+      "When two people like the same hobby"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A conflict of interest happens when personal gain could influence someone's duty to act fairly, for example a judge deciding a case involving a relative, or a referee who bet on the game. People are expected to declare such conflicts and step aside."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-002",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a 'whistleblower'?",
+    "choices": [
+      "A lifeguard",
+      "A sports referee",
+      "A person who reports wrongdoing inside an organization",
+      "A music teacher"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A whistleblower reports wrongdoing, such as fraud or danger to the public, inside a company or government. It can take great courage, because whistleblowers may lose their jobs. Many countries now have laws to protect them."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-003",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which document, adopted by the United Nations in 1948, lists rights that belong to every person?",
+    "choices": [
+      "The Magna Carta",
+      "The Universal Declaration of Human Rights",
+      "The Bill of Rights",
+      "The Geneva Convention"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Universal Declaration of Human Rights was adopted by the United Nations on December 10, 1948, after the horrors of World War II. Its 30 articles say that \"all human beings are born free and equal in dignity and rights\". December 10 is Human Rights Day."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-004",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which Indian leader used nonviolent protest to help India gain independence?",
+    "choices": [
+      "Ashoka",
+      "Akbar",
+      "Jawaharlal Nehru",
+      "Mahatma Gandhi"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Mahatma Gandhi (1869–1948) led India's independence movement with nonviolent resistance, which he called satyagraha (\"holding onto truth\"). In the 1930 Salt March he walked about 390 kilometers to the sea to make salt in protest of a British tax. India became independent in 1947."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-005",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is 'civil disobedience'?",
+    "choices": [
+      "Obeying every law without question",
+      "Breaking things in protest",
+      "Running for office",
+      "Peacefully refusing to obey a law you believe is unjust"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Civil disobedience is openly and peacefully refusing to obey a law you believe is unjust, and accepting the consequences. The American writer Henry David Thoreau described it in 1849. Gandhi, Martin Luther King Jr. and Rosa Parks used it."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-006",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Who wrote 'Letter from Birmingham Jail', defending peaceful protest against unjust laws?",
+    "choices": [
+      "Martin Luther King Jr.",
+      "Frederick Douglass",
+      "Nelson Mandela",
+      "Malcolm X"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Martin Luther King Jr. wrote \"Letter from Birmingham Jail\" in April 1963, after being arrested for a peaceful protest in Alabama. He wrote in the margins of a newspaper, arguing that people have a moral duty to disobey unjust laws and that \"injustice anywhere is a threat to justice everywhere\"."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-007",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In sports, why is doping (using banned drugs) considered unethical?",
+    "choices": [
+      "It is cheating and can harm the athlete's health",
+      "It is too expensive",
+      "It makes athletes slower",
+      "It makes games too short"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Doping is cheating: it gives an unfair advantage over athletes who compete clean, and it can seriously harm health. The World Anti-Doping Agency, founded in 1999, tests athletes. Cyclist Lance Armstrong lost his seven Tour de France titles for doping."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-008",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is 'intellectual property'?",
+    "choices": [
+      "School supplies",
+      "A smart person's house",
+      "Creations of the mind, like books, songs and inventions",
+      "Land owned by a university"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Intellectual property means creations of the mind, like books, music, art, inventions and brand names, which the law protects with copyrights, patents and trademarks. Respecting it means not copying others' work without permission, so creators can earn a living."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-009",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is the difference between sympathy and empathy?",
+    "choices": [
+      "They mean exactly the same",
+      "Sympathy is only for animals",
+      "Sympathy: feeling sorry for someone. Empathy: feeling with them.",
+      "Empathy is feeling nothing"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Sympathy is feeling sorry for someone (\"I feel bad for you\"); empathy is feeling with them, trying to understand their feelings from the inside (\"I can imagine how hard that is\"). Empathy usually helps people feel more understood."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-010",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a 'stereotype'?",
+    "choices": [
+      "A type of music player",
+      "An oversimplified idea about a whole group of people",
+      "A scientific fact",
+      "A kind of printing press"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A stereotype is an oversimplified belief about a whole group, like \"all teenagers are lazy\". Even \"positive\" stereotypes ignore that every person is an individual. Stereotypes can lead to prejudice and unfair treatment."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-011",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is 'prejudice'?",
+    "choices": [
+      "Learning about other cultures",
+      "Giving a fair hearing",
+      "A kind of legal contract",
+      "Judging someone before knowing them, often because of their group"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Prejudice means \"pre-judging\": forming an opinion of someone before knowing them, often because of their race, religion, gender, age or other group. When prejudice leads to unfair actions, it becomes discrimination."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-012",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What does 'accountability' mean?",
+    "choices": [
+      "Avoiding all risks",
+      "Blaming others",
+      "Accepting responsibility for your actions and their results",
+      "Counting money"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Accountability means accepting responsibility for your actions and their results, and being willing to explain them, without blaming others. Good leaders and governments are accountable to the people they serve."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-013",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a 'dilemma' in ethics?",
+    "choices": [
+      "An easy choice",
+      "A kind of riddle with no answer",
+      "A math puzzle",
+      "A hard choice between two options that both have good and bad sides"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "An ethical dilemma is a hard choice between two options that both have good and bad sides, or two duties that clash, like telling the truth versus protecting a friend. Thinking about consequences, duties and fairness can help decide."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-014",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which South African leader spent 27 years in prison and later worked for reconciliation as president?",
+    "choices": [
+      "Steve Biko",
+      "Desmond Tutu",
+      "Kofi Annan",
+      "Nelson Mandela"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Nelson Mandela (1918–2013) fought against apartheid, South Africa's system of racial segregation. He spent 27 years in prison (1962–1990). After his release he worked for reconciliation and became South Africa's first Black president (1994–1999). He won the Nobel Peace Prize in 1993."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-015",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is 'restorative justice'?",
+    "choices": [
+      "Repairing harm by bringing wrongdoers and those they hurt together",
+      "Ignoring wrongdoing",
+      "Punishing as harshly as possible",
+      "Fixing old furniture"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Restorative justice focuses on repairing harm: the person who did wrong meets those affected, listens, takes responsibility and helps make things right. Many schools use it instead of only punishment. South Africa's Truth and Reconciliation Commission (1996) was inspired by similar ideas."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-016",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "We tend to notice and believe information that supports what we already think. What is this called?",
+    "choices": [
+      "Peer review",
+      "Confirmation bias",
+      "Fact-checking",
+      "Critical thinking"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "We all tend to look for evidence that we are right. Knowing this bias helps us stay fair and open-minded."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-017",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is 'media literacy'?",
+    "choices": [
+      "Reading many books",
+      "Using a computer fast",
+      "The ability to understand, question and judge media messages",
+      "Writing for a newspaper"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Media-literate people ask: Who made this? Why? What is left out? Is it trying to sell or persuade me?"
+  },
+  {
+    "id": "en-g6-8-hard-ethics-018",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a 'bystander effect'?",
+    "choices": [
+      "A kind of camera",
+      "People are less likely to help when many others are watching",
+      "A sports rule",
+      "People help more in crowds"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Each person thinks someone else will help. Knowing this, you can be the one who steps up or calls for help."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-019",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which woman's refusal to give up her bus seat in Montgomery in 1955 helped start a famous boycott?",
+    "choices": [
+      "Rosa Parks",
+      "Sojourner Truth",
+      "Harriet Tubman",
+      "Ruby Bridges"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Rosa Parks's arrest led to the Montgomery Bus Boycott, which lasted 381 days and ended with buses being desegregated."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-020",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What did the Montgomery Bus Boycott show about protest?",
+    "choices": [
+      "Protests never work",
+      "Peaceful, organized action can change unjust laws",
+      "Violence is needed for change",
+      "Only leaders matter"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Tens of thousands of Black residents walked or shared rides for over a year. In 1956 the Supreme Court ruled bus segregation unconstitutional."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-021",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which teenager from Sweden started school strikes for the climate in 2018?",
+    "choices": [
+      "Greta Thunberg",
+      "Malala Yousafzai",
+      "Emma Watson",
+      "Anne Frank"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "At 15, Greta Thunberg protested alone outside the Swedish parliament. Millions of students later joined 'Fridays for Future' strikes."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-022",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What does 'consent' mean?",
+    "choices": [
+      "Being forced to agree",
+      "Saying nothing",
+      "Agreeing because of pressure",
+      "Freely agreeing to something, which you can also take back"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Real consent is given freely, with full understanding, and can be changed at any time. It applies to photos, touching and personal information."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-023",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Speaking up against bullying when your friends stay silent takes what kind of courage?",
+    "choices": [
+      "Luck",
+      "Physical strength",
+      "Speed",
+      "Moral courage"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Speaking up against bullying when your friends stay silent takes moral courage."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-024",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is the idea of 'human rights'?",
+    "choices": [
+      "Rights that every person has simply because they are human",
+      "Rights you must buy",
+      "Rights only for citizens of rich countries",
+      "Rules for sports"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Human rights include the right to life, freedom of thought and religion, education and equal treatment before the law."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-025",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What does 'due process' mean?",
+    "choices": [
+      "Fair legal procedures before someone is punished",
+      "A school schedule",
+      "A kind of tax",
+      "Punishing people quickly"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Due process means a fair trial, knowing the charges and being able to defend yourself."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-026",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What does a 'fair trade' label on coffee or chocolate mean?",
+    "choices": [
+      "Trading that pays producers a fair price and treats workers well",
+      "A free market with no rules",
+      "Swapping cards with friends",
+      "Buying the cheapest goods"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Fair trade labels on coffee, cocoa and bananas mean farmers received fair prices and worked in decent conditions."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-027",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Why is child labor considered wrong in most of the world?",
+    "choices": [
+      "It is too expensive",
+      "Children work too slowly",
+      "It harms children's health and takes away their education",
+      "Children do not want money"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Millions of children still work in fields, mines and factories. International laws try to protect children's right to education and safety."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-028",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Using sacred or meaningful parts of another culture as a costume or joke is often called what?",
+    "choices": [
+      "Cultural exchange",
+      "Translation",
+      "Cultural appropriation",
+      "Tourism"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Appreciating other cultures is good. Problems arise when sacred or meaningful things are used as costumes or jokes, or without credit."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-029",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a 'conscientious objector'?",
+    "choices": [
+      "A referee",
+      "A person who refuses to fight in a war because of their beliefs",
+      "A spy",
+      "A soldier who wins medals"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Many countries allow conscientious objectors to do other service, like working in hospitals, instead of fighting."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-030",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which leader of farm workers used nonviolent strikes and boycotts in the United States?",
+    "choices": [
+      "Frederick Douglass",
+      "Martin Luther King Jr.",
+      "Malcolm X",
+      "Cesar Chavez"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Cesar Chavez and Dolores Huerta founded the United Farm Workers. Their grape boycott in the 1960s won better pay and conditions."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-031",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Choosing to buy fair trade, recycled or cruelty-free products is called what?",
+    "choices": [
+      "Ethical consumerism",
+      "Advertising",
+      "Minimalism only",
+      "Bargain hunting"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Ethical shoppers may choose recycled, fair trade or cruelty-free products, or simply buy less."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-032",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which scientist wrote 'Silent Spring' in 1962, warning about pesticides?",
+    "choices": [
+      "Marie Curie",
+      "Jane Goodall",
+      "Wangari Maathai",
+      "Rachel Carson"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Rachel Carson showed how the pesticide DDT harmed birds and other wildlife. Her book helped start the modern environmental movement."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-033",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which Kenyan woman founded the Green Belt Movement, planting millions of trees, and won the Nobel Peace Prize?",
+    "choices": [
+      "Malala Yousafzai",
+      "Wangari Maathai",
+      "Jane Goodall",
+      "Ellen Johnson Sirleaf"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Wangari Maathai's movement planted more than 50 million trees. In 2004 she became the first African woman to win the Nobel Peace Prize."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-034",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is 'honor' in the sense of a personal code?",
+    "choices": [
+      "Having many medals",
+      "Living by high standards of honesty and fairness",
+      "Being famous",
+      "Winning every argument"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Many schools have honor codes: students promise not to cheat, lie or steal, and to report those who do."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-035",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What does it mean to 'agree with the idea but not the method'?",
+    "choices": [
+      "You agree with everything",
+      "You disagree with everything",
+      "You support the goal but not the way it is being done",
+      "You do not care"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "You might support protecting animals but disagree with breaking the law to do it. Good thinkers separate goals from methods."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-036",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Why is anonymity online sometimes a problem?",
+    "choices": [
+      "It makes the internet slow",
+      "Some people feel free to be cruel when no one knows who they are",
+      "It is always illegal",
+      "It makes people kinder"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Anonymity can protect people, but it can also make cyberbullying easier. Being kind online does not depend on being seen."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-037",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is 'empathy' in action?",
+    "choices": [
+      "Telling someone to stop being sad",
+      "Listening to someone's feelings and responding with care",
+      "Changing the subject",
+      "Giving advice without listening"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Empathy means trying to understand first. Often people need to be heard before they want advice."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-038",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is 'peer mediation' in schools?",
+    "choices": [
+      "Teachers grading tests",
+      "Trained students helping classmates solve conflicts",
+      "A kind of sport",
+      "A music class"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "In peer mediation, a neutral student helps two classmates talk, listen and find a solution both accept."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-039",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What does the phrase 'two wrongs don't make a right' mean?",
+    "choices": [
+      "Two mistakes cancel out",
+      "Always get revenge",
+      "Doing something bad in return does not fix the first bad thing",
+      "Never make mistakes"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Answering unkindness with more unkindness usually makes things worse. Better responses include talking, setting limits or getting help."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-040",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Why do many people think animals deserve to be treated humanely?",
+    "choices": [
+      "Animals can feel pain and fear",
+      "It is only a rule for pets",
+      "Animals are machines",
+      "Animals never suffer"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Laws in many countries protect animals from cruelty. Farms, labs and zoos must follow welfare rules."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-041",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which famous speech by Abraham Lincoln in 1863 said government should be 'of the people, by the people, for the people'?",
+    "choices": [
+      "The Emancipation Proclamation",
+      "I Have a Dream",
+      "The Gettysburg Address",
+      "The Declaration of Independence"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Lincoln's Gettysburg Address is only about 270 words long. It honored soldiers who died and described democracy's purpose."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-042",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is 'whistleblowing' meant to protect?",
+    "choices": [
+      "A company's secrets",
+      "A sports team",
+      "A politician's reputation",
+      "The public, by exposing wrongdoing"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Whistleblowers reveal things like fraud or danger to public health. Many countries have laws to protect them from punishment."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-043",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What does the saying 'actions speak louder than words' mean?",
+    "choices": [
+      "Talking is always better",
+      "Never act, only speak",
+      "What you do shows more than what you say",
+      "Loud actions are best"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Saying you care matters, but showing it through kind, reliable actions matters more."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-044",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is 'fairness' when grading a group project?",
+    "choices": [
+      "Everyone gets the lowest grade",
+      "The leader gets all the credit",
+      "Each person's real contribution is recognized",
+      "Grades are chosen at random"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Many teachers ask group members to describe who did what, so everyone's work is recognized fairly."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-045",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Why is voting considered an important civic duty in a democracy?",
+    "choices": [
+      "It is only for politicians",
+      "It lets citizens choose leaders and shape laws",
+      "It has no effect",
+      "It is a game"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "In a democracy, the people hold power through voting. Low turnout means fewer voices decide for everyone."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-046",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What does it mean to 'respect differences'?",
+    "choices": [
+      "To make everyone the same",
+      "To avoid people unlike you",
+      "To accept that people can have different beliefs, cultures and opinions",
+      "To ignore other cultures"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Respecting differences does not mean agreeing with everything. It means treating people with dignity even when you disagree."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-047",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is a 'boycott'?",
+    "choices": [
+      "A school uniform",
+      "A sports team",
+      "A kind of boat",
+      "Refusing to buy or use something as a form of protest"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Boycotts pressure companies or governments to change. The word comes from Captain Charles Boycott, a land agent in Ireland in 1880."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-048",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which principle says a punishment should fit the wrongdoing?",
+    "choices": [
+      "Proportionality",
+      "Popularity",
+      "Curiosity",
+      "Generosity"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Proportionality means small wrongs get small consequences and serious wrongs get serious ones. It is a key idea of fair justice."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-049",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What does 'transparency' mean for a government or company?",
+    "choices": [
+      "Using glass buildings",
+      "Keeping everything secret",
+      "Hiding mistakes",
+      "Being open about decisions and how money is used"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Transparency helps citizens and customers trust institutions and hold them accountable."
+  },
+  {
+    "id": "en-g6-8-hard-ethics-050",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Who founded the International Red Cross after seeing wounded soldiers left untreated in 1859?",
+    "choices": [
+      "Henry Dunant",
+      "Clara Barton",
+      "Albert Schweitzer",
+      "Florence Nightingale"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Henry Dunant saw the Battle of Solferino in Italy. He pushed for neutral help for the wounded and won the first Nobel Peace Prize in 1901."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-001",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which Greek philosopher taught that a virtue is a 'golden mean' between too much and too little?",
+    "choices": [
+      "Plato",
+      "Diogenes",
+      "Aristotle",
+      "Pythagoras"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Aristotle (384–322 BCE) taught in his \"Nicomachean Ethics\" that each virtue is a \"golden mean\" between two extremes: courage lies between cowardice and recklessness, and generosity between stinginess and wastefulness. He believed we become virtuous by practice, as we learn to play an instrument by playing."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-002",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which philosopher said, 'The unexamined life is not worth living'?",
+    "choices": [
+      "Aristotle",
+      "Socrates",
+      "Confucius",
+      "Seneca"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Socrates said \"The unexamined life is not worth living\" at his trial in Athens in 399 BCE, as recorded by Plato in the \"Apology\". He was sentenced to death for questioning Athens's beliefs and chose to drink hemlock rather than stop philosophizing."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-003",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which German philosopher described the 'categorical imperative': act only in ways you could want everyone to act?",
+    "choices": [
+      "Karl Marx",
+      "Friedrich Nietzsche",
+      "Immanuel Kant",
+      "Georg Hegel"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Immanuel Kant (1724–1804) said we should act only on rules we could want everyone to follow (the categorical imperative), and should treat people always as ends in themselves, never merely as tools. For Kant, lying is wrong even for a good result."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-004",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which idea says the right action is the one that brings the greatest good for the greatest number?",
+    "choices": [
+      "Stoicism",
+      "Absolutism",
+      "Utilitarianism",
+      "Nihilism"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Utilitarianism judges actions by their consequences: the right action produces the greatest good (happiness) for the greatest number. Critics ask whether it could justify harming a few people for the benefit of many."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-005",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which English thinker is known as the founder of utilitarianism?",
+    "choices": [
+      "Jeremy Bentham",
+      "Thomas Hobbes",
+      "John Locke",
+      "Adam Smith"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Jeremy Bentham (1748–1832) founded utilitarianism and proposed measuring pleasure and pain to decide laws. He also argued for animal welfare and equal rights for women. His preserved skeleton, dressed in his clothes, sits in a glass case at University College London."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-006",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which Chinese teacher's sayings, collected in the 'Analects', stress respect for family and good conduct?",
+    "choices": [
+      "Sun Tzu",
+      "Mencius",
+      "Confucius",
+      "Laozi"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Confucius (551–479 BCE) taught that a good society depends on good relationships: respect for parents (filial piety), loyalty, sincerity and humane kindness (ren). His students recorded his sayings in the \"Analects\", including a version of the Golden Rule: \"Do not do to others what you would not want done to yourself.\""
+  },
+  {
+    "id": "en-g6-8-genius-ethics-007",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "In Plato's 'Republic', which magic ring makes its wearer invisible, raising the question of whether people would still act justly?",
+    "choices": [
+      "The Ring of Midas",
+      "The Ring of Solomon",
+      "The One Ring",
+      "The Ring of Gyges"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "In Plato's \"Republic\", Glaucon tells the myth of the shepherd Gyges, who finds a ring that makes him invisible and uses it to do wrong. He asks whether anyone would stay just if they could never be caught. Plato argues that justice is good for the soul itself, not just for reputation."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-008",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which famous thought experiment asks whether you should switch a runaway trolley to a track where it would hit fewer people?",
+    "choices": [
+      "The ship of Theseus",
+      "The prisoner's dilemma",
+      "Schrödinger's cat",
+      "The trolley problem"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The trolley problem, introduced by the philosopher Philippa Foot in 1967, asks whether you should switch a runaway trolley so it kills one person instead of five. Most people say yes, but many say no to pushing someone off a bridge to stop it, which shows how our moral intuitions work."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-009",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "The medical promise 'First, do no harm' is linked to which ancient Greek physician?",
+    "choices": [
+      "Herodotus",
+      "Archimedes",
+      "Hippocrates",
+      "Galen"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "\"First, do no harm\" is linked to Hippocrates (about 460–370 BCE), the Greek \"father of medicine\", though the exact phrase is not in the original Hippocratic Oath. Versions of the oath are still taken by new doctors. Hippocrates taught that diseases have natural causes, not punishments from gods."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-010",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Who chaired the committee that wrote the Universal Declaration of Human Rights?",
+    "choices": [
+      "Eleanor Roosevelt",
+      "Eleanor of Aquitaine",
+      "Susan B. Anthony",
+      "Jane Addams"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Eleanor Roosevelt (1884–1962), widow of President Franklin D. Roosevelt, chaired the UN commission that wrote the Universal Declaration of Human Rights, adopted in 1948. President Truman called her the \"First Lady of the World\"."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-011",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which Roman emperor wrote the Stoic book 'Meditations'?",
+    "choices": [
+      "Marcus Aurelius",
+      "Nero",
+      "Julius Caesar",
+      "Augustus"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Marcus Aurelius, Roman emperor from 161 to 180 CE, wrote \"Meditations\", private notes to himself, often in army camps. They follow Stoicism: focus on what you can control, accept what you cannot, and act with reason, duty and kindness. The book is still widely read."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-012",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which thinkers are linked to the 'social contract', the idea that people agree to rules and government for mutual benefit?",
+    "choices": [
+      "Homer, Virgil and Dante",
+      "Hobbes, Locke and Rousseau",
+      "Bach, Mozart and Beethoven",
+      "Newton, Darwin and Einstein"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Social contract theory asks why people accept government. Thomas Hobbes (1651) said people give up freedoms to a strong ruler to escape a \"war of all against all\"; John Locke (1689) said government must protect natural rights or can be replaced; Jean-Jacques Rousseau (1762) spoke of the \"general will\" of the people."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-013",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "In the prisoner's dilemma, why do two players often both lose?",
+    "choices": [
+      "The rules are secret",
+      "Each acts for their own gain instead of cooperating",
+      "They both cooperate",
+      "They cannot count"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "In the prisoner's dilemma, two suspects are questioned separately. Each does better by betraying the other, whatever the other does, yet if both stay silent, both do better than if both betray. It shows why cooperation and trust are hard but valuable, and it is used in economics and biology."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-014",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which principle, central to Jainism and also taught in Hinduism and Buddhism, means not harming any living being?",
+    "choices": [
+      "Moksha",
+      "Ahimsa",
+      "Karma",
+      "Dharma"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Ahimsa means non-harming of any living being in thought, word and deed. It is central to Jainism, whose monks may sweep the ground to avoid stepping on insects, and is taught in Hinduism and Buddhism. Gandhi made it the basis of nonviolent political action."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-015",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which American philosopher described justice as the rules people would choose behind a 'veil of ignorance'?",
+    "choices": [
+      "John Rawls",
+      "Henry David Thoreau",
+      "John Dewey",
+      "William James"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "John Rawls (1921–2002), in \"A Theory of Justice\" (1971), asked us to imagine choosing society's rules behind a \"veil of ignorance\", not knowing whether we would be rich or poor, healthy or sick. He argued we would choose equal basic liberties and help for the least advantaged."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-016",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which ethical theory focuses on building good character traits, like courage and honesty?",
+    "choices": [
+      "Utilitarianism",
+      "Egoism",
+      "Relativism",
+      "Virtue ethics"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Virtue ethics, from Aristotle, asks 'What kind of person should I be?' rather than only 'What should I do?'"
+  },
+  {
+    "id": "en-g6-8-genius-ethics-017",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which ethical view judges actions mainly by their results?",
+    "choices": [
+      "Deontology",
+      "Divine command theory",
+      "Consequentialism",
+      "Virtue ethics"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Consequentialists look at outcomes. Utilitarianism is the best-known form: the right act makes the most happiness."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-018",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which ethical view says some actions are right or wrong in themselves, whatever the results?",
+    "choices": [
+      "Deontology (duty ethics)",
+      "Utilitarianism",
+      "Pragmatism",
+      "Hedonism"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Deontology, linked to Immanuel Kant, says we have duties, like not lying, that hold even if breaking them would give better results."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-019",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which British philosopher wrote 'On Liberty' and developed utilitarianism further?",
+    "choices": [
+      "David Hume",
+      "John Locke",
+      "John Stuart Mill",
+      "Thomas Hobbes"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "John Stuart Mill argued that people should be free to do as they like unless they harm others: the 'harm principle'."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-020",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which view says right and wrong depend on each culture or person?",
+    "choices": [
+      "Moral relativism",
+      "Stoicism",
+      "Moral absolutism",
+      "Utilitarianism"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Relativists say there is no single moral truth for everyone. Critics ask whether that means we cannot condemn things like slavery."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-021",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which ancient Chinese philosopher argued that human nature is basically good?",
+    "choices": [
+      "Xunzi",
+      "Laozi",
+      "Mencius",
+      "Sun Tzu"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Mencius, a follower of Confucius, used the example that anyone seeing a child about to fall into a well would feel alarm and want to help."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-022",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What is the 'veil of ignorance' meant to make people do?",
+    "choices": [
+      "Hide their faces",
+      "Choose fair rules without knowing their own place in society",
+      "Ignore the law",
+      "Forget their names"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "John Rawls said that if you did not know whether you would be rich or poor, you would choose rules fair to everyone."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-023",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which Greek philosopher told the 'Allegory of the Cave' about people who see only shadows?",
+    "choices": [
+      "Socrates",
+      "Epicurus",
+      "Plato",
+      "Aristotle"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "In Plato's story, prisoners mistake shadows for reality. A freed prisoner sees the real world and the Sun, representing knowledge and goodness."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-024",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which Greek philosophy taught that we should accept what we cannot control and focus on our own actions?",
+    "choices": [
+      "Stoicism",
+      "Skepticism",
+      "Cynicism",
+      "Epicureanism"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Stoics like Epictetus and Marcus Aurelius taught calm, self-control and virtue. Many people still read them today."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-025",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What is the 'harm principle'?",
+    "choices": [
+      "People should be free to act unless they harm others",
+      "Never take any risks",
+      "Only doctors may decide",
+      "Punish all mistakes harshly"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "John Stuart Mill's harm principle is used in debates about freedom of speech and personal choices."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-026",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What is 'altruism' contrasted with?",
+    "choices": [
+      "Charity",
+      "Kindness",
+      "Egoism, acting only for yourself",
+      "Generosity"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Altruism means caring for others' good; egoism means acting in your own interest. Philosophers debate whether pure altruism exists."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-027",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which document did the Nuremberg trials after World War II help inspire, about medical experiments?",
+    "choices": [
+      "The Nuremberg Code on research consent",
+      "The Geneva Bible",
+      "The Magna Carta",
+      "The Bill of Rights"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "After Nazi doctors were tried, the Nuremberg Code of 1947 said people must freely consent before taking part in medical experiments."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-028",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What are the Geneva Conventions?",
+    "choices": [
+      "Rules for the Olympics",
+      "Treaties protecting the wounded, prisoners and civilians in war",
+      "Swiss banking laws",
+      "A European trade deal"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Geneva Conventions, updated in 1949, set rules for treating people humanely in war. Almost every country has signed them."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-029",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What is 'ethical egoism'?",
+    "choices": [
+      "The view that people should always help others first",
+      "A religious festival",
+      "A medical rule",
+      "The view that people should act in their own self-interest"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Ethical egoists say acting for yourself is right. Critics reply that it can justify hurting others when it benefits you."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-030",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What does the term 'sophistry' mean?",
+    "choices": [
+      "Clever but misleading arguments",
+      "Very honest speech",
+      "A kind of poetry",
+      "A science experiment"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Sophists were paid teachers of persuasion in ancient Athens. Socrates criticized them for caring more about winning than truth."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-031",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which thinker argued that the 'banality of evil' shows ordinary people can do terrible things by following orders?",
+    "choices": [
+      "Hannah Arendt",
+      "Iris Murdoch",
+      "Simone de Beauvoir",
+      "Ayn Rand"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Hannah Arendt wrote this after watching the trial of Adolf Eichmann in 1961. She warned that failing to think for ourselves can lead to great harm."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-032",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What is a 'slippery slope' argument?",
+    "choices": [
+      "Claiming that one small step will lead to a chain of bad results",
+      "A kind of mathematical proof",
+      "A scientific law",
+      "An argument about ice"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Some slippery slope arguments are reasonable, but many are fallacies because they skip showing why each step must follow."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-033",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What is an 'ad hominem' fallacy?",
+    "choices": [
+      "Attacking the person instead of their argument",
+      "Agreeing too quickly",
+      "Asking a good question",
+      "Using too many facts"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Saying 'You're wrong because you're young' attacks the person, not the reasoning. It does not prove the argument false."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-034",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What is a 'straw man' fallacy?",
+    "choices": [
+      "Using real evidence",
+      "Agreeing with someone",
+      "Twisting someone's argument into a weaker one and attacking that",
+      "Building a scarecrow"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "If someone says 'We should have more parks' and you reply 'So you want to ban all buildings?', you are attacking a straw man."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-035",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which Nobel Peace Prize winner led the fight against apartheid as an Anglican archbishop?",
+    "choices": [
+      "Desmond Tutu",
+      "Kofi Annan",
+      "Nelson Mandela",
+      "Albert Luthuli"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Archbishop Desmond Tutu won the Nobel Peace Prize in 1984. He later chaired South Africa's Truth and Reconciliation Commission."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-036",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What was South Africa's Truth and Reconciliation Commission for?",
+    "choices": [
+      "Choosing a new flag",
+      "Building roads",
+      "Hearing the truth about apartheid crimes to help the country heal",
+      "Running elections"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Victims told their stories, and some wrongdoers received amnesty if they confessed fully. It is a famous example of restorative justice."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-037",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which philosopher said 'I think, therefore I am'?",
+    "choices": [
+      "Immanuel Kant",
+      "John Locke",
+      "Plato",
+      "Rene Descartes"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Descartes doubted everything he could, then realized that the act of doubting proved that he, the thinker, existed."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-038",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which Scottish philosopher argued that facts about what is cannot, alone, prove what ought to be?",
+    "choices": [
+      "John Locke",
+      "David Hume",
+      "Adam Smith",
+      "Thomas Hobbes"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Hume noted that facts alone do not tell us what we ought to do. Moral arguments need some value as well as facts."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-039",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What did Mary Wollstonecraft argue in 1792 in 'A Vindication of the Rights of Woman'?",
+    "choices": [
+      "Education is useless",
+      "Only kings have rights",
+      "Women should not read",
+      "Women deserve the same education and rights as men"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Mary Wollstonecraft argued that women only seemed less capable because they were denied education. She is an early founder of feminism."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-040",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What is 'paternalism' in ethics?",
+    "choices": [
+      "Being a father",
+      "Letting everyone do as they like",
+      "Helping only family",
+      "Limiting a person's freedom for their own good"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Seat-belt laws are sometimes called paternalistic. Ethicists debate when protecting people from themselves is justified."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-041",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What is 'distributive justice' about?",
+    "choices": [
+      "How to punish criminals only",
+      "How to run a race",
+      "How goods, wealth and opportunities should be shared in society",
+      "How to deliver mail"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Thinkers disagree: some say share equally, some by need, some by effort or merit."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-042",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which Indian-born economist and philosopher won the Nobel Prize for work on welfare and 'capabilities'?",
+    "choices": [
+      "Amartya Sen",
+      "Mother Teresa",
+      "Rabindranath Tagore",
+      "Jawaharlal Nehru"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Amartya Sen won the Nobel Prize in Economics in 1998. He argued that development means expanding people's real freedoms and abilities."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-043",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What is the 'precautionary principle'?",
+    "choices": [
+      "Never do science",
+      "Wait until harm happens",
+      "Be careful with possible serious harm, even without full proof",
+      "Always take risks"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The precautionary principle is used in environmental and health decisions, like limiting a new chemical until it is shown to be safe."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-044",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which Roman orator and philosopher wrote 'On Duties', about how to act honorably?",
+    "choices": [
+      "Cicero",
+      "Seneca",
+      "Virgil",
+      "Nero"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Marcus Tullius Cicero wrote 'De Officiis' in 44 BC, arguing that what is truly useful can never conflict with what is honorable."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-045",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What is 'moral luck'?",
+    "choices": [
+      "Finding a lucky coin",
+      "A type of fortune telling",
+      "Being judged for chance outcomes you did not control",
+      "Winning a prize for kindness"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Two careless drivers act the same, but only one hits a child. We blame that driver more, though luck made the difference. Philosophers debate whether that is fair."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-046",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What is the 'problem of free riders'?",
+    "choices": [
+      "Too many volunteers",
+      "A bus with no driver",
+      "People enjoying shared benefits without helping pay for them",
+      "People riding bikes for free"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "If everyone enjoys clean air but few help protect it, the shared good suffers. Rules and cooperation help solve free rider problems."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-047",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Herders keep adding cows to a shared field until it is ruined. What is this problem called?",
+    "choices": [
+      "The prisoner's dilemma",
+      "The veil of ignorance",
+      "The trolley problem",
+      "The tragedy of the commons"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Garrett Hardin described herders each adding cows to a shared field until it is ruined. Overfishing is a modern example."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-048",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which philosopher described the 'state of nature' as 'solitary, poor, nasty, brutish and short'?",
+    "choices": [
+      "John Locke",
+      "Jean-Jacques Rousseau",
+      "Karl Marx",
+      "Thomas Hobbes"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "In 'Leviathan' (1651), Hobbes argued that without government, life would be a war of all against all, so people agree to a strong ruler."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-049",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which philosopher argued that people have natural rights to life, liberty and property?",
+    "choices": [
+      "John Locke",
+      "Plato",
+      "Niccolo Machiavelli",
+      "Thomas Hobbes"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "John Locke's ideas deeply influenced the American Declaration of Independence, which speaks of life, liberty and the pursuit of happiness."
+  },
+  {
+    "id": "en-g6-8-genius-ethics-050",
+    "subject": "ethics",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What is the Hippocratic idea 'primum non nocere' in English?",
+    "choices": [
+      "Doctors know best",
+      "Heal quickly",
+      "First, do no harm",
+      "Always cure everyone"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "This principle reminds doctors that the treatment should not be worse than the illness. It guides medical ethics today."
+  },
+  {
+    "id": "en-g6-8-normal-religions-001",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Islam, what are the five basic duties of a Muslim called?",
+    "choices": [
+      "The Five Books of Moses",
+      "The Five Ks",
+      "The Five Pillars of Islam",
+      "The Five Precepts"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Five Pillars of Islam are the Shahada (declaring faith in one God and in Muhammad as his messenger), Salat (praying five times a day), Zakat (giving to the needy), Sawm (fasting in Ramadan) and Hajj (the pilgrimage to Mecca, once in a lifetime for those who are able)."
+  },
+  {
+    "id": "en-g6-8-normal-religions-002",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "Which of the Five Pillars of Islam is giving to people in need?",
+    "choices": [
+      "Zakat (charity)",
+      "Salat (prayer)",
+      "Sawm (fasting)",
+      "Hajj (pilgrimage)"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Zakat is giving a set share of one's savings, usually 2.5 percent a year, to people in need. It is one of the Five Pillars. Muslims see it as purifying wealth and caring for the community. Voluntary extra giving is called sadaqah."
+  },
+  {
+    "id": "en-g6-8-normal-religions-003",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Islam, what is the cube-shaped building in the center of the Great Mosque of Mecca called?",
+    "choices": [
+      "The Dome of the Rock",
+      "The Mihrab",
+      "The Minaret",
+      "The Kaaba"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Kaaba is a cube-shaped building about 13 meters high, covered with a black cloth embroidered in gold, at the center of the Great Mosque (Masjid al-Haram) in Mecca. Muslims everywhere face toward it in prayer, and pilgrims walk around it seven times during the Hajj. Muslims believe Abraham and Ishmael built it."
+  },
+  {
+    "id": "en-g6-8-normal-religions-004",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Islam, what is the tall tower of a mosque, from which the call to prayer is given, called?",
+    "choices": [
+      "A dome",
+      "A steeple",
+      "A minaret",
+      "A pagoda"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A minaret is a tall, slender tower of a mosque. Traditionally a caller called the muezzin climbed it to chant the adhan, the call to prayer, five times a day; today loudspeakers are often used. Minarets come in many styles, from round to square."
+  },
+  {
+    "id": "en-g6-8-normal-religions-005",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Buddhism, what are the Buddha's first teachings about suffering and its end called?",
+    "choices": [
+      "The Three Kingdoms",
+      "The Four Noble Truths",
+      "The Ten Commandments",
+      "The Five Pillars"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Four Noble Truths, taught in the Buddha's first sermon at Sarnath, India: life involves suffering (dukkha); suffering comes from craving; suffering can end; and the way to end it is the Noble Eightfold Path."
+  },
+  {
+    "id": "en-g6-8-normal-religions-006",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Buddhism, what is the path of right view, right speech, right action and more called?",
+    "choices": [
+      "The Silk Road",
+      "The Middle Kingdom",
+      "The Noble Eightfold Path",
+      "The Way of the Cross"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Noble Eightfold Path has eight parts: right view, right intention, right speech, right action, right livelihood, right effort, right mindfulness and right concentration. It is often shown as a wheel with eight spokes, the Dharma wheel."
+  },
+  {
+    "id": "en-g6-8-normal-religions-007",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Buddhism, what was the Buddha's name before his enlightenment?",
+    "choices": [
+      "Mahavira",
+      "Laozi",
+      "Siddhartha Gautama",
+      "Guru Nanak"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "According to Buddhist tradition, Siddhartha Gautama was born a prince in Lumbini about 2,500 years ago. After seeing old age, sickness and death, he left his palace to seek an end to suffering. At about 35 he reached enlightenment and became the Buddha."
+  },
+  {
+    "id": "en-g6-8-normal-religions-008",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Hinduism, what is the idea that your actions bring results later, in this life or the next?",
+    "choices": [
+      "Mantra",
+      "Avatar",
+      "Karma",
+      "Nirvana"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "In Hinduism, karma (\"action\") is the idea that good and bad actions bring results, in this life or in future lives. The idea is also important in Buddhism, Jainism and Sikhism. It encourages people to act well."
+  },
+  {
+    "id": "en-g6-8-normal-religions-009",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Hinduism, what is the belief that the soul is born again in a new body called?",
+    "choices": [
+      "Meditation",
+      "Revelation",
+      "Resurrection",
+      "Reincarnation"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Many Hindus believe the soul (atman) is reborn in a new body after death, in a cycle called samsara. The kind of rebirth depends on karma. The ultimate goal is moksha, liberation from the cycle."
+  },
+  {
+    "id": "en-g6-8-normal-religions-010",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Hinduism, which three gods, Brahma, Vishnu and Shiva, are called the creator, the preserver and the destroyer?",
+    "choices": [
+      "The Trinity",
+      "The Triad of Zeus",
+      "The Three Jewels",
+      "The Trimurti"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Trimurti (\"three forms\") shows three aspects of the divine: Brahma the creator, Vishnu the preserver and Shiva the destroyer, who clears the way for renewal. Many Hindus worship Vishnu (often as Krishna or Rama), Shiva or the goddess Devi as the supreme God."
+  },
+  {
+    "id": "en-g6-8-normal-religions-011",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Hinduism, what is the sacred sound and symbol, often chanted at the start of prayers?",
+    "choices": [
+      "Shalom",
+      "Om",
+      "Alleluia",
+      "Amen"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Om (or Aum) is a sacred sound and symbol in Hinduism, also used in Buddhism, Jainism and Sikhism. It is chanted at the beginning and end of prayers and meditation and is said to represent the sound of the universe."
+  },
+  {
+    "id": "en-g6-8-normal-religions-012",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Hinduism, which famous holy text is a conversation between Prince Arjuna and the god Krishna?",
+    "choices": [
+      "The Tao Te Ching",
+      "The Bhagavad Gita",
+      "The Quran",
+      "The Ramayana"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Bhagavad Gita (\"Song of God\"), part of the epic Mahabharata, is a conversation on a battlefield between Prince Arjuna and the god Krishna, who is acting as his charioteer. Krishna teaches about duty (dharma), devotion and acting without selfish attachment. Gandhi called it his guide."
+  },
+  {
+    "id": "en-g6-8-normal-religions-013",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Sikhism, what are the five articles of faith that many Sikhs wear, such as uncut hair and a steel bracelet, called?",
+    "choices": [
+      "The Five Ks",
+      "The Five Pillars",
+      "The Five Scrolls",
+      "The Five Precepts"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Five Ks are articles of faith worn by initiated Sikhs: kesh (uncut hair, usually covered by a turban), kara (a steel bracelet), kanga (a wooden comb), kachera (cotton undershorts) and kirpan (a small sword, a symbol of standing up for justice). Guru Gobind Singh introduced them in 1699."
+  },
+  {
+    "id": "en-g6-8-normal-religions-014",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Sikhism, what is the free community kitchen at every gurdwara called?",
+    "choices": [
+      "Seder",
+      "Potluck",
+      "Langar",
+      "Iftar"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Langar is the free community kitchen at every gurdwara, open to anyone, whatever their religion or background. Everyone sits together on the floor to eat simple vegetarian food, showing equality. The Golden Temple's langar serves about 100,000 people a day."
+  },
+  {
+    "id": "en-g6-8-normal-religions-015",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Judaism, what is the holiest day of the year, a day of fasting and asking forgiveness?",
+    "choices": [
+      "Hanukkah",
+      "Purim",
+      "Yom Kippur",
+      "Shavuot"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Yom Kippur, the Day of Atonement, is the holiest day of the Jewish year, ten days after Rosh Hashanah. Many Jews fast for about 25 hours and spend the day in prayer at the synagogue, asking forgiveness from God and from people they have wronged."
+  },
+  {
+    "id": "en-g6-8-normal-religions-016",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Judaism, what is the six-pointed star that is a symbol of the Jewish people?",
+    "choices": [
+      "The Star of Bethlehem",
+      "The Star of David",
+      "The Lotus",
+      "The Crescent"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Star of David (Magen David, \"shield of David\") is a six-pointed star made of two triangles. It became a widely used Jewish symbol in the 1800s and appears on the flag of Israel."
+  },
+  {
+    "id": "en-g6-8-normal-religions-017",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Judaism, what are foods that follow Jewish dietary laws called?",
+    "choices": [
+      "Organic",
+      "Kosher",
+      "Halal",
+      "Vegan"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Kosher food follows Jewish dietary laws (kashrut) from the Torah: for example, pork and shellfish are not eaten, animals are slaughtered in a special way, and meat and dairy are not mixed. \"Kosher\" means \"fit\" or \"proper\"."
+  },
+  {
+    "id": "en-g6-8-normal-religions-018",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Islam, what are foods that are allowed under Islamic law called?",
+    "choices": [
+      "Kosher",
+      "Sunnah",
+      "Haram",
+      "Halal"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Halal (\"permitted\") food follows Islamic law: for example, pork and alcohol are forbidden, and meat must come from animals slaughtered in the proper way while God's name is said. Forbidden things are called haram."
+  },
+  {
+    "id": "en-g6-8-normal-religions-019",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Judaism, what is the small case with a scroll, fixed to the doorpost of many Jewish homes, called?",
+    "choices": [
+      "A dreidel",
+      "A mezuzah",
+      "A kippah",
+      "A menorah"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A mezuzah is a small case fixed to the doorposts of many Jewish homes. It holds a parchment scroll with verses from the Torah, including the Shema prayer, following the commandment to write God's words \"on the doorposts of your house\". Many people touch it when passing through."
+  },
+  {
+    "id": "en-g6-8-normal-religions-020",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Christianity, how many Gospels, the books about Jesus's life, are in the New Testament?",
+    "choices": [
+      "Four",
+      "Two",
+      "Seven",
+      "Twelve"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The New Testament has four Gospels, Matthew, Mark, Luke and John, telling of Jesus's life, teachings, death and resurrection. \"Gospel\" means \"good news\". Mark is usually thought to be the earliest, written around 70 CE."
+  },
+  {
+    "id": "en-g6-8-normal-religions-021",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Christianity, what is the ceremony with water that welcomes a person into the Church?",
+    "choices": [
+      "Communion",
+      "Confirmation",
+      "Baptism",
+      "Ordination"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Baptism welcomes a person into the Christian Church, using water as a sign of cleansing and new life. Some churches baptize babies by sprinkling or pouring water; others baptize believers by full immersion. The Gospels tell that John the Baptist baptized Jesus in the Jordan River."
+  },
+  {
+    "id": "en-g6-8-normal-religions-022",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Christianity, what is the main symbol of the faith, recalling the death of Jesus?",
+    "choices": [
+      "The crescent",
+      "The lotus",
+      "The cross",
+      "The wheel"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The cross is the main symbol of Christianity, recalling Jesus's death by crucifixion and, for Christians, his victory over death. A cross with the figure of Jesus is called a crucifix. Early Christians also used the fish symbol."
+  },
+  {
+    "id": "en-g6-8-normal-religions-023",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Christianity, what is the first part of the Bible, shared in large part with the Hebrew Bible, called?",
+    "choices": [
+      "The Gospels",
+      "The Epistles",
+      "The Old Testament",
+      "The New Testament"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Old Testament is the first part of the Christian Bible and shares much with the Hebrew Bible (the Tanakh) of Judaism, including Genesis, Exodus, the Psalms and the Prophets. Protestant Bibles have 39 Old Testament books; Catholic and Orthodox Bibles have a few more."
+  },
+  {
+    "id": "en-g6-8-normal-religions-024",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Shinto, the traditional religion of Japan, what is the gate often found at the entrance of a shrine?",
+    "choices": [
+      "A torii",
+      "A pagoda",
+      "A minaret",
+      "An arch of triumph"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A torii is a gate, often painted bright orange-red, marking the entrance to a Shinto shrine and the passage from the everyday world into a sacred space. The Fushimi Inari shrine in Kyoto has thousands of torii forming tunnels up a mountain."
+  },
+  {
+    "id": "en-g6-8-normal-religions-025",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Taoism, which symbol shows two opposite but connected forces, one dark and one light?",
+    "choices": [
+      "The yin and yang",
+      "The Star of David",
+      "The Khanda",
+      "The Om"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Yin and yang show how opposite forces are connected and balance each other: dark and light, cold and hot, rest and activity. Each half holds a small dot of the other, meaning each contains a seed of its opposite. The symbol is central to Taoism and Chinese philosophy."
+  },
+  {
+    "id": "en-g6-8-normal-religions-026",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Taoism, who is traditionally honored as the author of the 'Tao Te Ching'?",
+    "choices": [
+      "Confucius",
+      "Laozi",
+      "Mencius",
+      "The Buddha"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Laozi (\"Old Master\") is traditionally honored as the author of the \"Tao Te Ching\", written in China perhaps around the 400s BCE. Its 81 short chapters teach living in harmony with the Tao, \"the Way\", with simplicity and humility. Historians are unsure whether Laozi was a single real person."
+  },
+  {
+    "id": "en-g6-8-normal-religions-027",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In which country was the Buddha born, in the town of Lumbini?",
+    "choices": [
+      "China",
+      "Japan",
+      "Nepal",
+      "Thailand"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Buddhists believe the Buddha was born in Lumbini, in today's southern Nepal, around the 500s or 400s BCE. In 249 BCE the emperor Ashoka placed a stone pillar there with an inscription marking the birthplace. It is a major pilgrimage site and a UNESCO World Heritage Site."
+  },
+  {
+    "id": "en-g6-8-normal-religions-028",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Buddhism, what is the name for the state of peace and freedom from suffering?",
+    "choices": [
+      "Nirvana",
+      "Dharma",
+      "Karma",
+      "Samsara"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Nirvana (\"blowing out\", like a flame) is the state of peace reached when craving and suffering end, freeing a person from the cycle of rebirth. Buddhists believe the Buddha reached it at his enlightenment."
+  },
+  {
+    "id": "en-g6-8-normal-religions-029",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Hinduism, what is a temple called?",
+    "choices": [
+      "A stupa",
+      "A mandir",
+      "A synagogue",
+      "A gurdwara"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A Hindu temple is called a mandir. It is considered a home for the deity, whose image (murti) is kept in the inner shrine. Worshippers make offerings of flowers, food and light in a ritual called puja. The largest Hindu temple complex, Angkor Wat, is in Cambodia; it later became Buddhist."
+  },
+  {
+    "id": "en-g6-8-normal-religions-030",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Islam, which day of the week has special midday prayers at the mosque for the community?",
+    "choices": [
+      "Sunday",
+      "Monday",
+      "Friday",
+      "Saturday"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "On Fridays Muslims gather at the mosque around midday for Jumu'ah, the congregational prayer, which includes a sermon (khutbah). It replaces the usual midday prayer. Many Muslim-majority countries have their weekend on Friday."
+  },
+  {
+    "id": "en-g6-8-normal-religions-031",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "Sikhs treat their holy book as a living Guru. What is it called?",
+    "choices": [
+      "The Tripitaka",
+      "The Avesta",
+      "The Vedas",
+      "The Guru Granth Sahib"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Guru Granth Sahib contains hymns by Sikh Gurus and also by Hindu and Muslim saints. In gurdwaras it rests on a raised platform under a canopy."
+  },
+  {
+    "id": "en-g6-8-normal-religions-032",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "Which religion has the most followers in the world today?",
+    "choices": [
+      "Buddhism",
+      "Judaism",
+      "Christianity",
+      "Hinduism"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "About 2.4 billion people, almost a third of humanity, are Christians. Islam is second with about 2 billion."
+  },
+  {
+    "id": "en-g6-8-normal-religions-033",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "Which religion is the second largest in the world?",
+    "choices": [
+      "Sikhism",
+      "Hinduism",
+      "Islam",
+      "Shinto"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "About 2 billion people are Muslims. Islam is growing fast because Muslim populations are young."
+  },
+  {
+    "id": "en-g6-8-normal-religions-034",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "Which country has the most Muslims?",
+    "choices": [
+      "Indonesia",
+      "Saudi Arabia",
+      "Turkey",
+      "Egypt"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Indonesia has more than 230 million Muslims, more than any other country. Most Muslims do not live in the Middle East."
+  },
+  {
+    "id": "en-g6-8-normal-religions-035",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In which country do most of the world's Hindus live?",
+    "choices": [
+      "Nepal",
+      "Sri Lanka",
+      "Indonesia",
+      "India"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "About 94 percent of the world's Hindus live in India. Nepal is also mostly Hindu, and the Indonesian island of Bali has many Hindus."
+  },
+  {
+    "id": "en-g6-8-normal-religions-036",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What does 'polytheism' mean?",
+    "choices": [
+      "Belief in no god",
+      "Belief in many gods",
+      "Belief in one God",
+      "Belief in ghosts only"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Ancient Greek, Roman, Egyptian and Norse religions were polytheistic. 'Poly' means many."
+  },
+  {
+    "id": "en-g6-8-normal-religions-037",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "Which ancient people worshipped Ra, the sun god?",
+    "choices": [
+      "The Vikings",
+      "The Aztecs",
+      "The ancient Egyptians",
+      "The Romans"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Ra was one of the most important Egyptian gods, often shown with a falcon's head and a sun disk. He was said to sail across the sky each day."
+  },
+  {
+    "id": "en-g6-8-normal-religions-038",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Norse myths, who is the god of thunder, with a mighty hammer?",
+    "choices": [
+      "Odin",
+      "Thor",
+      "Zeus",
+      "Loki"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Thor's hammer is called Mjolnir. Thursday is named after him: 'Thor's day'."
+  },
+  {
+    "id": "en-g6-8-normal-religions-039",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What is a Sabbath?",
+    "choices": [
+      "A yearly festival",
+      "A weekly day of rest and worship",
+      "A kind of prayer mat",
+      "A holy river"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Jews keep the Sabbath, Shabbat, from Friday evening to Saturday evening. Many Christians keep Sunday as a day of rest and worship."
+  },
+  {
+    "id": "en-g6-8-normal-religions-040",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What does 'secular' mean?",
+    "choices": [
+      "Not connected with religion",
+      "Secret",
+      "Very religious",
+      "Very old"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A secular state does not favor any religion. Secular holidays, like New Year's Day, are not religious."
+  },
+  {
+    "id": "en-g6-8-normal-religions-041",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What is freedom of religion?",
+    "choices": [
+      "The right to follow any religion, or none",
+      "A religious holiday",
+      "A tax on churches",
+      "A rule that everyone must share one religion"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Freedom of religion is a basic human right in the Universal Declaration of Human Rights and in many constitutions."
+  },
+  {
+    "id": "en-g6-8-normal-religions-042",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "Which amendment to the US Constitution protects freedom of religion?",
+    "choices": [
+      "The Nineteenth Amendment",
+      "The Fifth Amendment",
+      "The Tenth Amendment",
+      "The First Amendment"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The First Amendment, adopted in 1791, also protects freedom of speech, the press and peaceful assembly."
+  },
+  {
+    "id": "en-g6-8-normal-religions-043",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What is an atheist?",
+    "choices": [
+      "A person who believes in many gods",
+      "A person who studies stars",
+      "A religious leader",
+      "A person who does not believe in any god"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Atheists do not believe in God or gods. Many atheists still follow strong ethical values."
+  },
+  {
+    "id": "en-g6-8-normal-religions-044",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "Which two religions share the Hebrew Bible, called the Old Testament by Christians?",
+    "choices": [
+      "Islam and Shinto",
+      "Hinduism and Buddhism",
+      "Sikhism and Taoism",
+      "Judaism and Christianity"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Jews call their Bible the Tanakh. Christians include these books as the Old Testament and add the New Testament."
+  },
+  {
+    "id": "en-g6-8-normal-religions-045",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Confucianism, what is 'filial piety'?",
+    "choices": [
+      "A kind of prayer",
+      "A temple festival",
+      "Respect and care for your parents and ancestors",
+      "A rule about food"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Filial piety is a central value in Chinese tradition. Children honor their parents in life and remember ancestors after death."
+  },
+  {
+    "id": "en-g6-8-normal-religions-046",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "Which religion do most people in Thailand follow?",
+    "choices": [
+      "Christianity",
+      "Buddhism",
+      "Hinduism",
+      "Islam"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "More than 90 percent of Thais are Buddhists, mostly Theravada. Many young men spend some time as monks."
+  },
+  {
+    "id": "en-g6-8-normal-religions-047",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "Which religion do most people in Israel follow?",
+    "choices": [
+      "Judaism",
+      "Islam",
+      "Christianity",
+      "Buddhism"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "About three quarters of Israel's people are Jewish. Muslims, Christians and Druze also live there."
+  },
+  {
+    "id": "en-g6-8-normal-religions-048",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "In Islam, what is the name of the book of guidance believed to be God's words revealed to Muhammad?",
+    "choices": [
+      "The Bible",
+      "The Torah",
+      "The Quran",
+      "The Vedas"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Quran has 114 chapters, called surahs. Muslims believe it was revealed over 23 years, beginning in the year 610."
+  },
+  {
+    "id": "en-g6-8-normal-religions-049",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What is a 'pilgrim'?",
+    "choices": [
+      "A temple guard",
+      "A kind of priest",
+      "A religious song",
+      "A person who travels to a holy place for religious reasons"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Pilgrims travel to places like Mecca, Jerusalem, Varanasi, Lourdes and Bodh Gaya. The journey is called a pilgrimage."
+  },
+  {
+    "id": "en-g6-8-normal-religions-050",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "normal",
+    "language": "en",
+    "text": "What is a 'shrine'?",
+    "choices": [
+      "A holy place linked to a god, saint or sacred object",
+      "A school",
+      "A kind of hat",
+      "A shopping center"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Shrines can be large buildings or small altars at home. Many Japanese homes have a small Shinto or Buddhist shrine."
+  },
+  {
+    "id": "en-g6-8-hard-religions-001",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Islam, the move of Muhammad and his followers from Mecca to Medina in 622 CE, which begins the Islamic calendar, is called what?",
+    "choices": [
+      "The Diaspora",
+      "The Exodus",
+      "The Hijra",
+      "The Hajj"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Hijra (\"migration\") was the journey of Muhammad and his followers from Mecca to Medina (then called Yathrib) in 622 CE, after opposition in Mecca. In Medina they formed the first Muslim community. The Islamic calendar counts years from it, marked AH (\"after Hijra\")."
+  },
+  {
+    "id": "en-g6-8-hard-religions-002",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Sikhism, which temple in Amritsar is covered in gold and is the most important gurdwara?",
+    "choices": [
+      "The Meenakshi Temple",
+      "The Harmandir Sahib (Golden Temple)",
+      "The Temple of the Tooth",
+      "The Lotus Temple"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Harmandir Sahib (Golden Temple) in Amritsar, India, was built by Guru Arjan in the late 1500s, and its upper floors were later covered in gold. It has four doors, open to people of all faiths from every direction. It stands in a sacred pool, and its langar feeds enormous numbers of visitors daily."
+  },
+  {
+    "id": "en-g6-8-hard-religions-003",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Buddhism, in which town in India did the Buddha reach enlightenment?",
+    "choices": [
+      "Varanasi",
+      "Kathmandu",
+      "Lumbini",
+      "Bodh Gaya"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Buddhists believe the Buddha reached enlightenment under the Bodhi tree at Bodh Gaya, in the Indian state of Bihar. The Mahabodhi Temple stands there, and a descendant of the original tree still grows beside it. It is the holiest place in Buddhism."
+  },
+  {
+    "id": "en-g6-8-hard-religions-004",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Hinduism, which city on the Ganges is one of the holiest places to visit?",
+    "choices": [
+      "Goa",
+      "Varanasi",
+      "Bangalore",
+      "Mumbai"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Varanasi (also called Benares or Kashi), on the Ganges, is one of the oldest continuously inhabited cities in the world and one of Hinduism's holiest. Pilgrims bathe at its ghats (stone steps), and many Hindus hope to be cremated there."
+  },
+  {
+    "id": "en-g6-8-hard-religions-005",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Judaism, which harvest festival is celebrated by building and eating in a temporary hut called a sukkah?",
+    "choices": [
+      "Passover",
+      "Purim",
+      "Sukkot",
+      "Shavuot"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Sukkot is a week-long harvest festival in autumn. Jewish families build a sukkah, a temporary hut with a roof of branches through which the stars can be seen, and eat meals in it, remembering the Israelites living in shelters in the desert after leaving Egypt."
+  },
+  {
+    "id": "en-g6-8-hard-religions-006",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Judaism, which joyful holiday remembers Queen Esther saving the Jewish people in Persia?",
+    "choices": [
+      "Rosh Hashanah",
+      "Hanukkah",
+      "Purim",
+      "Sukkot"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Purim celebrates the story in the Book of Esther: Queen Esther and her cousin Mordecai saved the Jews of Persia from a plot by the royal adviser Haman. People read the story aloud, making noise at Haman's name, wear costumes, share food gifts and give to the poor."
+  },
+  {
+    "id": "en-g6-8-hard-religions-007",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Christianity, which holiday, 50 days after Easter, celebrates the Holy Spirit coming to the Apostles?",
+    "choices": [
+      "Pentecost",
+      "Epiphany",
+      "Ash Wednesday",
+      "Advent"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Pentecost (from Greek \"fiftieth\") falls on the seventh Sunday after Easter. The Book of Acts says the Holy Spirit came to the Apostles as tongues of fire, and they spoke in many languages. It is often called the birthday of the Church."
+  },
+  {
+    "id": "en-g6-8-hard-religions-008",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Christianity, which movement did Martin Luther start in 1517 by writing his Ninety-five Theses?",
+    "choices": [
+      "The Renaissance",
+      "The Crusades",
+      "The Great Schism",
+      "The Protestant Reformation"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "In 1517 Martin Luther, a German monk and professor, wrote his Ninety-five Theses against the sale of indulgences (payments promised to reduce punishment for sins). This began the Protestant Reformation, which created Lutheran, Reformed, Anglican and other churches."
+  },
+  {
+    "id": "en-g6-8-hard-religions-009",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Christianity, the split in 1054 between the Western and Eastern Churches led to which two branches?",
+    "choices": [
+      "Baptist and Methodist",
+      "Protestant and Catholic",
+      "Anglican and Lutheran",
+      "Roman Catholic and Eastern Orthodox"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "In 1054 the Great Schism divided Christianity into the Roman Catholic Church in the West, led by the Pope in Rome, and the Eastern Orthodox Church, centered in Constantinople. They disagreed about the Pope's authority and parts of the creed. In 1965 the two churches lifted their mutual excommunications."
+  },
+  {
+    "id": "en-g6-8-hard-religions-010",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Tibetan Buddhism, what is the title of the spiritual leader?",
+    "choices": [
+      "The Dalai Lama",
+      "The Grand Mufti",
+      "The Chief Rabbi",
+      "The Pope"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Dalai Lama is the spiritual leader of Tibetan Buddhism, believed to be a reincarnation of earlier Dalai Lamas. The 14th Dalai Lama, Tenzin Gyatso, born in 1935, has lived in exile in India since 1959 and won the Nobel Peace Prize in 1989."
+  },
+  {
+    "id": "en-g6-8-hard-religions-011",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Sikhism, which Guru founded the Khalsa, the community of initiated Sikhs, in 1699?",
+    "choices": [
+      "Guru Tegh Bahadur",
+      "Guru Arjan",
+      "Guru Nanak",
+      "Guru Gobind Singh"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Guru Gobind Singh, the tenth and last human Sikh Guru, founded the Khalsa at the festival of Vaisakhi in 1699, initiating the first five members, the Panj Pyare (\"Five Beloved Ones\"). Before he died in 1708, he declared the holy book, the Guru Granth Sahib, to be the eternal Guru."
+  },
+  {
+    "id": "en-g6-8-hard-religions-012",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Zoroastrianism, one of the oldest religions, who is honored as its prophet and founder?",
+    "choices": [
+      "Cyrus",
+      "Mithras",
+      "Mani",
+      "Zarathustra (Zoroaster)"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Zoroastrianism was founded by the prophet Zarathustra (Zoroaster in Greek) in ancient Iran, perhaps between 1500 and 500 BCE. It teaches worship of one wise God, Ahura Mazda, and the choice between good and evil through \"good thoughts, good words, good deeds\". Its followers today include the Parsis of India."
+  },
+  {
+    "id": "en-g6-8-hard-religions-013",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Buddhism, which festival celebrates the Buddha's birth, enlightenment and passing, often at the full moon in May?",
+    "choices": [
+      "Obon",
+      "Holi",
+      "Diwali",
+      "Vesak"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Vesak (or Buddha Day) celebrates the Buddha's birth, enlightenment and passing into final nirvana, traditionally all on the full moon of the month of Vesakha (April or May). Buddhists visit temples, light lanterns, give to the poor and sometimes free caged birds."
+  },
+  {
+    "id": "en-g6-8-hard-religions-014",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Islam, what is the collection of sayings and actions of the Prophet Muhammad called?",
+    "choices": [
+      "The Sutras",
+      "The Hadith",
+      "The Talmud",
+      "The Psalms"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Hadith are reports of the sayings and actions of the Prophet Muhammad, collected and checked by scholars in the 800s. Together they form the Sunnah, which Muslims follow alongside the Quran. Collections by al-Bukhari and Muslim are the most respected among Sunni Muslims."
+  },
+  {
+    "id": "en-g6-8-hard-religions-015",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Judaism, what is the important collection of teachings and discussions on Jewish law, in the Mishnah and the Gemara, called?",
+    "choices": [
+      "The Torah scroll",
+      "The Talmud",
+      "The Apocrypha",
+      "The Quran"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Talmud is the central text of Jewish law and teaching. It combines the Mishnah (oral law written down around 200 CE) and the Gemara (later discussions by rabbis). The Babylonian Talmud has over 5,000 pages and is still studied daily, often in pairs."
+  },
+  {
+    "id": "en-g6-8-hard-religions-016",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is an agnostic?",
+    "choices": [
+      "A person who prays five times a day",
+      "A priest",
+      "A person who believes in many gods",
+      "A person who says we cannot know whether God exists"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "'Agnostic' comes from Greek for 'not knowing'. The word was made popular by the scientist Thomas Huxley in 1869."
+  },
+  {
+    "id": "en-g6-8-hard-religions-017",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Hinduism, which god has four arms and rides the eagle Garuda?",
+    "choices": [
+      "Shiva",
+      "Brahma",
+      "Vishnu",
+      "Ganesha"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Vishnu, the preserver, holds a conch shell, a discus, a mace and a lotus. He comes to Earth as avatars like Rama and Krishna."
+  },
+  {
+    "id": "en-g6-8-hard-religions-018",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which apostle spread Christianity on long journeys around the Mediterranean and wrote many New Testament letters?",
+    "choices": [
+      "Paul",
+      "Peter",
+      "Matthew",
+      "John"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Paul traveled to places like Greece, Turkey and Rome in the 40s and 50s CE. His letters, called epistles, are among the oldest Christian writings."
+  },
+  {
+    "id": "en-g6-8-hard-religions-019",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What does the word 'Messiah' mean?",
+    "choices": [
+      "The anointed one",
+      "The prophet of peace",
+      "The teacher",
+      "The king of kings"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "In Judaism the Messiah is a future leader from King David's family. Christians believe Jesus is the Messiah; 'Christ' is the Greek word for it."
+  },
+  {
+    "id": "en-g6-8-hard-religions-020",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Islam, what is the Shahada?",
+    "choices": [
+      "The declaration of faith in one God and in Muhammad as his messenger",
+      "The fast in Ramadan",
+      "Giving to the poor",
+      "The pilgrimage to Mecca"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Saying the Shahada sincerely is how a person becomes Muslim. It is the first of the Five Pillars."
+  },
+  {
+    "id": "en-g6-8-hard-religions-021",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Islam, what is the daily prayer called?",
+    "choices": [
+      "Salah",
+      "Zakat",
+      "Sawm",
+      "Hajj"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Salah is prayed five times a day facing Mecca. It includes standing, bowing, prostrating and reciting verses of the Quran."
+  },
+  {
+    "id": "en-g6-8-hard-religions-022",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Islam, what is fasting during Ramadan called?",
+    "choices": [
+      "Salah",
+      "Shahada",
+      "Zakat",
+      "Sawm"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "During sawm, healthy adult Muslims do not eat or drink from dawn to sunset. Children, the sick, travelers and pregnant women may be excused."
+  },
+  {
+    "id": "en-g6-8-hard-religions-023",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Who was the first caliph, the leader of the Muslim community after the Prophet Muhammad?",
+    "choices": [
+      "Uthman",
+      "Ali",
+      "Abu Bakr",
+      "Umar"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Abu Bakr was the Prophet's close friend and father-in-law. He led the community from 632 to 634."
+  },
+  {
+    "id": "en-g6-8-hard-religions-024",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which Muslim poet of the 1200s wrote mystical poems of love for God, still bestsellers today?",
+    "choices": [
+      "Rumi",
+      "Omar Khayyam",
+      "Ibn Battuta",
+      "Saladin"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Jalal al-Din Rumi lived in Konya, in today's Turkey. His followers founded the Mevlevi order, known for the whirling dance."
+  },
+  {
+    "id": "en-g6-8-hard-religions-025",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is Sufism?",
+    "choices": [
+      "A mystical tradition in Islam focused on closeness to God",
+      "A branch of Buddhism",
+      "A Hindu festival",
+      "A Christian prayer"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Sufis seek a personal experience of God's love through prayer, music, poetry and remembrance (dhikr)."
+  },
+  {
+    "id": "en-g6-8-hard-religions-026",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Judaism, what does the holiday Simchat Torah celebrate?",
+    "choices": [
+      "The New Year for trees",
+      "Finishing the yearly Torah reading and starting it again",
+      "The birth of Moses",
+      "The harvest of wheat"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "On Simchat Torah, people dance and sing with the Torah scrolls. The last verses of Deuteronomy are read, then the first of Genesis."
+  },
+  {
+    "id": "en-g6-8-hard-religions-027",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What does the term 'Jewish diaspora' mean?",
+    "choices": [
+      "A Jewish holiday",
+      "A kind of bread",
+      "Jewish communities living outside the land of Israel",
+      "A holy book"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "'Diaspora' means scattering. Jewish communities have lived around the world for more than 2,500 years."
+  },
+  {
+    "id": "en-g6-8-hard-religions-028",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Hinduism, what is freedom from the cycle of rebirth called?",
+    "choices": [
+      "Samsara",
+      "Dharma",
+      "Karma",
+      "Moksha"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Hindus believe the soul is reborn many times. Moksha is release from this cycle and union with the divine."
+  },
+  {
+    "id": "en-g6-8-hard-religions-029",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Hinduism, which warrior goddess rides a lion or tiger and defeats the buffalo demon?",
+    "choices": [
+      "Durga",
+      "Saraswati",
+      "Lakshmi",
+      "Parvati"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Durga has many arms, each holding a weapon given by the gods. Her victory over Mahishasura is celebrated at Durga Puja and Navaratri."
+  },
+  {
+    "id": "en-g6-8-hard-religions-030",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What was yoga originally in ancient India?",
+    "choices": [
+      "A kind of sport with a ball",
+      "A way of cooking",
+      "A spiritual discipline to unite body, mind and spirit",
+      "A dance from Brazil"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Yoga's roots go back more than 2,000 years. Patanjali's Yoga Sutras describe eight limbs, including breathing and meditation, not only poses."
+  },
+  {
+    "id": "en-g6-8-hard-religions-031",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which Indian emperor sent Buddhist missionaries to Sri Lanka and beyond in the 200s BCE?",
+    "choices": [
+      "Akbar",
+      "Ashoka",
+      "Chandragupta",
+      "Harsha"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "After a bloody war, Ashoka turned to Buddhism and promoted peace. His son Mahinda is said to have brought Buddhism to Sri Lanka."
+  },
+  {
+    "id": "en-g6-8-hard-religions-032",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "How did Buddhism first reach China?",
+    "choices": [
+      "From Japan",
+      "By Viking ships",
+      "Along the Silk Road trade routes",
+      "By airplane"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Traders and monks brought Buddhism to China about 2,000 years ago. Chinese pilgrims like Xuanzang later traveled to India to collect texts."
+  },
+  {
+    "id": "en-g6-8-hard-religions-033",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is the Potala Palace?",
+    "choices": [
+      "A Hindu temple in India",
+      "A mosque in Turkey",
+      "The former home of the Dalai Lama in Lhasa, Tibet",
+      "A church in Russia"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Potala Palace has more than 1,000 rooms and stands on a hill about 3,700 meters high. It is now a museum."
+  },
+  {
+    "id": "en-g6-8-hard-religions-034",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Sikhism, what is 'seva'?",
+    "choices": [
+      "A holy book",
+      "A festival",
+      "Selfless service to others",
+      "A kind of turban"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Sikhs do seva by cooking and serving langar, cleaning the gurdwara and helping people in need, without expecting reward."
+  },
+  {
+    "id": "en-g6-8-hard-religions-035",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which church is led by the Archbishop of Canterbury?",
+    "choices": [
+      "The Catholic Church",
+      "The Church of England (Anglican Church)",
+      "The Lutheran Church",
+      "The Orthodox Church"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Archbishop of Canterbury is the spiritual leader of the Anglican Communion, with tens of millions of members around the world."
+  },
+  {
+    "id": "en-g6-8-hard-religions-036",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which English king broke away from the Pope and founded the Church of England in the 1530s?",
+    "choices": [
+      "James I",
+      "Richard III",
+      "Alfred the Great",
+      "Henry VIII"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Henry VIII wanted to end his marriage and the Pope refused. In 1534 he made himself head of the Church in England."
+  },
+  {
+    "id": "en-g6-8-hard-religions-037",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What were the Crusades?",
+    "choices": [
+      "Medieval wars between Christians and Muslims, mostly over the Holy Land",
+      "Peaceful pilgrimages",
+      "Viking raids",
+      "Wars between China and Japan"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Crusades lasted from 1096 to about 1291. They caused great suffering, and their memory still affects relations today."
+  },
+  {
+    "id": "en-g6-8-hard-religions-038",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In which city was the House of Wisdom, a great center of learning in the Islamic Golden Age?",
+    "choices": [
+      "Cairo",
+      "Baghdad",
+      "Mecca",
+      "Damascus"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "In the 800s, scholars in Baghdad translated Greek, Persian and Indian books into Arabic and made advances in math, medicine and astronomy."
+  },
+  {
+    "id": "en-g6-8-hard-religions-039",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Christianity, what is an Advent wreath?",
+    "choices": [
+      "A cake for Lent",
+      "A cross made of palms",
+      "A crown worn at Easter",
+      "A ring of greenery with four candles, one lit each Sunday before Christmas"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "One more candle is lit each of the four Sundays of Advent. Some wreaths have a fifth candle in the middle for Christmas."
+  },
+  {
+    "id": "en-g6-8-hard-religions-040",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which city is the holiest for Sikhs?",
+    "choices": [
+      "Mumbai",
+      "Delhi",
+      "Varanasi",
+      "Amritsar"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Amritsar, in Punjab, is home to the Golden Temple. Its name means 'pool of nectar', for the sacred pool around the temple."
+  },
+  {
+    "id": "en-g6-8-hard-religions-041",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is the Islamic view of Jesus?",
+    "choices": [
+      "He never existed",
+      "He is a great prophet, born of the virgin Mary",
+      "He was a king of Egypt",
+      "He founded Buddhism"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Muslims honor Jesus (Isa) as a prophet and messenger who performed miracles, but not as the Son of God."
+  },
+  {
+    "id": "en-g6-8-hard-religions-042",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Judaism, what is a bar mitzvah boy often asked to do in the synagogue?",
+    "choices": [
+      "Build a sukkah",
+      "Read or chant from the Torah",
+      "Blow the shofar all day",
+      "Light the Hanukkah candles"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Reading from the Torah in front of the congregation shows that the young person is now responsible for keeping the commandments."
+  },
+  {
+    "id": "en-g6-8-hard-religions-043",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is the name of the Christian church on the site believed to be Jesus's birthplace?",
+    "choices": [
+      "The Church of the Holy Sepulchre",
+      "Notre-Dame",
+      "The Church of the Nativity in Bethlehem",
+      "Saint Peter's Basilica"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Church of the Nativity, first built around 339 CE, is one of the oldest working churches in the world. Visitors enter through a very low door."
+  },
+  {
+    "id": "en-g6-8-hard-religions-044",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is the name of the Christian church in Jerusalem built where Jesus is believed to have been crucified and buried?",
+    "choices": [
+      "The Church of the Holy Sepulchre",
+      "Hagia Sophia",
+      "The Church of the Nativity",
+      "The Dome of the Rock"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Several Christian groups share the church. Since the 1100s, two Muslim families have kept its keys, a sign of trust."
+  },
+  {
+    "id": "en-g6-8-hard-religions-045",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which Hindu festival honors the bond of siblings with a protective thread?",
+    "choices": [
+      "Raksha Bandhan",
+      "Pongal",
+      "Diwali",
+      "Holi"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "On Raksha Bandhan, sisters tie a rakhi on their brothers' wrists, and brothers promise to protect them. Cousins and friends celebrate too."
+  },
+  {
+    "id": "en-g6-8-hard-religions-046",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which Tamil harvest festival is named after a sweet rice dish boiled until it overflows?",
+    "choices": [
+      "Onam",
+      "Diwali",
+      "Baisakhi",
+      "Pongal"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Pongal, in mid-January, thanks the Sun for the harvest. Families boil rice with milk and jaggery until it spills over, a sign of plenty."
+  },
+  {
+    "id": "en-g6-8-hard-religions-047",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "In Buddhism, what is a bodhisattva?",
+    "choices": [
+      "A holy book",
+      "Someone who delays nirvana to help others reach it",
+      "A kind of prayer flag",
+      "A Buddhist temple"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Bodhisattvas are especially important in Mahayana Buddhism. Avalokiteshvara, the bodhisattva of compassion, is widely loved."
+  },
+  {
+    "id": "en-g6-8-hard-religions-048",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "What is the Sikh belief about equality?",
+    "choices": [
+      "Men are above women",
+      "Only Sikhs are equal",
+      "Kings are above everyone",
+      "All people are equal, whatever their caste, religion or gender"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Guru Nanak taught that all humans are equal before God. Langar, where everyone eats together on the floor, puts this into practice."
+  },
+  {
+    "id": "en-g6-8-hard-religions-049",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which Christian group is known for missionaries founded by Ignatius of Loyola in 1540?",
+    "choices": [
+      "The Jesuits",
+      "The Amish",
+      "The Quakers",
+      "The Mormons"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Society of Jesus, or Jesuits, became famous for schools and universities around the world. Pope Francis was the first Jesuit pope."
+  },
+  {
+    "id": "en-g6-8-hard-religions-050",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "hard",
+    "language": "en",
+    "text": "Which religion's followers gather at Mount Kailash in Tibet as a sacred place?",
+    "choices": [
+      "Only Christians",
+      "Only Muslims",
+      "Only Sikhs",
+      "Hindus, Buddhists, Jains and Bon followers"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Mount Kailash is sacred to four religions. Pilgrims walk around it, a trek of about 52 kilometers, but no one is allowed to climb it."
+  },
+  {
+    "id": "en-g6-8-genius-religions-001",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which ancient Jewish texts, found in caves near Qumran from 1947, include some of the oldest known copies of the Hebrew Bible?",
+    "choices": [
+      "The Dead Sea Scrolls",
+      "The Book of Kells",
+      "The Nag Hammadi codices",
+      "The Rosetta Stone"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Dead Sea Scrolls were found from 1946–1947 in caves near Qumran, starting when a Bedouin shepherd searching for a stray goat came upon a cave of jars. They include about 900 manuscripts from about 250 BCE to 68 CE, with parts of every book of the Hebrew Bible except Esther. Many are now in the Israel Museum in Jerusalem."
+  },
+  {
+    "id": "en-g6-8-genius-religions-002",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "In Christianity, which council in 325 CE, called by Emperor Constantine, produced an early version of a famous creed?",
+    "choices": [
+      "The Council of Nicaea",
+      "The Council of Trent",
+      "The Second Vatican Council",
+      "The Council of Chalcedon"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "In 325 CE Emperor Constantine called about 300 bishops to Nicaea (today's İznik, Turkey) to settle disagreements, especially about whether Jesus was fully divine. They produced the first version of the Nicene Creed, still recited in many churches, and agreed on a way to set the date of Easter."
+  },
+  {
+    "id": "en-g6-8-genius-religions-003",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What is the ancient Greek translation of the Hebrew Bible called?",
+    "choices": [
+      "The Targum",
+      "The Septuagint",
+      "The Peshitta",
+      "The Vulgate"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Septuagint is the Greek translation of the Hebrew Bible, made in Alexandria, Egypt, starting in the 200s BCE for Greek-speaking Jews. Its name, from the Latin for \"seventy\", comes from a legend that 72 scholars translated it. Early Christians widely used it."
+  },
+  {
+    "id": "en-g6-8-genius-religions-004",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "In Islam, what are the two largest branches?",
+    "choices": [
+      "Sufi and Salafi",
+      "Sunni and Shia",
+      "Theravada and Mahayana",
+      "Orthodox and Reform"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Sunni Muslims, about 85–90 percent of Muslims, and Shia Muslims, about 10–15 percent, first differed over who should lead the community after Muhammad died in 632. Shia Muslims believe leadership belonged to his cousin and son-in-law Ali and his descendants. Iran and Iraq have Shia majorities."
+  },
+  {
+    "id": "en-g6-8-genius-religions-005",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "In Buddhism, what are the two largest branches, one common in Sri Lanka and Thailand, the other in China and Japan?",
+    "choices": [
+      "Theravada and Mahayana",
+      "Zen and Tantra",
+      "Sunni and Shia",
+      "Vaishnava and Shaiva"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Theravada (\"teaching of the elders\") is followed mainly in Sri Lanka, Thailand, Myanmar, Cambodia and Laos. Mahayana (\"great vehicle\") spread to China, Korea, Japan and Vietnam and includes Zen and Pure Land Buddhism. Tibetan (Vajrayana) Buddhism is often counted as a third branch."
+  },
+  {
+    "id": "en-g6-8-genius-religions-006",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "In Hinduism, which philosophical texts, attached to the Vedas, discuss Brahman and the self (atman)?",
+    "choices": [
+      "The Sutras",
+      "The Upanishads",
+      "The Puranas",
+      "The Tantras"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Upanishads are philosophical texts attached to the Vedas, composed roughly from 800 to 200 BCE. They explore the relationship between Brahman, the ultimate reality, and atman, the inner self, famously summed up in the phrase \"Tat tvam asi\", \"That you are\"."
+  },
+  {
+    "id": "en-g6-8-genius-religions-007",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "In Jainism, who is honored as the 24th and last Tirthankara, a great teacher of the faith?",
+    "choices": [
+      "Rishabhanatha",
+      "Siddhartha",
+      "Parshvanatha",
+      "Mahavira"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Mahavira (about 599–527 BCE, though dates vary) is honored by Jains as the 24th and last Tirthankara (\"ford-maker\", one who shows the way across the river of rebirth). He lived at about the same time as the Buddha and taught strict non-violence, truthfulness and non-attachment."
+  },
+  {
+    "id": "en-g6-8-genius-religions-008",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "In Theravada Buddhism, what is the collection of scriptures, whose name means 'three baskets', called?",
+    "choices": [
+      "The Upanishads",
+      "The Adi Granth",
+      "The Analects",
+      "The Tripitaka (Pali Canon)"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Tripitaka (\"three baskets\" in Sanskrit; Tipitaka in Pali) is the scripture of Theravada Buddhism: the Vinaya (rules for monks), the Sutta (the Buddha's teachings) and the Abhidhamma (philosophy). It was passed down orally and first written down in Sri Lanka in the 1st century BCE."
+  },
+  {
+    "id": "en-g6-8-genius-religions-009",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "In Shinto, which ancient book, finished in 712 CE, tells Japan's creation myths?",
+    "choices": [
+      "The Tale of Genji",
+      "The Kojiki",
+      "The Analects",
+      "The Lotus Sutra"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Kojiki (\"Record of Ancient Matters\"), completed in 712 CE, is the oldest surviving book in Japan. It tells Shinto creation myths, such as the gods Izanagi and Izanami forming the islands of Japan, and the sun goddess Amaterasu, from whom the imperial family traditionally claims descent."
+  },
+  {
+    "id": "en-g6-8-genius-religions-010",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "In Zoroastrianism, what is the collection of sacred texts called?",
+    "choices": [
+      "The Gathas of Homer",
+      "The Edda",
+      "The Vedas",
+      "The Avesta"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Avesta is the collection of Zoroastrian sacred texts, written in the ancient Avestan language. Its oldest part, the Gathas, are hymns traditionally attributed to Zarathustra himself. Much of the Avesta was lost over the centuries."
+  },
+  {
+    "id": "en-g6-8-genius-religions-011",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "In Islam, the Quran is divided into chapters. What are they called?",
+    "choices": [
+      "Psalms",
+      "Cantos",
+      "Sutras",
+      "Surahs"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Quran has 114 chapters called surahs, divided into verses called ayahs. They are arranged roughly from longest to shortest, except the short opening surah, Al-Fatiha, which is recited in every prayer. Many Muslims memorize the whole Quran; they are honored with the title hafiz."
+  },
+  {
+    "id": "en-g6-8-genius-religions-012",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "In Christianity, which Latin translation of the Bible, mostly by Saint Jerome, was used in the West for over 1,000 years?",
+    "choices": [
+      "The King James Version",
+      "The Septuagint",
+      "The Vulgate",
+      "The Codex Sinaiticus"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Vulgate is the Latin translation of the Bible made mostly by Saint Jerome in the late 300s and early 400s, translating much of the Old Testament directly from Hebrew. It was the standard Bible of Western Christianity for over 1,000 years; the Gutenberg Bible of about 1455 was a Vulgate."
+  },
+  {
+    "id": "en-g6-8-genius-religions-013",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "The great medieval Jewish thinker Maimonides was born in which city in Spain?",
+    "choices": [
+      "Granada",
+      "Toledo",
+      "Seville",
+      "Córdoba"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Maimonides (Moses ben Maimon, 1138–1204) was born in Córdoba, in Muslim-ruled Spain. Fleeing persecution, his family moved to North Africa, and he settled in Egypt as a physician at the court of Saladin. He wrote a great code of Jewish law and \"The Guide for the Perplexed\", linking faith and philosophy."
+  },
+  {
+    "id": "en-g6-8-genius-religions-014",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "The Baháʼí Faith began in the 1800s. Who is honored as its founder?",
+    "choices": [
+      "Rumi",
+      "Baháʼu'lláh",
+      "Zoroaster",
+      "The Báb"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Baháʼí Faith was founded by Baháʼu'lláh (1817–1892), born in Tehran, Persia. He taught the oneness of God, of religion and of humanity. He declared his mission in Baghdad in 1863 and spent most of his later life in exile. The Baháʼí World Centre is in Haifa, Israel."
+  },
+  {
+    "id": "en-g6-8-genius-religions-015",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "In Sikhism, which Guru compiled the first version of the holy book, the Adi Granth, in 1604?",
+    "choices": [
+      "Guru Arjan",
+      "Guru Gobind Singh",
+      "Guru Har Rai",
+      "Guru Nanak"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Guru Arjan, the fifth Sikh Guru, compiled the Adi Granth in 1604, including hymns of the earlier Gurus and of Hindu and Muslim saints, and placed it in the Harmandir Sahib. Guru Gobind Singh later added hymns and named it the eternal Guru, the Guru Granth Sahib. Guru Arjan was executed in 1606 by order of the Mughal emperor."
+  },
+  {
+    "id": "en-g6-8-genius-religions-016",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "In Sikhism, what does 'Waheguru' mean?",
+    "choices": [
+      "Community kitchen",
+      "Wonderful Lord (God)",
+      "Warrior saint",
+      "Holy book"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Waheguru is the most common name for God in Sikhism. Sikhs repeat it in meditation, called simran."
+  },
+  {
+    "id": "en-g6-8-genius-religions-017",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "How many basic relationships, like parent and child, does Confucianism say hold society together?",
+    "choices": [
+      "Ten",
+      "Five",
+      "Two",
+      "Seven"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Five Relationships are ruler and subject, parent and child, husband and wife, elder and younger sibling, and friend and friend. Confucius taught that society is in harmony when each person fulfills the duties of their relationships with respect and kindness."
+  },
+  {
+    "id": "en-g6-8-genius-religions-018",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which Hindu philosopher of the 700s CE taught Advaita Vedanta, that the self and Brahman are one?",
+    "choices": [
+      "Ramanuja",
+      "Tulsidas",
+      "Madhva",
+      "Adi Shankaracharya"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Shankara traveled across India debating scholars and founded monasteries in four corners of the country, which still exist."
+  },
+  {
+    "id": "en-g6-8-genius-religions-019",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What is the Jewish mystical tradition called?",
+    "choices": [
+      "Talmud",
+      "Halakha",
+      "Midrash",
+      "Kabbalah"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Kabbalah explores the hidden meanings of the Torah and the nature of God. Its main book, the Zohar, appeared in Spain in the 1200s."
+  },
+  {
+    "id": "en-g6-8-genius-religions-020",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Who was Saint Augustine of Hippo?",
+    "choices": [
+      "A Roman emperor",
+      "A North African bishop and thinker who wrote 'Confessions' and 'The City of God'",
+      "The first pope",
+      "A Crusader king"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Augustine (354 to 430) told the story of his youth and conversion in 'Confessions', one of the first autobiographies."
+  },
+  {
+    "id": "en-g6-8-genius-religions-021",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Who was Thomas Aquinas?",
+    "choices": [
+      "A medieval thinker who joined Aristotle's ideas with Christian faith",
+      "A Renaissance painter",
+      "A Reformation leader",
+      "A Viking chief"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Thomas Aquinas (1225 to 1274) wrote the 'Summa Theologica', arguing that faith and reason do not conflict."
+  },
+  {
+    "id": "en-g6-8-genius-religions-022",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which Greek peninsula, closed to women, has about 20 Orthodox monasteries?",
+    "choices": [
+      "Mount Olympus",
+      "Delphi",
+      "Crete",
+      "Mount Athos"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Mount Athos has been a center of Orthodox monastic life for more than 1,000 years. It governs itself within Greece."
+  },
+  {
+    "id": "en-g6-8-genius-religions-023",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "In which Iraqi city is the shrine of Imam Ali, very important to Shia Muslims?",
+    "choices": [
+      "Najaf",
+      "Mosul",
+      "Basra",
+      "Baghdad"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Ali was the Prophet's cousin and son-in-law and the fourth caliph. Shia Muslims see him as the first Imam."
+  },
+  {
+    "id": "en-g6-8-genius-religions-024",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What is considered the third holiest site in Islam?",
+    "choices": [
+      "The Al-Aqsa Mosque in Jerusalem",
+      "The Badshahi Mosque in Lahore",
+      "The Great Mosque of Cordoba",
+      "The Blue Mosque in Istanbul"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "After Mecca and Medina, Al-Aqsa is the holiest place in Islam. Muslims believe the Prophet's Night Journey took him there."
+  },
+  {
+    "id": "en-g6-8-genius-religions-025",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What are the two main branches of Jainism?",
+    "choices": [
+      "Sunni and Shia",
+      "Orthodox and Reform",
+      "Digambara and Svetambara",
+      "Theravada and Mahayana"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Digambara monks wear no clothes, as a sign of giving up everything. Svetambara monks and nuns wear simple white robes."
+  },
+  {
+    "id": "en-g6-8-genius-religions-026",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Where is the holiest shrine of Shinto, rebuilt every 20 years?",
+    "choices": [
+      "Nara",
+      "Kyoto",
+      "Tokyo",
+      "Ise, in Japan"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Grand Shrine of Ise honors the sun goddess Amaterasu. Its main buildings are rebuilt every 20 years, a tradition of more than 1,000 years."
+  },
+  {
+    "id": "en-g6-8-genius-religions-027",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What is the name for Zoroastrians who moved from Persia to India centuries ago?",
+    "choices": [
+      "Tamils",
+      "Sikhs",
+      "Jains",
+      "Parsis"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Parsis arrived in western India more than 1,000 years ago. The Tata family, famous in Indian business, are Parsis."
+  },
+  {
+    "id": "en-g6-8-genius-religions-028",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which Baha'i house of worship in New Delhi is shaped like a lotus flower?",
+    "choices": [
+      "The Red Fort",
+      "The Taj Mahal",
+      "The Golden Temple",
+      "The Lotus Temple"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Lotus Temple opened in 1986. It has 27 marble 'petals', and people of all religions may pray there."
+  },
+  {
+    "id": "en-g6-8-genius-religions-029",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "In Christianity, which city is where followers of Jesus were first called 'Christians', according to the Book of Acts?",
+    "choices": [
+      "Antioch",
+      "Athens",
+      "Rome",
+      "Jerusalem"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Antioch, in today's Turkey, was a great city of the Roman Empire. Paul and Barnabas taught there."
+  },
+  {
+    "id": "en-g6-8-genius-religions-030",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "In the Hindu story behind Holi, who was saved from the fire while his aunt Holika burned?",
+    "choices": [
+      "Rama",
+      "Prahlad",
+      "Ganesha",
+      "Arjuna"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Prahlad stayed devoted to Vishnu despite his father's anger. Holika tried to burn him, but he was protected. Bonfires the night before Holi recall this."
+  },
+  {
+    "id": "en-g6-8-genius-religions-031",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which form of Buddhism is practiced in Tibet and Mongolia?",
+    "choices": [
+      "Vajrayana",
+      "Theravada",
+      "Pure Land",
+      "Zen"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Vajrayana, the 'diamond vehicle', uses mantras, mandalas and teachings passed from teacher to student."
+  },
+  {
+    "id": "en-g6-8-genius-religions-032",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What is Ashura, marked especially by Shia Muslims?",
+    "choices": [
+      "The end of Ramadan",
+      "The Prophet's birthday",
+      "The start of the Hajj",
+      "The day that remembers the death of Husayn, the Prophet's grandson, at Karbala"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Husayn was killed at Karbala in 680 CE. For Shia Muslims, Ashura is a day of deep mourning. Sunni Muslims also fast on this day for other reasons."
+  },
+  {
+    "id": "en-g6-8-genius-religions-033",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What are the ten days from Rosh Hashanah to Yom Kippur called in Judaism?",
+    "choices": [
+      "The Days of Light",
+      "The Three Weeks",
+      "The Days of Awe",
+      "The Omer"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "During the Days of Awe, Jews reflect, ask forgiveness from people they have wronged and prepare for Yom Kippur."
+  },
+  {
+    "id": "en-g6-8-genius-religions-034",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which Sikh Guru built the Golden Temple and compiled the Adi Granth?",
+    "choices": [
+      "Guru Tegh Bahadur",
+      "Guru Arjan",
+      "Guru Gobind Singh",
+      "Guru Nanak"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Guru Arjan completed the Harmandir Sahib in 1604 and placed the newly compiled Adi Granth inside. He gave the temple four doors, open to all."
+  },
+  {
+    "id": "en-g6-8-genius-religions-035",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What does the Arabic word 'jihad' mainly mean in Islamic teaching?",
+    "choices": [
+      "Striving in the way of God, especially against one's own faults",
+      "A festival meal",
+      "A holy city",
+      "A kind of prayer bead"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Many Muslim scholars call the inner struggle to be a good person the 'greater jihad'. The word is often misunderstood."
+  },
+  {
+    "id": "en-g6-8-genius-religions-036",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which ancient religion did the Aztecs follow, with Huitzilopochtli as a main god?",
+    "choices": [
+      "Shinto",
+      "Hinduism",
+      "Zoroastrianism",
+      "Aztec polytheism"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Aztecs worshipped many gods. Huitzilopochtli was god of the sun and war, and Quetzalcoatl, the feathered serpent, was god of wind and learning."
+  },
+  {
+    "id": "en-g6-8-genius-religions-037",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which Christian reformer in Geneva taught predestination in the 1500s?",
+    "choices": [
+      "John Calvin",
+      "John Wesley",
+      "Martin Luther",
+      "Ignatius of Loyola"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "John Calvin's ideas shaped Presbyterian and Reformed churches. His book 'Institutes of the Christian Religion' was very influential."
+  },
+  {
+    "id": "en-g6-8-genius-religions-038",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which English preacher founded Methodism in the 1700s?",
+    "choices": [
+      "John Wesley",
+      "John Calvin",
+      "Thomas Cranmer",
+      "George Fox"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "John Wesley rode about 400,000 kilometers on horseback, preaching outdoors. His brother Charles wrote thousands of hymns."
+  },
+  {
+    "id": "en-g6-8-genius-religions-039",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Who founded the Religious Society of Friends (Quakers) in the 1600s?",
+    "choices": [
+      "William Penn",
+      "George Fox",
+      "John Knox",
+      "John Wesley"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "George Fox taught that there is 'that of God in everyone'. William Penn, a Quaker, founded Pennsylvania as a place of religious freedom."
+  },
+  {
+    "id": "en-g6-8-genius-religions-040",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which religion was founded in Persia by the Prophet Mani in the 200s CE, teaching a struggle of light and darkness?",
+    "choices": [
+      "Zoroastrianism",
+      "Manichaeism",
+      "Gnosticism",
+      "Mithraism"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Manichaeism spread from the Roman Empire to China but later disappeared. Saint Augustine followed it for a time before becoming Christian."
+  },
+  {
+    "id": "en-g6-8-genius-religions-041",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What is the Septuagint?",
+    "choices": [
+      "The ancient Greek translation of the Hebrew Bible",
+      "A Hindu festival",
+      "A Buddhist temple",
+      "A Latin hymn book"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "The Septuagint was made in Alexandria starting in the 200s BCE. Its name means 'seventy', after a legend of 70 or 72 translators."
+  },
+  {
+    "id": "en-g6-8-genius-religions-042",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What is the name of the Buddhist temple in Japan with a giant bronze Buddha, in Nara?",
+    "choices": [
+      "Ryoan-ji",
+      "Todai-ji",
+      "Kinkaku-ji",
+      "Senso-ji"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Todai-ji's Great Buddha Hall is one of the largest wooden buildings in the world. The bronze Buddha inside is about 15 meters tall."
+  },
+  {
+    "id": "en-g6-8-genius-religions-043",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What is the 'Golden Pavilion' in Kyoto?",
+    "choices": [
+      "A Zen Buddhist temple covered in gold leaf",
+      "A Shinto shrine in Tokyo",
+      "A Christian church",
+      "A palace of the emperor"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Kinkaku-ji was built as a villa in 1397 and became a Zen temple. It was burned by a monk in 1950 and rebuilt."
+  },
+  {
+    "id": "en-g6-8-genius-religions-044",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What is the Islamic calendar's first month, which begins the new year?",
+    "choices": [
+      "Ramadan",
+      "Muharram",
+      "Dhu al-Hijjah",
+      "Shawwal"
+    ],
+    "answer": 1,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Muharram is one of the four sacred months in Islam. Ashura falls on its tenth day."
+  },
+  {
+    "id": "en-g6-8-genius-religions-045",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "In Hinduism, what are the four goals of life (purusharthas)?",
+    "choices": [
+      "Karma, yoga, puja and diya",
+      "Brahma, Vishnu, Shiva and Devi",
+      "Faith, prayer, fasting and pilgrimage",
+      "Dharma, artha, kama and moksha"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Dharma is duty, artha is wealth and success, kama is love and pleasure, and moksha is liberation. A balanced life honors all four."
+  },
+  {
+    "id": "en-g6-8-genius-religions-046",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What is a 'koan' in Zen Buddhism?",
+    "choices": [
+      "A puzzling question or story used to go beyond ordinary thinking",
+      "A kind of robe",
+      "A temple bell",
+      "A Buddhist festival"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "A famous koan asks, 'What is the sound of one hand clapping?' Students meditate on such puzzles to reach sudden insight."
+  },
+  {
+    "id": "en-g6-8-genius-religions-047",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which Sikh woman led forty soldiers into battle in 1705?",
+    "choices": [
+      "Mata Sahib Kaur",
+      "Rani Jindan",
+      "Mai Bhago",
+      "Bibi Nanaki"
+    ],
+    "answer": 2,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Mai Bhago led forty Sikh soldiers into battle in 1705. Mata Sahib Kaur, wife of Guru Gobind Singh, is honored as the 'Mother of the Khalsa'."
+  },
+  {
+    "id": "en-g6-8-genius-religions-048",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What is the holiest city in Hinduism associated with the birth of Krishna?",
+    "choices": [
+      "Haridwar",
+      "Ayodhya",
+      "Varanasi",
+      "Mathura"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Tradition says Krishna was born in Mathura and grew up in nearby Vrindavan. Both are major pilgrimage places, especially at Janmashtami."
+  },
+  {
+    "id": "en-g6-8-genius-religions-049",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "Which council in 1962 to 1965 brought big changes to the Catholic Church, like Mass in local languages?",
+    "choices": [
+      "The Second Vatican Council",
+      "The Council of Trent",
+      "The Diet of Worms",
+      "The Council of Nicaea"
+    ],
+    "answer": 0,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Vatican II allowed Mass in local languages instead of only Latin and encouraged better relations with other religions."
+  },
+  {
+    "id": "en-g6-8-genius-religions-050",
+    "subject": "religions",
+    "grade": 6,
+    "maxGrade": 8,
+    "difficulty": "genius",
+    "language": "en",
+    "text": "What is the main idea of 'interreligious dialogue'?",
+    "choices": [
+      "Arguing to prove one side wrong",
+      "Avoiding people of other faiths",
+      "Trying to make everyone join one religion",
+      "People of different religions talking to understand each other"
+    ],
+    "answer": 3,
+    "source": "original",
+    "reviewed": false,
+    "learnMore": "Interreligious dialogue builds respect and peace. Events like the 1893 World's Parliament of Religions in Chicago were early examples."
+  }
+]

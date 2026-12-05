@@ -5,13 +5,22 @@
 
 import { SUBJECTS, type Subject } from "./board";
 import type { Rng } from "./dice";
-import { type Difficulty, type Grade, isDifficulty, isGrade } from "./levels";
+import { type Difficulty, type Grade, gradeNumber, isDifficulty, isGrade } from "./levels";
+
+/** True when a question suits a grade: its grade, or any grade in its range up to maxGrade. */
+export function suitsGrade(question: Pick<Question, "grade" | "maxGrade">, grade: Grade): boolean {
+  const n = gradeNumber(grade);
+  return gradeNumber(question.grade) <= n && n <= gradeNumber(question.maxGrade ?? question.grade);
+}
 
 export interface Question {
   /** Unique id, lowercase letters, digits and dashes, for example "en-g7-normal-art-001". */
   id: string;
   subject: Subject;
+  /** The grade the question is written for, or the lowest grade of a range (see maxGrade). */
   grade: Grade;
+  /** For a question that suits several grades: the highest one. For example grade 1 and maxGrade 2. */
+  maxGrade?: Grade;
   difficulty: Difficulty;
   /** Language code, for example "en" or "es". */
   language: string;
@@ -24,7 +33,17 @@ export interface Question {
   source: string;
   /** True once a person has checked the facts and that it suits children. */
   reviewed?: boolean;
+  /**
+   * "Learn more": a few sentences about the answer (who, when, where, why), shown after the question is answered,
+   * right or wrong. Paragraphs are separated by a blank line.
+   */
+  learnMore?: string;
+  /** For a translated question: the id of the question it was translated from, for example "en-g7-normal-art-001". */
+  translationOf?: string;
 }
+
+/** The longest "Learn more" text, so it fits in its window without scrolling far. */
+export const MAX_LEARN_MORE = 900;
 
 export const MIN_CHOICES = 3;
 export const MAX_CHOICES = 5;
@@ -49,6 +68,9 @@ export function parseQuestion(data: unknown): Question {
     throw new Error(`${label}: unknown subject ${JSON.stringify(q.subject)}`);
   }
   if (!isGrade(q.grade)) throw new Error(`${label}: unknown grade ${JSON.stringify(q.grade)}`);
+  if (q.maxGrade !== undefined && (!isGrade(q.maxGrade) || gradeNumber(q.maxGrade) <= gradeNumber(q.grade))) {
+    throw new Error(`${label}: maxGrade must be a grade above grade`);
+  }
   if (!isDifficulty(q.difficulty)) {
     throw new Error(`${label}: unknown difficulty ${JSON.stringify(q.difficulty)}`);
   }
@@ -69,11 +91,18 @@ export function parseQuestion(data: unknown): Question {
   if (q.reviewed !== undefined && typeof q.reviewed !== "boolean") {
     throw new Error(`${label}: reviewed must be true or false`);
   }
+  if (q.learnMore !== undefined && (!nonEmptyString(q.learnMore) || q.learnMore.length > MAX_LEARN_MORE)) {
+    throw new Error(`${label}: learnMore must be text of 1 to ${MAX_LEARN_MORE} characters`);
+  }
+  if (q.translationOf !== undefined && (!nonEmptyString(q.translationOf) || !ID_PATTERN.test(q.translationOf))) {
+    throw new Error(`${label}: translationOf must be the id of another question`);
+  }
 
   return {
     id: q.id,
     subject: q.subject as Subject,
     grade: q.grade,
+    ...(q.maxGrade !== undefined ? { maxGrade: q.maxGrade as Grade } : {}),
     difficulty: q.difficulty,
     language: q.language,
     text: (q.text as string).trim(),
@@ -81,6 +110,8 @@ export function parseQuestion(data: unknown): Question {
     answer: q.answer as number,
     source: (q.source as string).trim(),
     ...(q.reviewed !== undefined ? { reviewed: q.reviewed as boolean } : {}),
+    ...(q.learnMore !== undefined ? { learnMore: (q.learnMore as string).trim() } : {}),
+    ...(q.translationOf !== undefined ? { translationOf: q.translationOf as string } : {}),
   };
 }
 
@@ -131,7 +162,7 @@ export interface QuestionQuery {
 
 export interface Picked {
   questions: Question[];
-  /** Ids already asked. Pass this back in the next time so questions do not repeat. */
+  /** Ids already asked, oldest first. Pass this back in the next time so questions do not repeat. */
   used: ReadonlySet<string>;
 }
 
@@ -146,8 +177,10 @@ function sample<T>(items: readonly T[], count: number, rng: Rng): T[] {
 }
 
 /**
- * Pick `count` questions for a test (5 for a subject square), avoiding questions already used.
- * When the unused questions run out, the pool starts again, but never repeats a question within one test.
+ * Pick `count` questions for a test (5 for a subject square), at random among the questions not used yet.
+ * `used` lists the questions already asked, oldest first. When the unused questions run out, the pool starts again
+ * with the questions asked longest ago, and never repeats a question within one test. So no question comes back
+ * before every question of its pool has been asked.
  * Throws if the bank has fewer than `count` matching questions at all.
  */
 export function pickQuestions(
@@ -161,7 +194,7 @@ export function pickQuestions(
   const pool = bank.filter(
     (q) =>
       q.subject === query.subject &&
-      q.grade === query.grade &&
+      suitsGrade(q, query.grade) &&
       q.difficulty === query.difficulty &&
       q.language === language &&
       (!query.reviewedOnly || q.reviewed === true),
@@ -181,14 +214,36 @@ export function pickQuestions(
     return { questions: picked, used: nextUsed };
   }
 
-  // Not enough fresh questions: use all of them, then start the pool again for the rest.
+  // Not enough fresh questions: use all of them, then start the pool again for the rest. The rest come from the
+  // older half of the pool (`used` is in the order the questions were asked), so a question asked in the last test
+  // does not come straight back in the next one.
+  const order = new Map([...used].map((id, i) => [id, i]));
   pool.forEach((q) => nextUsed.delete(q.id));
   const freshIds = new Set(fresh.map((q) => q.id));
-  const refill = sample(
-    pool.filter((q) => !freshIds.has(q.id)),
-    count - fresh.length,
-    rng,
-  );
-  refill.forEach((q) => nextUsed.add(q.id));
-  return { questions: [...fresh, ...refill], used: nextUsed };
+  const need = count - fresh.length;
+  const rest = pool
+    .filter((q) => !freshIds.has(q.id))
+    .sort((a, b) => (order.get(a.id) ?? -1) - (order.get(b.id) ?? -1));
+  const refill = sample(rest.slice(0, Math.max(need, Math.ceil(rest.length / 2))), need, rng);
+  // In the new round, every question of this test counts as asked.
+  const questions = [...fresh, ...refill];
+  questions.forEach((q) => nextUsed.add(q.id));
+  return { questions, used: nextUsed };
+}
+
+/** How many questions the bank has for each subject, for one grade, difficulty and language. */
+export function countBySubject(
+  bank: readonly Question[],
+  grade: Grade,
+  difficulty: Difficulty,
+  language = "en",
+  reviewedOnly = false,
+): Record<Subject, number> {
+  const counts = Object.fromEntries(SUBJECTS.map((s) => [s, 0])) as Record<Subject, number>;
+  for (const q of bank) {
+    if (suitsGrade(q, grade) && q.difficulty === difficulty && q.language === language && (!reviewedOnly || q.reviewed)) {
+      counts[q.subject]++;
+    }
+  }
+  return counts;
 }

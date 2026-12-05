@@ -1,15 +1,16 @@
 /**
- * Scoring, ownership and rent rules for subject squares.
+ * Scoring, ownership and cost rules for subject squares.
  * Source of truth: RULES.md sections 5.1 to 5.4.
- * The numbers come from a Rules object (default: the original design notes).
+ * The numbers come from a Rules object (default: DEFAULT_RULES, the balanced setting in docs/BALANCE.md).
  */
 
 import { DEFAULT_RULES, type Rules } from "./rules";
 
 export const QUESTIONS_PER_TEST = 5;
 export const MIN_LEVEL = 1;
-export const MAX_LEVEL = 3;
-export const BASE_RENT = DEFAULT_RULES.baseRent;
+/** Squares go from level 1 to level 20 (RULES.md 5.2). */
+export const MAX_LEVEL = 20;
+export const BASE_COST = DEFAULT_RULES.baseCost;
 export const MAX_SAME_SUBJECT_MULTIPLIER = 3;
 
 function assertCorrect(correct: number): void {
@@ -30,10 +31,10 @@ export function pointsForCorrect(correct: number, rules: Rules = DEFAULT_RULES):
   return rules.pointsTable[correct] as number;
 }
 
-/** Rent reduction for the number of correct answers at level 1. */
-export function rentDiscountForCorrect(correct: number, rules: Rules = DEFAULT_RULES): number {
+/** Cost reduction for the number of correct answers at level 1. */
+export function costDiscountForCorrect(correct: number, rules: Rules = DEFAULT_RULES): number {
   assertCorrect(correct);
-  return rules.rentDiscount[correct] as number;
+  return rules.costDiscount[correct] as number;
 }
 
 /** 4 or 5 correct answers on an unowned square claim it at level 1. */
@@ -42,20 +43,26 @@ export function claimsOwnership(correct: number): boolean {
   return correct >= 4;
 }
 
-/** The owner retakes the test on their own square: 5 correct raises the level (max 3). */
+/** The owner retakes the test on their own square: 5 correct can raise the level (max 20). */
 export function levelAfterOwnerTest(level: number, correct: number): number {
   assertLevel(level);
   assertCorrect(correct);
   return correct === QUESTIONS_PER_TEST ? Math.min(level + 1, MAX_LEVEL) : level;
 }
 
+/** Points for choosing points instead of a level up on your own square: the level times ownPointsPerLevel. */
+export function ownSquarePoints(level: number, rules: Rules = DEFAULT_RULES): number {
+  assertLevel(level);
+  return level * rules.ownPointsPerLevel;
+}
+
 /**
- * Rent a visitor pays (RULES.md 5.3 and 5.4):
- *   rent = lowestLevel x (100 - pointsForCorrect(correct)) x min(ownedCount, 3)
+ * Cost a visitor pays (RULES.md 5.3 and 5.4):
+ *   cost = lowestLevel x (baseCost - costDiscountForCorrect(correct)) x min(ownedCount, 3)
  * lowestLevel is the lowest level among the owner's squares of that subject.
  * ownedCount is how many squares of that subject the owner holds (at least 1).
  */
-export function rent(
+export function cost(
   lowestLevel: number,
   correct: number,
   ownedCount = 1,
@@ -67,7 +74,7 @@ export function rent(
     throw new RangeError(`ownedCount must be an integer of at least 1, got ${ownedCount}`);
   }
   const multiplier = Math.min(ownedCount, MAX_SAME_SUBJECT_MULTIPLIER);
-  return lowestLevel * (rules.baseRent - rentDiscountForCorrect(correct, rules)) * multiplier;
+  return lowestLevel * (rules.baseCost - costDiscountForCorrect(correct, rules)) * multiplier;
 }
 
 /**

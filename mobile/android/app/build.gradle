@@ -1,0 +1,57 @@
+plugins {
+    id "com.android.application"
+}
+
+// The version comes from package.json, so the game, the desktop packages and the app all say the same thing.
+import groovy.json.JsonSlurper
+def packageJson = new JsonSlurper().parse(file("$rootDir/../../package.json"))
+def parts = (packageJson.version as String).tokenize(".").collect { it.toInteger() }
+def code = Math.max(1, parts[0] * 10000 + parts[1] * 100 + parts[2])
+
+// The key the app is signed with: npm run android makes it the first time in dist/android-key/ and keeps it.
+// For Google Play, use a key of your own and give its passwords in ANDROID_KEYSTORE_PASSWORD and
+// ANDROID_KEY_ALIAS (see mobile/android/README.md).
+def keyFile = file("$rootDir/../../dist/android-key/knowhold.jks")
+def keyPassword = System.getenv("ANDROID_KEYSTORE_PASSWORD") ?: "knowhold"
+def keyName = System.getenv("ANDROID_KEY_ALIAS") ?: "knowhold"
+
+android {
+    namespace "io.github.kehsiaocuba_ux.knowhold"
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "io.github.kehsiaocuba_ux.knowhold"
+        minSdk 21
+        targetSdk 34
+        versionCode code
+        versionName packageJson.version
+    }
+
+    // The game's big files are kept whole inside the app, so Android can read them straight from it.
+    androidResources {
+        noCompress "js", "json", "ttf", "woff2", "pdf"
+    }
+
+    signingConfigs {
+        knowhold {
+            if (keyFile.exists()) {
+                storeFile keyFile
+                storePassword keyPassword
+                keyAlias keyName
+                keyPassword keyPassword
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (keyFile.exists()) signingConfig signingConfigs.knowhold
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

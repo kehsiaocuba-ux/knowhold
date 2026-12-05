@@ -1,0 +1,8 @@
+# The game itself is copied in by npm run android.
+app/src/main/assets/
+# Android Studio and Gradle
+.gradle/
+build/
+app/build/
+local.properties
+*.iml

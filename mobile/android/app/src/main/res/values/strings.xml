@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Knowhold</string>
+    <string name="open_with">Open with</string>
+    <string name="choose_file">Choose a saved game</string>
+    <string name="cannot_open">No app on this phone can open that file.</string>
+    <string name="cannot_save">The file could not be saved.</string>
+    <string name="cannot_start">The game could not be started. Please install it again.</string>
+    <string name="no_web_view">Knowhold needs the Android System WebView. Please install or turn it on in the Play Store.</string>
+</resources>
