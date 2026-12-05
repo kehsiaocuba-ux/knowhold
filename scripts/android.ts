@@ -44,7 +44,10 @@ const alias = process.env.ANDROID_KEY_ALIAS ?? "knowhold";
 /** The path of a program, or null when it is not installed. */
 function tool(...names: string[]): string | null {
   for (const name of names) {
-    if (name.includes("/") || name.includes("\\")) return existsSync(name) ? name : null;
+    if (name.includes("/") || name.includes("\\")) {
+      if (existsSync(name)) return name;
+      continue;
+    }
     const found = spawnSync(process.platform === "win32" ? "where" : "which", [name], { encoding: "utf8" });
     if (found.status === 0) return found.stdout.split(/\r?\n/)[0]?.trim() || null;
   }
